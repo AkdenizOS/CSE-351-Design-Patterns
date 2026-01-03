@@ -1,0 +1,153 @@
+1. What's the main disadvantage of Observer Pattern?
+        A = It is difficult to implement
+        B = Observers are unaware of other observers
+        C = It requires a lot of extra classes
+        D = It can lead to memory leaks
+        E = It can lead to performance decrease due to numerous updates ***
+
+2. In the adapter pattern, what role does the adaptee play?
+        A = It is the class that's being adapted to a new interface ***
+
+3. In our lectures we mentioned the flexibility of design patterns, what that imply?
+        A = Adapting patterns requiring expert level knowledge
+        B = Patterns are always the perfect solutions as they are
+        C = Patterns must be adapted to the context of the problem ***
+
+4. In a singleton pattern, what is a common way to provide global access to the instance?
+        A = Through static methods.
+
+5. Which of the following is an example of Anti Pattern in software development?
+        A = Singleton pattern for managing global state
+        B = Implementing the observer pattern for event handling
+        C = Applying strategy pattern or algorithm encapsulation
+        D = The spaghetti code ---- and maintainability ***
+
+6. In the decorator pattern, how are decorators differ from inheritance?
+        A = Decorators add new responsibility at runtime ***
+
+7. Which design principle does the state pattern illustrate? (State patterninde ön plana çıkan design principle)
+        A = Dependency Inversion
+        B = Hollywood
+        C = Open / Closed (Biz bunu dedik ama kabul etmedi lel)
+        D = Principle of Least Knowledge
+        E = Single Responsibility (Sanırsam hoca bunu seçti) ***
+
+8. How does the template method pattern relate to the hollywood pattern?
+        A = It dictates that high level components should not be dependent on low level components
+        B = It allows low level components to cook? in the computation of high level components
+        C = It does not relate to the hollywood principle
+        D = It states dont call us, we will call you allowing subclasses to extend but not outer an algorithm. ***
+
+9. In the context of Adapter and Facade patterns, which of the following is true?
+        A = Adapter pattern adheres to Open Closed principle whilst Facade does not
+        B = Those patterns violate the Single Responsibility
+        C = Facade pattern follows the dependency inversion principle strictly ***
+        D = Both patterns support the composition over inheritance (Hoca buna da doğru olabilir bakmam lazım dedi ama doğru bence de)
+        E = The adapter pattern often involves inheritance while facade pattern relies on composition
+
+10. Which of the following explains composite object in composite pattern? (Composite objesini en iyi hangisi tanımlar)
+        A = A simple object with no children
+        B = An object that represents leaf node
+        C = Interface that all objects in composition must implement
+        D = An object that used to iterate over composition
+        E = An object that can have other objects inside of it ***
+
+11. What is anti-pattern?
+        A = A pattern used to solve problems related to ---
+        B = A commonly used solution ---
+        C = A design principle that can only used on structural patterns
+        D = A typical solution that generates output decidively negative consequences ***
+
+12. How does the Iterator pattern contribute to code decouple?
+        A = By removing the need for client to know the internal structure of a collection
+        B = By providing a common interface for all types of collections
+        C = By allowing the client to change the internal structure of the collections
+        D = By encapsulating the logic to iterate over the collections
+        E = Both A and D ***
+
+13. Which of the following scenarios is best suited for state pattern?
+        A = Where an object needs to change its behavior based on it's internal state
+        B = When multiple objects share the same state
+        C = When there are complex conditional operations involving multiple states
+        D = When an object must change its class at runtime
+        E = Both A and C **
+
+14. Which of the following scnearios is an ideal use case for an Adapter?
+        A = When you need to provide a simple interface to a complex subsystem
+        B = When there is a need to create a completely new interface for a class
+        C = When you need to use several existing subclasses but lack the ability to modify their interfaces ***
+
+15. What distinguishes Adapter pattern from Facade pattern?
+        A = Adapter pattern changes an object's interface while facade pattern simplifies and provides a new interface ***
+
+16. Which design principle emphasized by the Template Method pattern?
+        A = Open / Closed ***
+
+17. What happens when a state change occurs in the State pattern?
+        A = The state objects notifies the context class
+        B = The context class is replaced with a new instance
+        C = The state within the context class is replaced ***
+
+18. In the Iterator pattern, what is the rule of the concrete iterator class?
+        A = To encapsulate the access and the traversal of the element.
+        B = To define a standard traversal algorithm.
+        C = To define the interface for creating an iterator.
+        D = To provide an implementation for the iteration ***
+
+19. Which of the following pattern is behavioral design pattern?
+        A = Composite
+        B = Singleton
+        C = Adapter
+        D = Observer ***
+        E = Factory Method
+
+20. Which of the following best describes the hook in the context of Template Method pattern?
+        A = A method that must be overriden
+        B = A method that is optional override ***
+        C = A method that checks the pre-conditions of the Template Method
+        D = An abstract method that subclasses are required to implement
+        E = The main method that implements the algorithm.
+
+21. The Template Method pattern is most closely related to which other pattern?
+        A = Factory Method
+        B = Observer
+        C = Strategy ***
+        D = Singleton
+        E = Composite
+
+22. Which category of design patterns is primarily concerned with object composition and the relationships between objects?
+        A = Behavioral ***
+        B = Creational
+        C = Functional
+        D = Structural
+        E = Class
+
+23. Which of the following best describes the role of the receiver in the Command Pattern?
+        A = It knows how to perform the operations associated with carrying out a request ***
+
+24. How are design patterns described in terms of software development?
+        A = As tools, they can provide solutions to common problems. ***
+        B = As complex structures best suited for large systems.
+        C = As mandatory practise for all developers.
+        D = As optimal enhancements for development process.
+        E = As a silver-bullet for all software problems.
+
+25. What is a key take-away of this course regarding design patterns?
+        A = They are an 1-sized, fits all solutions.
+        B = They should be memorized and implied rigid.
+        C = They are only useful for experienced developers.
+        D = They are guidelines that are not very good. ***
+        E = They should be used as much as possible.
+
+26. Which design principle is closely followed by the Iterator pattern?
+        A = Principle of Least Knowledge ***
+        B = Single Responsibility
+        C = Dependency Inversion
+        D = Open / Closed
+
+27. What caution did we discuss regarding the miss use of design patterns?
+        A = Design patterns are full-proof and can't miss used.
+        B = Miss use of patterns is unlikely and not a concern.
+        C = There are no consequences of miss using design patterns.
+        D = Miss used patterns are designed by inexperienced developers.
+        E = It can lead to a code that is difficult to understand and maintain.
