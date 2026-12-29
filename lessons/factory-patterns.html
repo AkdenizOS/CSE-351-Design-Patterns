@@ -1,0 +1,107 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--vize">Vize</span>
+    <span class="src">04 · <a href="https://github.com/AkdenizOS/CSE-351-Design-Patterns/blob/main/resources/slides/04-factory-patterns.pdf" target="_blank" rel="noopener noreferrer">Factory slaytı (PDF) ↗</a></span>
+  </div>
+  <h1>Factory Desenleri ve Dependency Inversion</h1>
+  <p class="lead">“new” gördüğün yerde somut sınıf vardır. Simple Factory’den Factory Method’a, oradan malzeme ailesi üreten Abstract Factory’ye.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="simple-factory" data-min="4">
+  <h2>new ile sorun ne? Simple Factory</h2>
+  <p><code>new</code> kötü değildir; sorun <strong>değişimdir</strong>. <code>orderPizza()</code> içindeki if/else, menü her değiştiğinde açılır. Hazırlama, pişirme, kesme, kutulama ise sabittir. Değişeni ayır:</p>
+  <pre><code>public class SimplePizzaFactory {
+  public Pizza createPizza(String type) {
+    if (type.equals("cheese")) return new CheesePizza();
+    if (type.equals("veggie")) return new VeggiePizza();
+    return null;
+  }
+}</code></pre>
+  <div class="box box--trap"><span class="box__label">En çok sorulan cümle</span>
+    <p><strong>Simple Factory bir tasarım deseni değildir</strong>, yaygın bir programlama deyimidir (idiom). Quiz 1, Quiz 2 ve vizelerde tekrar tekrar sorulmuştur.</p>
+  </div>
+</section>
+
+<section class="lsec" id="factory-method" data-min="5">
+  <h2>Factory Method: kararı alt sınıf verir</h2>
+  <p>New York ve Chicago bayileri kendi pizzasını yapsın, ama hazırlama süreci her yerde aynı kalsın. <code>createPizza()</code>’yı <code>PizzaStore</code>’a geri alıp <strong>soyut</strong> yapıyoruz:</p>
+  <pre><code>public abstract class PizzaStore {                    // Creator
+  public Pizza orderPizza(String type) {
+    Pizza pizza = createPizza(type);                  // hangisi geleceğini bilmez
+    pizza.prepare(); pizza.bake(); pizza.cut(); pizza.box();
+    return pizza;
+  }
+  protected abstract Pizza createPizza(String type);  // factory method
+}
+public class NYPizzaStore extends PizzaStore {        // ConcreteCreator
+  protected Pizza createPizza(String type) {
+    return type.equals("cheese") ? new NYStyleCheesePizza() : new NYStyleVeggiePizza();
+  }
+}</code></pre>
+  <div class="box box--rule"><span class="box__label">Tanım · Factory Method</span>
+    <p>Nesne yaratmak için bir arayüz tanımlar, <strong>hangi sınıfın örnekleneceğine alt sınıflar karar verir</strong>. Creator ve Product <strong>paralel iki hiyerarşi</strong> oluşturur.</p>
+  </div>
+  <div class="box box--trap"><span class="box__label">Soyut olmak zorunda mı?</span>
+    <p>Hayır; varsayılan ürün üreten somut bir factory method da yazılabilir (slayt 26). “<em>has to be</em> defined abstract” ifadesi bu yüzden yanlıştır.</p>
+  </div>
+  <div class="quiz" id="cse351-factory-q1">
+    <p class="quiz__q"><code>orderPizza()</code> hangi pizzayı aldığını neden bilmez?</p>
+    <button class="quiz__opt">Çünkü pizza null olabilir<span class="why">İlgisiz.</span></button>
+    <button class="quiz__opt" data-correct>Çünkü yalnız soyut <code>Pizza</code> tipiyle çalışır, somut sınıfı alt sınıf seçer<span class="why">Creator üründen ayrılmıştır (decoupled); yeni ürün orderPizza() kodunu değiştirmez.</span></button>
+    <button class="quiz__opt">Çünkü <code>orderPizza()</code> static’tir<span class="why">Static değildir; static olsaydı alt sınıf onu ezemezdi.</span></button>
+  </div>
+</section>
+
+<section class="lsec" id="dip" data-min="4">
+  <h2>Dependency Inversion Principle</h2>
+  <div class="box box--rule"><span class="box__label">İlke · DIP</span>
+    <p><strong>Depend upon abstractions. Do not depend upon concrete classes.</strong> Yüksek seviye bileşen de (PizzaStore) düşük seviye bileşen de (NYStyleCheesePizza) soyutlamaya (<code>Pizza</code>) bağlı olmalı.</p>
+  </div>
+  <p>“Program to an interface”ten daha güçlüdür: okların <em>yönünü</em> de söyler. Tersine dönen şey, düşük seviyenin artık yukarıdaki soyutlamaya bağlı olmasıdır.</p>
+  <ol><li>Hiçbir değişken somut sınıfa referans tutmasın.</li><li>Hiçbir sınıf somut sınıftan türemesin.</li><li>Hiçbir metot, üst sınıfın <em>gerçekleştirilmiş</em> metodunu <strong>override</strong> etmesin.</li></ol>
+  <p>Bunlar rehberdir, mutlak kural değil. Değişmeyecek bir sınıfı (<code>String</code> gibi) doğrudan örneklemek sorun olmaz.</p>
+  <div data-exam-ref="quiz2-2021-q07"></div>
+</section>
+
+<section class="lsec" id="abstract-factory" data-min="5">
+  <h2>Abstract Factory: ürün ailesi</h2>
+  <p>Bayiler ucuz malzeme kullanmasın diye malzemeleri de fabrikadan gönderiyoruz. New York ailesi: ince hamur, Marinara, Reggiano. Chicago ailesi: kalın hamur, plum tomato, mozzarella. Aile <strong>birbiriyle uyumlu</strong> olmalı.</p>
+  <div id="cse351-factory-lab"></div>
+  <div class="table-wrap"><table><thead><tr><th></th><th>Factory Method</th><th>Abstract Factory</th></tr></thead><tbody><tr><td>Dayandığı mekanizma</td><td><strong>Kalıtım</strong>: alt sınıf metodu gerçekler</td><td><strong>Kompozisyon</strong>: fabrika nesnesi istemciye verilir</td></tr><tr><td>Ürettiği</td><td>Tek ürün</td><td>İlişkili ürün <strong>ailesi</strong></td></tr><tr><td>Yeni ürün türü eklemek</td><td>Yeni alt sınıf</td><td><strong>Arayüz değişir</strong>, tüm fabrikalar etkilenir</td></tr><tr><td>İlişki</td><td>—</td><td>Metotları çoğu zaman factory method’dur</td></tr></tbody></table></div>
+  <div class="quiz" id="cse351-factory-q2">
+    <p class="quiz__q">PizzaIngredientFactory arayüzüne <code>createOlives()</code> eklenirse ne olur?</p>
+    <button class="quiz__opt">Yalnız istemci değişir<span class="why">Arayüzü uygulayan her sınıf derlenmez hâle gelir.</span></button>
+    <button class="quiz__opt" data-correct>Tüm somut fabrikalar yeni metodu gerçeklemek zorunda kalır<span class="why">Abstract Factory’nin bilinen bedeli: ürün ailesini genişletmek arayüzü değiştirir.</span></button>
+    <button class="quiz__opt">Hiçbir şey, arayüzler geriye uyumludur<span class="why">Gövdesiz yeni metot, uygulayan sınıfları bozar.</span></button>
+  </div>
+  <div data-exam-ref="quiz2-2021-q03"></div>
+</section>
+
+</article>
+
+<script>
+(function () {
+  const el = document.getElementById("cse351-factory-lab");
+  if (!el || !window.Lab) return;
+  const NY = { name: "NYPizzaIngredientFactory", createDough: () => "ThinCrustDough", createSauce: () => "MarinaraSauce", createCheese: () => "ReggianoCheese" };
+  const Chicago = { name: "ChicagoPizzaIngredientFactory", createDough: () => "ThickCrustDough", createSauce: () => "PlumTomatoSauce", createCheese: () => "MozzarellaCheese" };
+  const code = ["void prepare() {", "  dough  = ingredientFactory.createDough();", "  sauce  = ingredientFactory.createSauce();", "  cheese = ingredientFactory.createCheese();", "}"];
+  const frames = [];
+  [NY, Chicago].forEach((factory) => {
+    const got = [];
+    const snap = (line, caption) => frames.push({ line, factory: factory.name, got: got.slice(), caption });
+    snap(0, "<code>new CheesePizza(new " + factory.name + "())</code>: pizza sınıfı aynı, verilen fabrika farklı.");
+    ["createDough", "createSauce", "createCheese"].forEach((m, k) => {
+      got.push(factory[m]());
+      snap(k + 1, "<code>" + m + "()</code> → <strong>" + got[got.length - 1] + "</strong>. CheesePizza bu somut adı bilmiyor.");
+    });
+  });
+  Lab.stepper(el, { title: "Aynı prepare(), farklı aile", frames, interval: 1500,
+    render(f, i, stage) {
+      stage.innerHTML = "<p><strong>ingredientFactory →</strong> <code>" + f.factory + "</code></p>" + Lab.codeView(code, f.line) +
+        (f.got.length ? Lab.arrayView(f.got, { hideIndex: true }) : "<p>(malzeme yok)</p>");
+    } });
+})();
+</script>

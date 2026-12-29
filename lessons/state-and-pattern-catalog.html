@@ -1,0 +1,116 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--final">Final</span>
+    <span class="src">10–11 · <a href="https://github.com/AkdenizOS/CSE-351-Design-Patterns/blob/main/resources/slides/10-state-pattern.pdf" target="_blank" rel="noopener noreferrer">State slaytı (PDF) ↗</a> · <a href="https://github.com/AkdenizOS/CSE-351-Design-Patterns/blob/main/resources/slides/11-better-living-with-patterns.pdf" target="_blank" rel="noopener noreferrer">Better Living with Patterns slaytı (PDF) ↗</a></span>
+  </div>
+  <h1>State Deseni ve Desen Kataloğu</h1>
+  <p class="lead">Sakız makinesinin if/else yığınını durum nesnelerine bölüyor, sonra bütün desenleri sınıflandırıp ne zaman kullanılmayacağını konuşuyoruz.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="state" data-min="5">
+  <h2>State: her durum bir sınıf</h2>
+  <p>İlk makine durumu <code>int</code> ile tutuyor; dört eylem metodunun her birinde dört dallı if/else var. “Onda bir ihtimalle iki sakız” isteği gelince <strong>her metoda</strong> dokunmak gerekiyor.</p>
+  <pre><code>public interface State { void insertQuarter(); void ejectQuarter(); void turnCrank(); void dispense(); }
+
+public class HasQuarterState implements State {
+  GumballMachine gumballMachine;
+  public void turnCrank() {
+    System.out.println("You turned...");
+    gumballMachine.setState(gumballMachine.getSoldState());   // geçişi durum yapar
+  }
+  // diğer eylemler: insertQuarter → uyarı, ejectQuarter → NoQuarterState
+}
+public class GumballMachine {                                 // Context
+  State state;
+  public void insertQuarter() { state.insertQuarter(); }      // yalnız delege eder
+}</code></pre>
+  <div class="box box--rule"><span class="box__label">Tanım · State</span>
+    <p>Bir nesnenin <strong>iç durumu değiştiğinde davranışını değiştirmesini</strong> sağlar. Nesne <strong>sınıfını değiştirmiş gibi görünür</strong>.</p>
+  </div>
+  <p>Kazanç: her durumun davranışı kendi sınıfında, if’ler yok, var olan durumlara dokunmadan <code>WinnerState</code> eklenebiliyor. Bedel: sınıf sayısı artar. Geçişi durum sınıfları yaparsa aralarında bağımlılık oluşur.</p>
+</section>
+
+<section class="lsec" id="state-lab" data-min="4">
+  <h2>Canlı izleme: iki sakızlı makine</h2>
+  <p>Makine iki sakızla başlıyor. Her eylem o anki durum nesnesine devrediliyor; geçersiz eylemi yakala.</p>
+  <div id="cse351-state-lab"></div>
+</section>
+
+<section class="lsec" id="strategy-vs-state" data-min="4">
+  <h2>Strategy mi, State mi?</h2>
+  <p>Sınıf diyagramları <strong>aynıdır</strong>. Sorunun cevabı niyettedir:</p>
+  <div class="table-wrap"><table><thead><tr><th></th><th>Strategy</th><th>State</th></tr></thead><tbody><tr><td>Davranışı kim seçer?</td><td>Genelde <strong>istemci</strong></td><td><strong>Context ya da durumlar</strong>, kendiliğinden</td></tr><tr><td>Seçenekler birbirini bilir mi?</td><td>Hayır</td><td>Çoğu zaman evet (geçiş için)</td></tr><tr><td>Neyin alternatifi?</td><td>Alt sınıflamanın</td><td>Context içindeki koşul yığınının</td></tr><tr><td>Örnek</td><td>Ödeme yöntemi seçmek</td><td>Sipariş: hazırlanıyor → kargoda → teslim</td></tr></tbody></table></div>
+  <div class="quiz" id="cse351-state-q1">
+    <p class="quiz__q">Belge: taslak → incelemede → yayında. <code>publish()</code> her aşamada farklı davranıyor ve aşamayı kendisi ilerletiyor. Hangi desen?</p>
+    <button class="quiz__opt">Strategy<span class="why">İstemci bir algoritma seçmiyor; davranış iç duruma bağlı ve kendiliğinden ilerliyor.</span></button>
+    <button class="quiz__opt" data-correct>State<span class="why">İç duruma bağlı davranış ve durumlar arası geçiş.</span></button>
+    <button class="quiz__opt">Template Method<span class="why">Sabit iskeletli bir algoritma yok.</span></button>
+  </div>
+  <div data-exam-ref="final-2026-q4"></div>
+</section>
+
+<section class="lsec" id="katalog" data-min="6">
+  <h2>Desen nedir, nasıl sınıflandırılır?</h2>
+  <div class="box box--rule"><span class="box__label">Tanım · Pattern</span>
+    <p><strong>A solution to a problem in a context.</strong> Bağlam <em>tekrar eden</em> bir durum olmalı; problem hedef + kısıtlardır (<em>forces</em>); çözüm genel uygulanabilir olmalı. Yalnız “çözüm” demek eksik cevaptır.</p>
+  </div>
+  <div class="table-wrap"><table><thead><tr><th>Amaç</th><th>Ne yapar?</th><th>Derstekiler</th></tr></thead><tbody><tr><td><strong>Creational</strong></td><td>Nesne yaratmayı istemciden ayırır</td><td>Singleton, Abstract Factory, Factory Method</td></tr><tr><td><strong>Structural</strong></td><td>Sınıf ve nesneleri daha büyük yapılara birleştirir</td><td>Decorator, Composite, Adapter, Facade</td></tr><tr><td><strong>Behavioral</strong></td><td>Nesnelerin etkileşimi ve sorumluluk dağılımı</td><td>Strategy, Observer, Command, Template Method, Iterator, State</td></tr></tbody></table></div>
+  <p>İkinci ölçüt: <strong>Class patterns</strong> ilişkiyi kalıtımla, derleme zamanında kurar (Template Method, Factory Method, Adapter, Interpreter). <strong>Object patterns</strong> kompozisyonla, çalışma zamanında kurar (geri kalanlar).</p>
+  <div class="box box--trap"><span class="box__label">Üç kolay kayıp puan</span>
+    <ul><li><strong>Decorator structural’dır</strong>; “davranış ekliyor” diye behavioral sanma.</li><li>“Compositional” diye bir sınıf yoktur.</li><li>Katalogdaki <strong>Participants</strong> = sınıflar ve nesneler. Aralarındaki işbirliği <strong>Collaborations</strong> alanıdır.</li></ul>
+  </div>
+  <div class="quiz" id="cse351-state-q2">
+    <p class="quiz__q">Hangi üçlü tamamen behavioral’dır?</p>
+    <button class="quiz__opt" data-correct>Template Method, Command, Strategy<span class="why">Üçü de etkileşim ve sorumlulukla ilgilidir. 2021–22 finalinin 12. sorusu.</span></button>
+    <button class="quiz__opt">Command, Singleton, Strategy<span class="why">Singleton creational’dır.</span></button>
+    <button class="quiz__opt">Template Method, Decorator, Strategy<span class="why">Decorator structural’dır.</span></button>
+  </div>
+  <div data-exam-ref="gecmis-final-q3"></div>
+  <div data-exam-ref="final-2022-q07"></div>
+</section>
+
+<section class="lsec" id="desenlerle-yasamak" data-min="4">
+  <h2>Refactoring, anti-pattern ve sadelik</h2>
+  <ul><li><strong>Refactoring:</strong> kodun <em>davranışını değiştirmeden</em> organizasyonunu iyileştirmek. Desen eklemek için en doğal an.</li><li><strong>Anti-pattern:</strong> bir problemden <em>kötü</em> çözüme nasıl gidildiğini anlatır. Üç şeyi söyler: neden çekici, uzun vadede neden kötü, yerine hangi iyi çözümler var.</li><li><strong>KISS:</strong> amaç desen kullanmak değil sadeliktir. Varsayımsal ihtiyaç için desen ekleme; gereksizleşen deseni çıkar.</li></ul>
+  <div class="box box--intuition"><span class="box__label">Üç zihin</span>
+    <p>Beginner her yere desen koyar, Intermediate nereye uyacağını görür, Zen aklı nesne ilkelerini düşünür ve desen kendiliğinden belirir.</p>
+  </div>
+  <div class="box box--example"><span class="box__label">Paylaşılan sözlük</span>
+    <p>“Şunu dinleyen nesneler listesi tutan sınıf” yerine “Observer” demek niteliklerini ve kısıtlarını da söyler: <em>say more with less</em>. Desenler tasarım düzeyinde kalmanı sağlar.</p>
+  </div>
+  <div data-exam-ref="final-2026-q5"></div>
+</section>
+
+</article>
+
+<script>
+(function () {
+  const el = document.getElementById("cse351-state-lab");
+  if (!el || !window.Lab) return;
+  const frames = [];
+  const machine = { count: 2, state: null };
+  const S = {
+    NoQuarter: { insertQuarter() { machine.state = "HasQuarter"; return "Para kabul edildi."; }, ejectQuarter: () => "Para atmadın ki.", turnCrank: () => "Çevirdin ama para yok." },
+    HasQuarter: { insertQuarter: () => "İkinci parayı atamazsın.", ejectQuarter() { machine.state = "NoQuarter"; return "Para iade edildi."; }, turnCrank() { machine.state = "Sold"; return "Kol çevrildi…"; } },
+    Sold: { dispense() { machine.count--; machine.state = machine.count > 0 ? "NoQuarter" : "SoldOut"; return "Sakız düştü."; } },
+    SoldOut: { insertQuarter: () => "Makine boş, para kabul edilmiyor.", ejectQuarter: () => "Para atmadın ki.", turnCrank: () => "Çevirdin ama sakız yok." }
+  };
+  machine.state = "NoQuarter";
+  const names = Object.keys(S);
+  const snap = (caption) => frames.push({ at: names.indexOf(machine.state), count: machine.count, caption });
+  const act = (a) => {
+    const from = machine.state;
+    const msg = S[from][a]();
+    snap("<code>" + from + "State." + a + "()</code>: " + msg + (from === machine.state ? " <strong>Durum değişmedi.</strong>" : " Yeni durum: <strong>" + machine.state + "</strong>."));
+    if (machine.state === "Sold") act("dispense");
+  };
+  snap("Makine 2 sakızla <strong>NoQuarter</strong> durumunda.");
+  ["turnCrank", "insertQuarter", "insertQuarter", "turnCrank", "insertQuarter", "turnCrank", "insertQuarter"].forEach(act);
+  Lab.stepper(el, { title: "GumballMachine: context delege eder", frames, interval: 1800,
+    render(f, i, stage) {
+      stage.innerHTML = Lab.arrayView(names, { marks: { [f.at]: "swap" }, pointers: { state: f.at }, hideIndex: true }) + "<p><strong>Kalan sakız:</strong> " + f.count + "</p>";
+    } });
+})();
+</script>

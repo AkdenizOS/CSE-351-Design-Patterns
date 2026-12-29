@@ -1,0 +1,116 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--vize">Vize</span>
+    <span class="src">05 · <a href="https://github.com/AkdenizOS/CSE-351-Design-Patterns/blob/main/resources/slides/05-singleton-pattern.pdf" target="_blank" rel="noopener noreferrer">Singleton slaytı (PDF) ↗</a></span>
+  </div>
+  <h1>Singleton Deseni</h1>
+  <p class="lead">Tek sınıflık en kısa desen, en çok tuzak: private constructor, getInstance(), iki thread’in yarışı ve üç çözüm.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="klasik" data-min="4">
+  <h2>Klasik Singleton</h2>
+  <p>Thread pool, cache, log nesnesi, sürücü: bunlardan ikincisi yaratılırsa kaynak israfı ya da tutarsız sonuç çıkar.</p>
+  <pre><code>public class Singleton {
+  private static Singleton uniqueInstance;      // tek örnek
+  private Singleton() {}                        // dışarıdan new yok
+  public static Singleton getInstance() {       // global erişim noktası
+    if (uniqueInstance == null) {
+      uniqueInstance = new Singleton();         // lazy instantiation
+    }
+    return uniqueInstance;
+  }
+}</code></pre>
+  <div class="box box--rule"><span class="box__label">Tanım · Singleton</span>
+    <p>Bir sınıfın <strong>yalnız bir örneği</strong> olmasını sağlar ve ona <strong>global bir erişim noktası</strong> verir.</p>
+  </div>
+  <div class="box box--trap"><span class="box__label">private, protected değil</span>
+    <p>Constructor <code>protected</code> olursa alt sınıflar ve aynı paketteki kodlar <code>new</code> diyebilir; tek örnek garantisi biter. <code>getInstance()</code> <strong>static</strong> olmalı: elinde nesne yokken çağırman gerekiyor.</p>
+  </div>
+  <div class="quiz" id="cse351-singleton-q1">
+    <p class="quiz__q"><code>getInstance()</code> neden static?</p>
+    <button class="quiz__opt">Daha hızlı olduğu için<span class="why">Amaç hız değil.</span></button>
+    <button class="quiz__opt" data-correct>Henüz nesne yokken sınıf adıyla çağrılabilsin diye<span class="why">Constructor private; nesneye ulaşmanın tek yolu sınıfın kendisi.</span></button>
+    <button class="quiz__opt">Java’da her getter static olduğu için<span class="why">Böyle bir kural yok.</span></button>
+  </div>
+</section>
+
+<section class="lsec" id="yaris" data-min="5">
+  <h2>Canlı izleme: iki thread, iki kazan</h2>
+  <p>Çikolata kazanı doluyken yeniden dolduruldu. Suçlu: <code>if</code> ile atama arasına giren ikinci thread. JVM sen ol, hangi adımda işin bozulduğunu bul.</p>
+  <div id="cse351-singleton-lab"></div>
+</section>
+
+<section class="lsec" id="cozumler" data-min="5">
+  <h2>Üç çözüm</h2>
+  <div class="table-wrap"><table><thead><tr><th>Çözüm</th><th>Nasıl</th><th>Ne zaman</th></tr></thead><tbody><tr><td><code>synchronized getInstance()</code></td><td>Metoda kilit</td><td>Performans kritik değilse: basit ve kesin çalışır</td></tr><tr><td>Eager instantiation</td><td><code>private static Singleton u = new Singleton();</code></td><td>Örnek hep kullanılacaksa ya da yaratması ucuzsa</td></tr><tr><td>Double-checked locking</td><td><code>volatile</code> + iki null kontrolü</td><td>Performans kritikse; Java 5 ve sonrası</td></tr></tbody></table></div>
+  <pre><code>private volatile static Singleton uniqueInstance;
+public static Singleton getInstance() {
+  if (uniqueInstance == null) {              // 1. kontrol: kilitsiz, hızlı
+    synchronized (Singleton.class) {
+      if (uniqueInstance == null) {          // 2. kontrol: kilit altında
+        uniqueInstance = new Singleton();
+      }
+    }
+  }
+  return uniqueInstance;
+}</code></pre>
+  <div class="box box--intuition"><span class="box__label">Kilit yalnız ilk seferde lazım</span>
+    <p>Örnek bir kez yaratıldıktan sonra <code>synchronized</code> metot her çağrıda boşuna bedel öder; slayt yavaşlamayı 100 kata kadar verir. Double-checked locking kilidi yalnız ilk yaratımda kullanır.</p>
+  </div>
+  <div class="quiz" id="cse351-singleton-q2">
+    <p class="quiz__q">Double-checked locking’de içteki ikinci null kontrolü silinirse?</p>
+    <button class="quiz__opt">Sorun olmaz, dıştaki yeter<span class="why">İki thread dış kontrolü birlikte geçebilir.</span></button>
+    <button class="quiz__opt" data-correct>Kilidi bekleyen thread ikinci bir örnek yaratabilir<span class="why">Kilidi aldığında örnek zaten vardır ama artık bakmıyordur.</span></button>
+    <button class="quiz__opt">Kod derlenmez<span class="why">Derlenir, sessizce yanlış çalışır.</span></button>
+  </div>
+  <div data-exam-ref="gecmis-final-q6"></div>
+</section>
+
+<section class="lsec" id="elestiri" data-min="3">
+  <h2>Singleton’a yöneltilen eleştiriler</h2>
+  <ul><li><strong>Single Responsibility ihlali:</strong> hem asıl işini hem kendi örneğini yönetir.</li><li><strong>Alt sınıflama zor:</strong> constructor private, örnek static.</li><li><strong>Class loader:</strong> iki yükleyici iki ayrı örnek üretebilir.</li><li><strong>Test zorluğu:</strong> global durum testler arasında sızar.</li></ul>
+  <div class="box box--example"><span class="box__label">Global değişkenden farkı</span>
+    <p>Global değişken yalnız erişim sağlar, <em>tekliği garanti etmez</em> ve genelde baştan yaratılır. Singleton tekliği garanti eder ve örneği ihtiyaç anında yaratabilir.</p>
+  </div>
+</section>
+
+</article>
+
+<script>
+(function () {
+  const el = document.getElementById("cse351-singleton-lab");
+  if (!el || !window.Lab) return;
+  const code = ["if (uniqueInstance == null) {", "  uniqueInstance = new ChocolateBoiler();", "}", "return uniqueInstance;"];
+  function run(schedule, title) {
+    const shared = { ref: null }, made = [], frames = [];
+    const threads = { A: { pc: 0, got: null }, B: { pc: 0, got: null } };
+    schedule.forEach((t) => {
+      const th = threads[t], line = th.pc;
+      let caption;
+      if (line === 0) {
+        const isNull = shared.ref === null;
+        th.pc = isNull ? 1 : 3;
+        caption = "Thread " + t + " kontrol etti: " + (isNull ? "<strong>null</strong>, içeri giriyor." : "dolu, doğrudan return’e gidiyor.");
+      } else if (line === 1) {
+        made.push("Boiler#" + (made.length + 1)); shared.ref = made[made.length - 1]; th.pc = 3;
+        caption = "Thread " + t + " <strong>" + shared.ref + "</strong> yarattı." + (made.length > 1 ? " İkinci kazan! Tek örnek garantisi bozuldu." : "");
+      } else {
+        th.got = shared.ref; th.pc = 4;
+        caption = "Thread " + t + " " + th.got + " aldı.";
+      }
+      frames.push({ title, line, caption, made: made.slice(), a: threads.A.got, b: threads.B.got });
+    });
+    return frames;
+  }
+  const frames = run(["A", "A", "A", "B", "B"], "Şanslı sıra").concat(run(["A", "B", "A", "A", "B", "B"], "Yarış (race condition)"));
+  Lab.stepper(el, { title: "Senkronize edilmemiş getInstance()", frames, interval: 1800,
+    render(f, i, stage) {
+      const marks = f.made.length > 1 ? { 1: "big" } : { 0: "done" };
+      stage.innerHTML = "<p><strong>" + f.title + "</strong></p>" + Lab.codeView(code, f.line) +
+        "<p><strong>Yaratılan nesneler</strong></p>" + (f.made.length ? Lab.arrayView(f.made, { marks, hideIndex: true }) : "<p>(yok)</p>") +
+        "<p>A’nın elindeki: " + (f.a || "–") + " · B’nin elindeki: " + (f.b || "–") + "</p>";
+    } });
+})();
+</script>

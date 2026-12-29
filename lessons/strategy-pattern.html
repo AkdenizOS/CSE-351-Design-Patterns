@@ -1,0 +1,116 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--vize">Vize</span>
+    <span class="src">00–01 · <a href="https://github.com/AkdenizOS/CSE-351-Design-Patterns/blob/main/resources/slides/00-welcome-to-objectville.pdf" target="_blank" rel="noopener noreferrer">OO temelleri (PDF) ↗</a> · <a href="https://github.com/AkdenizOS/CSE-351-Design-Patterns/blob/main/resources/slides/00-uml-diagrams.pdf" target="_blank" rel="noopener noreferrer">UML (PDF) ↗</a> · <a href="https://github.com/AkdenizOS/CSE-351-Design-Patterns/blob/main/resources/slides/01-strategy-pattern.pdf" target="_blank" rel="noopener noreferrer">Strategy slaytı (PDF) ↗</a></span>
+  </div>
+  <h1>OO Temelleri, UML ve Strategy</h1>
+  <p class="lead">SimUDuck’ın uçan plastik ördeklerinden yola çıkıp ilk üç tasarım ilkesini ve davranışı çalışma zamanında değiştiren Strategy desenini kuruyoruz.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="oo-ve-uml" data-min="4">
+  <h2>Isınma: OO sözlüğü ve UML okuma</h2>
+  <p>Desenlerin hepsi dört OO kavramının üstüne kurulur: <strong>abstraction</strong>, <strong>encapsulation</strong>, <strong>inheritance</strong>, <strong>polymorphism</strong>. Desen sorularında asıl iş, bir UML şeklindeki okları doğru okumaktır.</p>
+  <div class="table-wrap"><table><thead><tr><th>İlişki</th><th>Kod karşılığı</th><th>UML gösterimi</th></tr></thead><tbody><tr><td>IS-A (kalıtım)</td><td><code>class MallardDuck extends Duck</code></td><td>düz çizgi, içi boş üçgen</td></tr><tr><td>IMPLEMENTS</td><td><code>class Quack implements QuackBehavior</code></td><td>kesikli çizgi, içi boş üçgen</td></tr><tr><td>HAS-A (kompozisyon)</td><td><code>FlyBehavior flyBehavior;</code></td><td>sahip olandan tutulana ok</td></tr></tbody></table></div>
+  <div class="box box--rule"><span class="box__label">Kural · Sık sorulan üç tanım</span>
+    <ul><li><strong>Superclass = parent class = base class:</strong> miras alınan sınıf.</li><li><strong>Override:</strong> miras alınan metodu aynı imzayla yeniden yazmak. <strong>Overload:</strong> aynı ada farklı parametre listesi vermek.</li><li><strong>Soyut sınıfın adı</strong> UML’de <em>italik</em> yazılır.</li></ul>
+  </div>
+  <div data-exam-ref="quiz1-2021-q04"></div>
+</section>
+
+<section class="lsec" id="simuduck" data-min="4">
+  <h2>Kalıtım neden yetmedi?</h2>
+  <p><code>Duck</code> üst sınıfında <code>quack()</code> ve <code>swim()</code> var; bütün ördekler bunları miras alıyor. Yöneticiler uçan ördek isteyince <code>fly()</code> da üst sınıfa eklendi. Sonuç: ekranda uçan <strong>plastik ördekler</strong>.</p>
+  <div class="box box--intuition"><span class="box__label">Ne ters gitti?</span>
+    <p>Üst sınıfta yapılan <em>yerel</em> bir değişiklik, <em>yerel olmayan</em> bir yan etki üretti. Kalıtım “hepsine ver” demektir; oysa uçma, ördekten ördeğe değişen bir davranış.</p>
+  </div>
+  <p>Peki <code>Flyable</code> ve <code>Quackable</code> arayüzleri? Yalnız uçanlar uygular, plastik ördek sorunu çözülür. Ama arayüz kod taşımadığı için aynı uçma kodu onlarca alt sınıfa kopyalanır: <strong>kod yeniden kullanımı ölür</strong>.</p>
+  <div class="box box--rule"><span class="box__label">Üç ilke</span>
+    <ol><li><strong>Encapsulate what varies.</strong> Değişeni bul, sabit kalandan ayır.</li><li><strong>Program to an interface, not an implementation.</strong> Buradaki “interface” Java anahtar sözcüğü değil <em>supertype</em> demektir; soyut sınıf da olur.</li><li><strong>Favor composition over inheritance.</strong> HAS-A çoğu zaman IS-A’dan esnektir.</li></ol>
+  </div>
+  <div class="quiz" id="cse351-strategy-q1">
+    <p class="quiz__q">“Program to an interface” ilkesine hangi satır uyar?</p>
+    <button class="quiz__opt"><code>MallardDuck d = new MallardDuck();</code><span class="why">Değişkenin tipi somut sınıf; başka bir ördek atayamazsın.</span></button>
+    <button class="quiz__opt" data-correct><code>Duck d = new MallardDuck();</code><span class="why">Değişken üst tipte. Duck soyut sınıf olsa da ilke sağlanır; Java interface’i şart değildir.</span></button>
+    <button class="quiz__opt"><code>FlyWithWings f = new FlyWithWings();</code><span class="why">Davranış somut sınıfa bağlandı, FlyBehavior tipi kullanılmalıydı.</span></button>
+  </div>
+</section>
+
+<section class="lsec" id="strategy-kodu" data-min="5">
+  <h2>Strategy: davranışı nesne yap</h2>
+  <p>Değişen iki davranışı <code>Duck</code>’tan çıkarıp kendi sınıf ailelerine koyuyoruz. Ördek artık uçmayı <em>bilmez</em>; elindeki davranış nesnesine <strong>delege eder</strong>.</p>
+  <pre><code>public interface FlyBehavior { void fly(); }
+public class FlyWithWings implements FlyBehavior { public void fly() { System.out.println("Uçuyorum"); } }
+public class FlyNoWay     implements FlyBehavior { public void fly() { System.out.println("Uçamam"); } }
+
+public abstract class Duck {
+  FlyBehavior flyBehavior;                                      // HAS-A
+  public void performFly() { flyBehavior.fly(); }               // delegasyon
+  public void setFlyBehavior(FlyBehavior fb) { flyBehavior = fb; }
+}
+public class ModelDuck extends Duck {
+  public ModelDuck() { flyBehavior = new FlyNoWay(); }
+}</code></pre>
+  <div class="box box--rule"><span class="box__label">Tanım · Strategy</span>
+    <p>Bir <strong>algoritma ailesi</strong> tanımlar, her birini <strong>kapsüller</strong> ve birbirinin yerine kullanılabilir kılar. Algoritma, onu kullanan istemciden <strong>bağımsız</strong> değişir.</p>
+  </div>
+  <div class="box box--trap"><span class="box__label">Sınav tuzağı</span>
+    <p>“Defining a family of <em>objects</em>” Strategy değildir (2021 Quiz 1). Strategy <em>algoritma</em> ailesi, Abstract Factory <em>ürün</em> ailesi tanımlar. Strategy sınıf sayısını da azaltmaz, <strong>artırır</strong>.</p>
+  </div>
+</section>
+
+<section class="lsec" id="strategy-lab" data-min="4">
+  <h2>Canlı izleme: roket takılan ModelDuck</h2>
+  <p>Aşağıda kod gerçekten çalışıyor: aynı <code>ModelDuck</code> nesnesine çalışma zamanında başka bir davranış takılıyor. Her adımdan önce çıktıyı tahmin et.</p>
+  <div id="cse351-strategy-lab"></div>
+  <div class="quiz" id="cse351-strategy-q2">
+    <p class="quiz__q">Yeni bir uçuş türü (planör) istendi. En az hangi değişiklik gerekir?</p>
+    <button class="quiz__opt">Duck sınıfına <code>glide()</code> eklemek<span class="why">Üst sınıfa eklenen her şey tüm ördeklere yayılır.</span></button>
+    <button class="quiz__opt" data-correct><code>FlyBehavior</code>’ı uygulayan yeni bir <code>FlyGliding</code> sınıfı<span class="why">Mevcut davranış ve ördek sınıflarına dokunulmaz; isteyen ördeğe setter ile takılır.</span></button>
+    <button class="quiz__opt">Tüm alt sınıflarda <code>fly()</code> metodunu ezmek<span class="why">Kaçtığımız bakım kâbusu budur.</span></button>
+  </div>
+</section>
+
+<section class="lsec" id="strategy-ozet" data-min="3">
+  <h2>Neden sınavda çıkar?</h2>
+  <p>Senaryo ipuçları: “variants of an algorithm”, “classes differ only in their behavior”, “uzun if/else yerine seçilebilir yöntem”. Ödeme yöntemi, sıralama, sıkıştırma, benzerlik metriği hep Strategy adayıdır.</p>
+  <div class="box box--example"><span class="box__label">Şekilden tanıma</span>
+    <p>Context → arayüz oku ve altında <em>aynı işi farklı yapan</em> sınıflar (BubbleSort, HeapSort, ShellSort) görüyorsan Strategy. <code>execute()</code> ve Receiver görüyorsan Command.</p>
+  </div>
+  <div data-exam-ref="gecmis-final-q8"></div>
+</section>
+
+</article>
+
+<script>
+(function () {
+  const el = document.getElementById("cse351-strategy-lab");
+  if (!el || !window.Lab) return;
+  const FlyNoWay = { name: "FlyNoWay", fly: () => "Uçamam" };
+  const FlyRocketPowered = { name: "FlyRocketPowered", fly: () => "Roketle uçuyorum!" };
+  const code = [
+    "Duck model = new ModelDuck();",
+    "model.performFly();",
+    "model.setFlyBehavior(new FlyRocketPowered());",
+    "model.performFly();"
+  ];
+  const duck = { flyBehavior: null, performFly() { return this.flyBehavior.fly(); } };
+  const out = [], frames = [];
+  const snap = (line, caption) => frames.push({ line, behavior: duck.flyBehavior.name, out: out.slice(), caption });
+  duck.flyBehavior = FlyNoWay;
+  snap(0, "Constructor davranışı <code>FlyNoWay</code> olarak kurdu.");
+  out.push(duck.performFly());
+  snap(1, "Ördek işi kendisi yapmadı, <code>flyBehavior.fly()</code> çağrısına devretti.");
+  duck.flyBehavior = FlyRocketPowered;
+  snap(2, "Nesne aynı nesne; yalnız tuttuğu referans değişti.");
+  out.push(duck.performFly());
+  snap(3, "Aynı satır, farklı sonuç: bu çalışma zamanı polimorfizmidir.");
+  Lab.stepper(el, { title: "Davranışı çalışma zamanında değiştirmek", frames, interval: 1800,
+    render(f, i, stage) {
+      stage.innerHTML = Lab.codeView(code, f.line) +
+        "<p><strong>model.flyBehavior →</strong> <code>" + f.behavior + "</code></p>" +
+        "<p><strong>Konsol:</strong> " + (f.out.length ? f.out.join(" · ") : "(boş)") + "</p>";
+    } });
+})();
+</script>

@@ -1,0 +1,118 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--final">Final</span>
+    <span class="src">09 · <a href="https://github.com/AkdenizOS/CSE-351-Design-Patterns/blob/main/resources/slides/09-iterator-and-composite-patterns.pdf" target="_blank" rel="noopener noreferrer">Iterator ve Composite slaytı (PDF) ↗</a></span>
+  </div>
+  <h1>Iterator ve Composite</h1>
+  <p class="lead">Biri ArrayList, biri dizi tutan iki menü; sonra menü içinde menü. Koleksiyonu açmadan gezmek ve ağaca tek nesne gibi davranmak.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="iterator" data-min="5">
+  <h2>Iterator: gezmeyi nesneye ver</h2>
+  <p>Lou <code>ArrayList</code>, Mel dizi kullanıyor. Garson her menü için ayrı döngü yazıyor ve iç yapıyı biliyor. Çözüm: her menü kendi gezginini versin.</p>
+  <pre><code>public interface Iterator { boolean hasNext(); Object next(); }
+
+public class DinerMenuIterator implements Iterator {
+  MenuItem[] items; int position = 0;
+  public DinerMenuIterator(MenuItem[] items) { this.items = items; }
+  public boolean hasNext() { return position &lt; items.length &amp;&amp; items[position] != null; }
+  public Object next() { return items[position++]; }
+}
+// Garson artık yalnız Menu ve Iterator arayüzlerini bilir:
+void printMenu(Iterator it) {
+  while (it.hasNext()) System.out.println(((MenuItem) it.next()).getName());
+}</code></pre>
+  <div class="box box--rule"><span class="box__label">Tanım · Iterator</span>
+    <p>Bir aggregate’in elemanlarına, <strong>iç gösterimini açığa çıkarmadan sırayla erişme</strong> yolu sağlar. Gezme sorumluluğunu koleksiyondan alıp iterator’a verir.</p>
+  </div>
+  <ul><li><code>Hashtable</code> doğrudan iterator vermez: <code>menuItems.values().iterator()</code>.</li><li>Geri de gidilebilir: <code>ListIterator.previous()</code>.</li><li><strong>Internal iterator</strong> gezmeyi kendisi yürütür, <strong>external</strong>’da <code>next()</code>’i istemci çağırır.</li><li>Iterator bir <em>sıralama garantisi</em> vermez; sıra koleksiyona bağlıdır.</li></ul>
+  <div data-exam-ref="gecmis-final-q1"></div>
+</section>
+
+<section class="lsec" id="srp" data-min="3">
+  <h2>Single Responsibility Principle</h2>
+  <div class="box box--rule"><span class="box__label">İlke · SRP</span>
+    <p>Bir sınıfın <strong>değişmek için tek nedeni</strong> olmalı. Koleksiyon hem elemanları yönetir hem gezerse iki nedeni olur.</p>
+  </div>
+  <p><strong>Cohesion</strong> (uyum), sınıfın sorumluluklarının ne kadar tek amaca bağlı olduğunu ölçer. SRP’ye uyan sınıfların uyumu yüksektir. Yüksek cohesion iyi, yüksek coupling kötüdür.</p>
+  <div class="quiz" id="cse351-iterator-q1">
+    <p class="quiz__q">SRP en doğrudan hangisiyle ilgilidir?</p>
+    <button class="quiz__opt">Encapsulation<span class="why">Quiz 2’nin çeldiricisi. Kapsülleme veriyi ve değişeni saklamakla ilgilidir.</span></button>
+    <button class="quiz__opt" data-correct>Cohesion<span class="why">Tek değişim nedeni, yüksek uyum demektir.</span></button>
+    <button class="quiz__opt">Polymorphism<span class="why">Bu ilkeyle doğrudan bağı yok.</span></button>
+  </div>
+</section>
+
+<section class="lsec" id="composite" data-min="4">
+  <h2>Composite: menü içinde menü</h2>
+  <p>Tatlı menüsü akşam menüsünün <em>içine</em> girmek istiyor. Dizi <code>MenuItem</code> tutuyor, alt menü sığmıyor. Ağaç gerek.</p>
+  <div class="box box--rule"><span class="box__label">Tanım · Composite</span>
+    <p>Nesneleri <strong>ağaç yapısında</strong> birleştirip <strong>part-whole hiyerarşisi</strong> kurar. İstemci <strong>tek nesneye de bileşime de aynı biçimde</strong> davranır.</p>
+  </div>
+  <div class="table-wrap"><table><thead><tr><th>Rol</th><th>Menüde</th><th>Görevi</th></tr></thead><tbody><tr><td>Component</td><td>MenuComponent</td><td>Ortak tip; varsayılan metotlar UnsupportedOperationException atar</td></tr><tr><td>Leaf</td><td>MenuItem</td><td>Çocuğu yok; getPrice(), isVegetarian()</td></tr><tr><td>Composite</td><td>Menu</td><td>Çocuk tutar; add(), remove(), getChild()</td></tr></tbody></table></div>
+  <div class="box box--trap"><span class="box__label">SRP’yi neden çiğniyor?</span>
+    <p>Component hem ağacı yönetir hem yemek işini yapar: iki sorumluluk. Karşılığında <strong>transparency</strong> (saydamlık) kazanılır; istemci yaprak mı dal mı diye sormaz. Bedel güvenliktir: <code>menuItem.add()</code> derlenir, çalışırken patlar.</p>
+  </div>
+</section>
+
+<section class="lsec" id="composite-lab" data-min="5">
+  <h2>Canlı izleme: CompositeIterator’ın yığını</h2>
+  <p>Bütün ağacı <em>dışarıdan</em> gezmek için her düzeyde nerede kaldığını hatırlamak gerekir. <code>CompositeIterator</code> bunu iterator yığınıyla yapar.</p>
+  <div id="cse351-composite-lab"></div>
+  <div class="box box--intuition"><span class="box__label">NullIterator</span>
+    <p>Yaprağın gezecek bir şeyi yok. <code>null</code> döndürmek yerine <code>hasNext()</code>’i hep <code>false</code> olan bir iterator döndürür; istemci null kontrolü yazmaz (Command’daki NoCommand ile aynı fikir).</p>
+  </div>
+  <div class="quiz" id="cse351-iterator-q2">
+    <p class="quiz__q">Playlist hem şarkı hem playlist içerebiliyor; her biri şarkılarını farklı koleksiyonda tutuyor. Hangi ikili?</p>
+    <button class="quiz__opt">Decorator + Singleton<span class="why">Sorumluluk ekleme ya da tek örnek sorunu yok.</span></button>
+    <button class="quiz__opt" data-correct>Composite + Iterator<span class="why">İç içe yapı Composite’i, farklı koleksiyonları aynı biçimde gezmek Iterator’ı ister. 2025–26 finalinin ilk sorusu.</span></button>
+    <button class="quiz__opt">Strategy + Facade<span class="why">Algoritma seçimi ya da alt sistem basitleştirme yok.</span></button>
+  </div>
+  <div data-exam-ref="final-2026-q1"></div>
+</section>
+
+</article>
+
+<script>
+(function () {
+  const el = document.getElementById("cse351-composite-lab");
+  if (!el || !window.Lab) return;
+  const menu = (name, children) => ({ name, children });
+  const item = (name) => ({ name });
+  const all = menu("ALL MENUS", [
+    menu("PANCAKE", [item("Waffle")]),
+    menu("DINER", [item("Pasta"), menu("DESSERT", [item("Apple Pie")])])
+  ]);
+  const iter = (node) => ({ of: node.name, list: node.children || [], pos: 0,
+    hasNext() { return this.pos < this.list.length; }, next() { return this.list[this.pos++]; } });
+  const stack = [iter(all)], visited = [], frames = [];
+  const snap = (caption) => frames.push({ stack: stack.map((s) => s.of + " " + s.pos + "/" + s.list.length), visited: visited.slice(), caption });
+  function hasNext() {
+    while (stack.length && !stack[stack.length - 1].hasNext()) {
+      const done = stack.pop();
+      snap("<code>" + done.of + "</code> bitti, iterator’ı yığından çıktı.");
+    }
+    return stack.length > 0;
+  }
+  snap("Yığında yalnız kökün iterator’ı var.");
+  while (hasNext()) {
+    const c = stack[stack.length - 1].next();
+    visited.push(c.name);
+    if (c.children) {
+      stack.push(iter(c));
+      snap("<code>next()</code> → <strong>" + c.name + "</strong>. Bu bir Menu: iterator’ı yığına atıldı.");
+    } else snap("<code>next()</code> → <strong>" + c.name + "</strong>. Yaprak, yığın büyümedi.");
+  }
+  snap("Yığın boş: <code>hasNext()</code> false, gezi bitti.");
+  Lab.stepper(el, { title: "ALL MENUS ağacını dışarıdan gezmek", frames, interval: 1700,
+    render(f, i, stage) {
+      const top = f.stack.length - 1, marks = {};
+      if (top >= 0) marks[top] = "swap";
+      stage.innerHTML = "<p>ALL MENUS → [ PANCAKE → [Waffle], DINER → [Pasta, DESSERT → [Apple Pie]] ]</p><p><strong>Iterator yığını (konum/uzunluk)</strong></p>" +
+        (f.stack.length ? Lab.arrayView(f.stack, { marks, pointers: { tepe: top }, hideIndex: true }) : "<p>(boş)</p>") +
+        "<p><strong>Dönenler:</strong> " + (f.visited.join(" → ") || "–") + "</p>";
+    } });
+})();
+</script>

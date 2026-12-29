@@ -1,0 +1,105 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--vize">Vize</span>
+    <span class="src">06 · <a href="https://github.com/AkdenizOS/CSE-351-Design-Patterns/blob/main/resources/slides/06-command-pattern.pdf" target="_blank" rel="noopener noreferrer">Command slaytı (PDF) ↗</a></span>
+  </div>
+  <h1>Command Deseni</h1>
+  <p class="lead">Bir isteği nesneye çeviriyoruz: kumanda ne yaptığını bilmeden düğmeye basar. Bonus: undo, makro, kuyruk ve log.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="lokanta" data-min="4">
+  <h2>Lokanta benzetmesi ve roller</h2>
+  <p>Müşteri siparişi yazar, garson fişi tezgâha koyup <code>orderUp()</code> der, aşçı yemeği yapar. Garson yemeğin nasıl yapıldığını bilmez; <strong>fiş</strong> isteği taşır.</p>
+  <div class="table-wrap"><table><thead><tr><th>Lokanta</th><th>Command deseni</th><th>Kumanda örneği</th></tr></thead><tbody><tr><td>Müşteri</td><td>Client</td><td>RemoteLoader</td></tr><tr><td>Sipariş fişi</td><td>Command</td><td>LightOnCommand</td></tr><tr><td>Garson</td><td>Invoker</td><td>RemoteControl</td></tr><tr><td>Aşçı</td><td>Receiver</td><td>Light</td></tr><tr><td>takeOrder()</td><td>setCommand()</td><td>setCommand()</td></tr><tr><td>orderUp()</td><td>execute()</td><td>execute()</td></tr></tbody></table></div>
+  <div class="box box--rule"><span class="box__label">Tanım · Command</span>
+    <p>Bir <strong>isteği nesne olarak kapsüller</strong>. Böylece başka nesneleri farklı isteklerle parametreleyebilir, istekleri kuyruğa alabilir ya da loglayabilir ve geri alınabilir işlemleri destekleyebilirsin.</p>
+  </div>
+  <div class="quiz" id="cse351-command-q1">
+    <p class="quiz__q">Invoker, Receiver hakkında ne bilir?</p>
+    <button class="quiz__opt">Sınıfını ve metot adlarını<span class="why">Bilseydi kumanda her yeni cihazda değişirdi.</span></button>
+    <button class="quiz__opt" data-correct>Hiçbir şey; yalnız Command arayüzünü bilir<span class="why">Aracı ConcreteCommand’dır. UML’de Invoker ile Receiver arasında çizgi olmaz.</span></button>
+    <button class="quiz__opt">Yalnız constructor’ını<span class="why">Receiver’ı Command’a veren Client’tır.</span></button>
+  </div>
+  <div data-exam-ref="final-2026-q2"></div>
+</section>
+
+<section class="lsec" id="kod" data-min="4">
+  <h2>Kumandanın kodu</h2>
+  <pre><code>public interface Command { void execute(); void undo(); }
+
+public class LightOnCommand implements Command {
+  Light light;                                        // Receiver
+  public LightOnCommand(Light light) { this.light = light; }
+  public void execute() { light.on(); }
+  public void undo()    { light.off(); }              // execute'un tersi
+}
+public class RemoteControl {                          // Invoker
+  Command[] onCommands = new Command[7];
+  Command undoCommand = new NoCommand();
+  public void onButtonWasPushed(int slot) {
+    onCommands[slot].execute();
+    undoCommand = onCommands[slot];
+  }
+  public void undoButtonWasPushed() { undoCommand.undo(); }
+}</code></pre>
+  <div class="box box--rule"><span class="box__label">Null object · NoCommand</span>
+    <p>Boş slotlara hiçbir şey yapmayan <code>NoCommand</code> konur. Her basışta <code>if (cmd != null)</code> yazmaktan kurtulursun.</p>
+  </div>
+</section>
+
+<section class="lsec" id="command-lab" data-min="5">
+  <h2>Canlı izleme: çok adımlı undo</h2>
+  <p>Tek <code>undoCommand</code> yalnız son işlemi geri alır. Birden çok adım için çalıştırılan komutlar <strong>yığına</strong> (stack) atılır. Vantilatör önceki hızını <code>prevSpeed</code> alanında saklar.</p>
+  <div id="cse351-command-lab"></div>
+  <div class="box box--trap"><span class="box__label">2021–22 finali</span>
+    <p>“Komut geçmişi için uygun veri yapısı?” Cevap <strong>Stack</strong>: son yapılan ilk geri alınır (LIFO). “Linked list” cazip ama yanlış şık.</p>
+  </div>
+</section>
+
+<section class="lsec" id="kullanimlar" data-min="4">
+  <h2>Makro, kuyruk ve log</h2>
+  <ul><li><strong>MacroCommand:</strong> bir <code>Command[]</code> tutar, <code>execute()</code> hepsini çalıştırır. Kendisi de bir Command’dır; Parti Modu tek düğmeye sığar.</li><li><strong>Kuyruk:</strong> thread’ler kuyruktan komut alıp <code>execute()</code> çağırır, içeriği bilmez.</li><li><strong>Log:</strong> <code>store()</code> ile diske yaz, çökme sonrası <code>load()</code> edip sırayla yeniden çalıştır.</li></ul>
+  <div class="box box--trap"><span class="box__label">Makro undo’su kendiliğinden gelmez</span>
+    <p><code>MacroCommand.undo()</code> metodunu da yazman, içindeki komutların <code>undo()</code>’sunu çağırman gerekir. “Automatically handle undo” şıkkı bu yüzden yanlıştır.</p>
+  </div>
+  <div class="quiz" id="cse351-command-q2">
+    <p class="quiz__q">Command’ın sistem genişlerken sağladığı asıl kazanç nedir?</p>
+    <button class="quiz__opt">Sınıf sayısı azalır<span class="why">Tersine, her eylem için bir sınıf eklenir.</span></button>
+    <button class="quiz__opt" data-correct>Yeni komut, mevcut kod değişmeden eklenir<span class="why">Invoker yalnız arayüze bağlıdır (Open-Closed).</span></button>
+    <button class="quiz__opt">Receiver’a gerek kalmaz<span class="why">İşi yapan yine Receiver’dır.</span></button>
+  </div>
+  <div data-exam-ref="gecmis-final-q7"></div>
+</section>
+
+</article>
+
+<script>
+(function () {
+  const el = document.getElementById("cse351-command-lab");
+  if (!el || !window.Lab) return;
+  const light = { on: false }, fan = { speed: "OFF" };
+  const lightOn = () => ({ name: "LightOn", execute() { light.on = true; }, undo() { light.on = false; } });
+  const fanSet = (speed) => ({ name: "Fan" + speed, prev: null,
+    execute() { this.prev = fan.speed; fan.speed = speed; }, undo() { fan.speed = this.prev; } });
+  const history = [], frames = [];
+  const snap = (caption) => frames.push({ stack: history.map((c) => c.name + (c.prev ? " (prev " + c.prev + ")" : "")), light: light.on, fan: fan.speed, caption });
+  const press = (c) => { c.execute(); history.push(c); snap("<code>" + c.name + ".execute()</code> çalıştı ve yığına atıldı."); };
+  const undo = () => {
+    if (!history.length) { snap("Yığın boş: geri alınacak komut kalmadı."); return; }
+    const c = history.pop(); c.undo();
+    snap("Yığının tepesinden <code>" + c.name + "</code> çıktı, <code>undo()</code> çalıştı.");
+  };
+  snap("Başlangıç: ışık kapalı, vantilatör OFF, geçmiş boş.");
+  press(lightOn()); press(fanSet("HIGH")); press(fanSet("MEDIUM"));
+  undo(); undo(); undo(); undo();
+  Lab.stepper(el, { title: "Undo yığını", frames, interval: 1600,
+    render(f, i, stage) {
+      const top = f.stack.length - 1, marks = {};
+      if (top >= 0) marks[top] = "swap";
+      stage.innerHTML = "<p><strong>Işık:</strong> " + (f.light ? "açık" : "kapalı") + " · <strong>Vantilatör:</strong> " + f.fan + "</p><p><strong>Geçmiş yığını</strong></p>" +
+        (f.stack.length ? Lab.arrayView(f.stack, { marks, pointers: { tepe: top }, hideIndex: true }) : "<p>(boş)</p>");
+    } });
+})();
+</script>

@@ -1,0 +1,372 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AkdenizOS/.github/main/schemas/course.schema.json",
+ "version": 2,
+ "code": "CSE 351",
+ "slug": "cse-351",
+ "repo": "CSE-351-Design-Patterns",
+ "title": "Design Patterns",
+ "program": "cse",
+ "year": 3,
+ "lead": "Head First yaklaşımıyla 13 temel tasarım deseni ve arkalarındaki OO ilkeleri: çalışan simülatörlü dersler, çözümlü çıkmış sınavlar ve Java kodları.",
+ "start": {
+  "title": "İlk dersten başla",
+  "page": "?konu=strategy-pattern"
+ },
+ "questions": "exams/questions.json",
+ "parts": [
+  {
+   "id": "vize-konulari",
+   "title": "Vize konuları (01–06)",
+   "note": "Strategy, Observer, Decorator, Factory, Singleton ve Command",
+   "exam": "vize",
+   "items": [
+    {
+     "kind": "lesson",
+     "slug": "strategy-pattern",
+     "file": "lessons/strategy-pattern.html",
+     "title": "OO Temelleri, UML ve Strategy",
+     "lecture": "00–01",
+     "min": 20,
+     "desc": "SimUDuck, ilk üç tasarım ilkesi, UML okları ve çalışma zamanında değişen davranış.",
+     "tags": [
+      "Strategy",
+      "UML",
+      "composition",
+      "encapsulate what varies"
+     ]
+    },
+    {
+     "kind": "lesson",
+     "slug": "observer-pattern",
+     "file": "lessons/observer-pattern.html",
+     "title": "Observer Deseni",
+     "lecture": "02",
+     "min": 17,
+     "desc": "Bire çok bağımlılık, gevşek bağlılık, push/pull ve java.util.Observable’ın kusurları.",
+     "tags": [
+      "Observer",
+      "loose coupling",
+      "push",
+      "pull"
+     ]
+    },
+    {
+     "kind": "lesson",
+     "slug": "decorator-pattern",
+     "file": "lessons/decorator-pattern.html",
+     "title": "Decorator Deseni",
+     "lecture": "03",
+     "min": 18,
+     "desc": "Sınıf patlaması, Open-Closed ilkesi, özyinelemeli cost() ve java.io.",
+     "tags": [
+      "Decorator",
+      "Open-Closed",
+      "java.io"
+     ]
+    },
+    {
+     "kind": "lesson",
+     "slug": "factory-patterns",
+     "file": "lessons/factory-patterns.html",
+     "title": "Factory Desenleri ve Dependency Inversion",
+     "lecture": "04",
+     "min": 18,
+     "desc": "Simple Factory, Factory Method, Abstract Factory ve DIP karşılaştırmalı.",
+     "tags": [
+      "Factory Method",
+      "Abstract Factory",
+      "Simple Factory",
+      "DIP"
+     ]
+    },
+    {
+     "kind": "lesson",
+     "slug": "singleton-pattern",
+     "file": "lessons/singleton-pattern.html",
+     "title": "Singleton Deseni",
+     "lecture": "05",
+     "min": 17,
+     "desc": "getInstance(), iki thread’in yarışı ve double-checked locking.",
+     "tags": [
+      "Singleton",
+      "synchronized",
+      "double-checked locking"
+     ]
+    },
+    {
+     "kind": "lesson",
+     "slug": "command-pattern",
+     "file": "lessons/command-pattern.html",
+     "title": "Command Deseni",
+     "lecture": "06",
+     "min": 17,
+     "desc": "Invoker ve Receiver ayrımı, undo yığını, makro komut, kuyruk ve log.",
+     "tags": [
+      "Command",
+      "undo",
+      "MacroCommand",
+      "NoCommand"
+     ]
+    },
+    {
+     "kind": "questions",
+     "title": "2023 Vizesi",
+     "hash": "2023-vize",
+     "count": 35
+    },
+    {
+     "kind": "questions",
+     "title": "Vize (yılı belirsiz)",
+     "hash": "tarihsiz-vize",
+     "count": 20
+    },
+    {
+     "kind": "questions",
+     "title": "2021 Quiz 1",
+     "hash": "2021-quiz-1",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "final-konulari",
+   "title": "Final konuları (07–11)",
+   "note": "Adapter, Facade, Template Method, Iterator, Composite, State ve desen kataloğu",
+   "exam": "final",
+   "items": [
+    {
+     "kind": "lesson",
+     "slug": "adapter-and-facade",
+     "file": "lessons/adapter-and-facade.html",
+     "title": "Adapter, Facade ve Least Knowledge",
+     "lecture": "07",
+     "min": 14,
+     "desc": "Dönüştürmek mi basitleştirmek mi? Law of Demeter ihlalini satır satır bulma.",
+     "tags": [
+      "Adapter",
+      "Facade",
+      "Law of Demeter"
+     ]
+    },
+    {
+     "kind": "lesson",
+     "slug": "template-method",
+     "file": "lessons/template-method.html",
+     "title": "Template Method ve Hollywood İlkesi",
+     "lecture": "08",
+     "min": 18,
+     "desc": "Algoritma iskeleti, hook metotları, Hollywood ilkesi ve Arrays.sort().",
+     "tags": [
+      "Template Method",
+      "hook",
+      "Hollywood"
+     ]
+    },
+    {
+     "kind": "lesson",
+     "slug": "iterator-and-composite",
+     "file": "lessons/iterator-and-composite.html",
+     "title": "Iterator ve Composite",
+     "lecture": "09",
+     "min": 17,
+     "desc": "Koleksiyonu açmadan gezmek, ağaç yapısı, SRP ve CompositeIterator yığını.",
+     "tags": [
+      "Iterator",
+      "Composite",
+      "SRP",
+      "cohesion"
+     ]
+    },
+    {
+     "kind": "lesson",
+     "slug": "state-and-pattern-catalog",
+     "file": "lessons/state-and-pattern-catalog.html",
+     "title": "State Deseni ve Desen Kataloğu",
+     "lecture": "10–11",
+     "min": 23,
+     "desc": "Sakız makinesi, Strategy ile State farkı, desen sınıflandırması, anti-pattern ve refactoring.",
+     "tags": [
+      "State",
+      "anti-pattern",
+      "refactoring",
+      "GoF"
+     ]
+    },
+    {
+     "kind": "questions",
+     "title": "2025–26 Finali",
+     "hash": "2025-2026-final",
+     "count": 5
+    },
+    {
+     "kind": "questions",
+     "title": "2021–22 Finali",
+     "hash": "2021-2022-final",
+     "count": 13
+    },
+    {
+     "kind": "questions",
+     "title": "Geçmiş finallerden klasik sorular",
+     "hash": "gecmis-final",
+     "count": 8
+    },
+    {
+     "kind": "questions",
+     "title": "2021 Quiz 2",
+     "hash": "2021-quiz-2",
+     "count": 20
+    },
+    {
+     "kind": "questions",
+     "title": "2024 hazırlık soruları",
+     "hash": "2024-hazirlik",
+     "count": 9
+    },
+    {
+     "kind": "questions",
+     "title": "Konu alıştırmaları",
+     "hash": "alistirma",
+     "count": 14
+    }
+   ]
+  }
+ ],
+ "resources": [
+  {
+   "group": "Ders Slaytları",
+   "title": "00 — Course Info",
+   "file": "resources/slides/00-course-info.pdf"
+  },
+  {
+   "group": "Ders Slaytları",
+   "title": "00 — Welcome to Objectville",
+   "file": "resources/slides/00-welcome-to-objectville.pdf"
+  },
+  {
+   "group": "Ders Slaytları",
+   "title": "00 — UML Diagrams",
+   "file": "resources/slides/00-uml-diagrams.pdf"
+  },
+  {
+   "group": "Ders Slaytları",
+   "title": "01 — Strategy",
+   "file": "resources/slides/01-strategy-pattern.pdf"
+  },
+  {
+   "group": "Ders Slaytları",
+   "title": "02 — Observer",
+   "file": "resources/slides/02-observer-pattern.pdf"
+  },
+  {
+   "group": "Ders Slaytları",
+   "title": "03 — Decorator",
+   "file": "resources/slides/03-decorator-pattern.pdf"
+  },
+  {
+   "group": "Ders Slaytları",
+   "title": "04 — Factory",
+   "file": "resources/slides/04-factory-patterns.pdf"
+  },
+  {
+   "group": "Ders Slaytları",
+   "title": "05 — Singleton",
+   "file": "resources/slides/05-singleton-pattern.pdf"
+  },
+  {
+   "group": "Ders Slaytları",
+   "title": "06 — Command",
+   "file": "resources/slides/06-command-pattern.pdf"
+  },
+  {
+   "group": "Ders Slaytları",
+   "title": "07 — Adapter ve Facade",
+   "file": "resources/slides/07-adapter-and-facade-patterns.pdf"
+  },
+  {
+   "group": "Ders Slaytları",
+   "title": "08 — Template Method",
+   "file": "resources/slides/08-template-method-pattern.pdf"
+  },
+  {
+   "group": "Ders Slaytları",
+   "title": "09 — Iterator ve Composite",
+   "file": "resources/slides/09-iterator-and-composite-patterns.pdf"
+  },
+  {
+   "group": "Ders Slaytları",
+   "title": "10 — State",
+   "file": "resources/slides/10-state-pattern.pdf"
+  },
+  {
+   "group": "Ders Slaytları",
+   "title": "11 — Better Living with Patterns",
+   "file": "resources/slides/11-better-living-with-patterns.pdf"
+  },
+  {
+   "group": "Ders Slaytları",
+   "title": "Tüm slaytlar tek PDF",
+   "file": "resources/slides/lecture-notes-merged.pdf"
+  },
+  {
+   "group": "Kitaplar",
+   "title": "Head First Design Patterns (PDF)",
+   "file": "resources/books/head-first-design-patterns.pdf"
+  },
+  {
+   "group": "Kitaplar",
+   "title": "Tasarım Desenleri — Türkçe kaynak (PDF)",
+   "file": "resources/books/tasarim-desenleri-turkce-kaynak.pdf"
+  },
+  {
+   "group": "Notlar ve Şemalar",
+   "title": "Desen sınıflandırması şeması",
+   "file": "resources/notes/classification-hierarchy.png"
+  },
+  {
+   "group": "Notlar ve Şemalar",
+   "title": "Desen notları (PDF)",
+   "file": "resources/notes/pattern-notes/patterns-2.pdf"
+  },
+  {
+   "group": "Notlar ve Şemalar",
+   "title": "Adapter notu (DOCX)",
+   "file": "resources/notes/pattern-notes/adapter.docx"
+  },
+  {
+   "group": "Notlar ve Şemalar",
+   "title": "Decorator notu (DOCX)",
+   "file": "resources/notes/pattern-notes/decorator.docx"
+  },
+  {
+   "group": "Notlar ve Şemalar",
+   "title": "Desenler notu (DOCX)",
+   "file": "resources/notes/pattern-notes/patterns.docx"
+  }
+ ],
+ "assignments": [
+  {
+   "title": "Dönem projesi yönergesi (2025)",
+   "file": "assignments/term-project/term-project-2025.pdf"
+  },
+  {
+   "title": "Dönem projesi yönergesi (2021)",
+   "file": "assignments/term-project/term-project-2021.pdf"
+  },
+  {
+   "title": "2025 örnek proje — chatbot sunum videosu",
+   "file": "assignments/term-project/2025-chatbot/presentation.mp4"
+  },
+  {
+   "title": "2023 örnek proje — otel yönetim sistemi UML",
+   "file": "assignments/term-project/2023-hotel-management-system/uml-diagram.png"
+  },
+  {
+   "title": "2023 örnek proje — sunum (PPTX)",
+   "file": "assignments/term-project/2023-hotel-management-system/presentation.pptx"
+  },
+  {
+   "title": "2023 örnek proje — kaynak kod (ZIP)",
+   "file": "assignments/term-project/2023-hotel-management-system/hms.zip"
+  }
+ ]
+}

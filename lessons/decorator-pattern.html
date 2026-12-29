@@ -1,0 +1,109 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--vize">Vize</span>
+    <span class="src">03 · <a href="https://github.com/AkdenizOS/CSE-351-Design-Patterns/blob/main/resources/slides/03-decorator-pattern.pdf" target="_blank" rel="noopener noreferrer">Decorator slaytı (PDF) ↗</a></span>
+  </div>
+  <h1>Decorator Deseni</h1>
+  <p class="lead">Starbuzz’ın sos patlamasını sarmalayarak çözüyoruz: Open-Closed ilkesi, özyinelemeli cost() ve java.io’nun iç içe akışları.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="sinif-patlamasi" data-min="4">
+  <h2>Sınıf patlaması ve bayraklı üst sınıf</h2>
+  <p>Her kahve ve sos birleşimi için ayrı sınıf açmak (<code>DarkRoastWithMochaAndWhip</code>…) <strong>class explosion</strong>’dır. İkinci deneme, <code>Beverage</code> içine <code>hasMilk()</code>, <code>hasSoy()</code> bayrakları koymak. Bu da kırılgandır:</p>
+  <ul><li>Sos fiyatı değişirse mevcut kod değişir.</li><li>Yeni sos, üst sınıfa yeni metot ve <code>cost()</code> değişikliği demektir.</li><li>Buzlu çay da <code>hasWhip()</code> miras alır.</li><li>Çift mocha ifade edilemez.</li></ul>
+  <div class="box box--rule"><span class="box__label">İlke · Open-Closed</span>
+    <p>Sınıflar <strong>genişletmeye açık, değiştirmeye kapalı</strong> olmalı. Her yere uygulanmaz: ek soyutlama karmaşıklık getirir, bu yüzden <em>değişmesi en olası</em> noktaya odaklan (slayt 11).</p>
+  </div>
+</section>
+
+<section class="lsec" id="tanim" data-min="5">
+  <h2>Sar, devret, üstüne ekle</h2>
+  <div class="box box--rule"><span class="box__label">Tanım · Decorator</span>
+    <p>Bir nesneye <strong>dinamik olarak ek sorumluluk</strong> iliştirir. İşlevi genişletmek için alt sınıflamaya <strong>esnek bir alternatif</strong> sunar.</p>
+  </div>
+  <pre><code>public abstract class CondimentDecorator extends Beverage {
+  public abstract String getDescription();
+}
+public class Mocha extends CondimentDecorator {
+  Beverage beverage;                                   // HAS-A: sarılan nesne
+  public Mocha(Beverage beverage) { this.beverage = beverage; }
+  public String getDescription() { return beverage.getDescription() + ", Mocha"; }
+  public double cost() { return .20 + beverage.cost(); }   // devret + ekle
+}
+
+Beverage b = new DarkRoast();
+b = new Mocha(b);
+b = new Mocha(b);
+b = new Whip(b);</code></pre>
+  <div class="box box--trap"><span class="box__label">“Kompozisyon diyorduk, extends ne arıyor?”</span>
+    <p>Kalıtım burada yalnız <strong>tip eşleştirmesi (type matching)</strong> içindir: sarılmış nesne hâlâ bir <code>Beverage</code> olmalı ki orijinalin yerine geçsin. Davranış ise <strong>kompozisyondan</strong> gelir. Ortak tip Java interface’i de olabilir.</p>
+  </div>
+  <div class="quiz" id="cse351-decorator-q1">
+    <p class="quiz__q">Decorator ile sardığı nesne arasındaki zorunlu koşul nedir?</p>
+    <button class="quiz__opt">Aynı somut sınıftan olmaları<span class="why">Mocha ile DarkRoast farklı sınıflardır.</span></button>
+    <button class="quiz__opt" data-correct>Aynı supertype’a sahip olmaları<span class="why">Böylece istemci sarılmış nesneyi fark etmeden kullanır ve sarma üst üste yapılabilir.</span></button>
+    <button class="quiz__opt">Aynı fiyat aralığında olmaları<span class="why">Yapısal bir koşul değil.</span></button>
+  </div>
+</section>
+
+<section class="lsec" id="decorator-lab" data-min="5">
+  <h2>Canlı izleme: cost() içeri iner, dışarı toplar</h2>
+  <p>Dark Roast (0,99) + çift Mocha (0,20) + Whip (0,10). Çağrı en dıştaki Whip’ten başlar. Toplamı önce kendin bul.</p>
+  <div id="cse351-decorator-lab"></div>
+</section>
+
+<section class="lsec" id="java-io" data-min="4">
+  <h2>Gerçek hayatta: java.io</h2>
+  <pre><code>InputStream in = new LowerCaseInputStream(
+                   new BufferedInputStream(
+                     new FileInputStream("test.txt")));</code></pre>
+  <div class="table-wrap"><table><thead><tr><th>Rol</th><th>Starbuzz</th><th>java.io</th></tr></thead><tbody><tr><td>Component</td><td>Beverage</td><td>InputStream</td></tr><tr><td>Concrete component</td><td>DarkRoast</td><td>FileInputStream</td></tr><tr><td>Abstract decorator</td><td>CondimentDecorator</td><td>FilterInputStream</td></tr><tr><td>Concrete decorator</td><td>Mocha, Whip</td><td>BufferedInputStream, LowerCaseInputStream</td></tr></tbody></table></div>
+  <div class="box box--trap"><span class="box__label">Bedeli</span>
+    <p>Çok sayıda <strong>küçük sınıf/nesne</strong> oluşur, aşırı kullanım karmaşıktır. Ayrıca istemci <em>somut</em> tipe bakıyorsa (<code>instanceof HouseBlend</code>) sarma o kodu bozar.</p>
+  </div>
+  <div class="quiz" id="cse351-decorator-q2">
+    <p class="quiz__q">Yukarıdaki zincirde hangi nesne süslenen (component) nesnedir?</p>
+    <button class="quiz__opt">LowerCaseInputStream<span class="why">En dıştaki decorator.</span></button>
+    <button class="quiz__opt">BufferedInputStream<span class="why">Tamponlama ekleyen bir decorator.</span></button>
+    <button class="quiz__opt" data-correct>FileInputStream<span class="why">En içte baytları gerçekten okuyan somut bileşen odur.</span></button>
+  </div>
+  <div data-exam-ref="quiz2-2021-q14"></div>
+</section>
+
+</article>
+
+<script>
+(function () {
+  const el = document.getElementById("cse351-decorator-lab");
+  if (!el || !window.Lab) return;
+  const frames = [], names = ["Whip", "Mocha", "Mocha", "DarkRoast"];
+  const own = { Whip: 10, Mocha: 20, DarkRoast: 99 };
+  const fmt = (c) => (c / 100).toFixed(2).replace(".", ",");
+  const returned = {};
+  const snap = (at, caption) => frames.push({ at, returned: Object.assign({}, returned), caption });
+  function cost(i) {
+    const n = names[i];
+    if (i === names.length - 1) {
+      returned[i] = own[n];
+      snap(i, "En içteki <code>DarkRoast</code> kimseye devretmez, kendi fiyatını döndürür: " + fmt(own[n]) + ".");
+      return own[n];
+    }
+    snap(i, "<code>" + n + ".cost()</code> çağrıldı; önce sardığı nesneye soruyor.");
+    const inner = cost(i + 1);
+    returned[i] = inner + own[n];
+    snap(i, "<code>" + n + "</code> kendi payını ekledi: " + fmt(inner) + " + " + fmt(own[n]) + " = <strong>" + fmt(returned[i]) + "</strong>.");
+    return returned[i];
+  }
+  cost(0);
+  Lab.stepper(el, { title: "Dıştan içe: Whip(Mocha(Mocha(DarkRoast)))", frames, interval: 1700,
+    render(f, i, stage) {
+      const marks = {};
+      names.forEach((n, k) => { if (k in f.returned) marks[k] = "done"; });
+      stage.innerHTML = Lab.arrayView(names, { marks, pointers: { "cost()": f.at }, hideIndex: true }) +
+        "<p><strong>Dönen ara toplamlar:</strong> " + (Object.keys(f.returned).length
+          ? Object.keys(f.returned).sort((a, b) => b - a).map((k) => names[k] + " → " + fmt(f.returned[k])).join(" · ") : "henüz yok") + "</p>";
+    } });
+})();
+</script>

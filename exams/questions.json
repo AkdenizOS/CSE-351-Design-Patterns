@@ -1,0 +1,4549 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AkdenizOS/.github/main/schemas/questions.schema.json",
+ "version": 2,
+ "groups": [
+  {
+   "id": "2025-2026-final",
+   "title": "2025–26 Finali",
+   "note": "Öğrenci aktarımıyla 5 klasik soru, slaytlara dayalı çözümlerle",
+   "exam": "final",
+   "primary": true
+  },
+  {
+   "id": "2023-vize",
+   "title": "2023 Vizesi",
+   "note": "35 çoktan seçmeli soru; 30 cevap derste işaretlenen çözümden, 5 Command cevabı slaytlardan",
+   "exam": "vize",
+   "primary": true
+  },
+  {
+   "id": "tarihsiz-vize",
+   "title": "Vize (yılı belirsiz)",
+   "note": "Resmî otomatik puanlama anahtarlı 20 soru",
+   "exam": "vize"
+  },
+  {
+   "id": "2021-2022-final",
+   "title": "2021–22 Finali",
+   "note": "Fotoğraflarda görünen ilk 13 soru; cevaplar slayt ve kitapla doğrulandı",
+   "exam": "final"
+  },
+  {
+   "id": "gecmis-final",
+   "title": "Geçmiş finallerden klasik sorular",
+   "note": "Öğrenci derlemesi, yılları belirtilmemiş",
+   "exam": "final"
+  },
+  {
+   "id": "2021-quiz-1",
+   "title": "2021 Quiz 1",
+   "note": "OO temelleri, UML, Strategy ve desen kavramı",
+   "exam": "quiz"
+  },
+  {
+   "id": "2021-quiz-2",
+   "title": "2021 Quiz 2",
+   "note": "Tüm desenler; 6 sorunun cevabı Forms sonuç ekranından",
+   "exam": "quiz"
+  },
+  {
+   "id": "2024-hazirlik",
+   "title": "2024 hazırlık soruları",
+   "note": "Öğrencilerin hatırladığı sorulardan, şıkları yeterli olan 9’u",
+   "exam": "practice"
+  },
+  {
+   "id": "alistirma",
+   "title": "Konu alıştırmaları",
+   "note": "Ders slaytlarından üretilmiş özgün sorular (çıkmış sınav değildir)",
+   "exam": "practice"
+  }
+ ],
+ "topics": [
+  {
+   "id": "strategy-pattern",
+   "title": "OO Temelleri, UML & Strategy",
+   "lesson": "strategy-pattern"
+  },
+  {
+   "id": "observer-pattern",
+   "title": "Observer",
+   "lesson": "observer-pattern"
+  },
+  {
+   "id": "decorator-pattern",
+   "title": "Decorator",
+   "lesson": "decorator-pattern"
+  },
+  {
+   "id": "factory-patterns",
+   "title": "Factory Desenleri & DIP",
+   "lesson": "factory-patterns"
+  },
+  {
+   "id": "singleton-pattern",
+   "title": "Singleton",
+   "lesson": "singleton-pattern"
+  },
+  {
+   "id": "command-pattern",
+   "title": "Command",
+   "lesson": "command-pattern"
+  },
+  {
+   "id": "adapter-and-facade",
+   "title": "Adapter, Facade & Least Knowledge",
+   "lesson": "adapter-and-facade"
+  },
+  {
+   "id": "template-method",
+   "title": "Template Method & Hollywood",
+   "lesson": "template-method"
+  },
+  {
+   "id": "iterator-and-composite",
+   "title": "Iterator & Composite",
+   "lesson": "iterator-and-composite"
+  },
+  {
+   "id": "state-and-pattern-catalog",
+   "title": "State & Desen Kataloğu",
+   "lesson": "state-and-pattern-catalog"
+  }
+ ],
+ "papers": [
+  {
+   "id": "2026-final",
+   "title": "2025–26 Finali · hatırlanan sorular",
+   "term": "2025-2026",
+   "exam": "final",
+   "file": "exams/archive/2025-2026/final-recalled.md",
+   "note": "5 klasik soru; Soru Bankası’nda çözümlü"
+  },
+  {
+   "id": "gecmis-finaller",
+   "title": "Geçmiş finallerde sorulan soru tipleri (derleme)",
+   "exam": "final",
+   "file": "exams/archive/2025-2026/past-question-types.md",
+   "note": "Öğrenci derlemesi; yıl belirtilmemiş"
+  },
+  {
+   "id": "2023-vize",
+   "title": "2023 Vizesi · 35 soru, cevap notlu PDF",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "note": "Cevaplar öğrenci notu; Command soruları (4, 6, 12, 14, 23) cevapsız, 6. soru PDF’te yok"
+  },
+  {
+   "id": "2023-vize-dokum",
+   "title": "2023 Vizesi · metin dökümü",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/transcript.md",
+   "note": "Command soruları eksik"
+  },
+  {
+   "id": "2023-vize-cozum-01",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 01",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/01.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-02",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 02",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/02.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-03",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 03",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/03.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-04",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 04",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/04.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-05",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 05",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/05.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-06",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 06",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/06.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-07",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 07",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/07.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-08",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 08",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/08.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-09",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 09",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/09.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-10",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 10",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/10.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-11",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 11",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/11.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-12",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 12",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/12.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-13",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 13",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/13.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-14",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 14",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/14.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-15",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 15",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/15.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-16",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 16",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/16.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-17",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 17",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/17.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-18",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 18",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/18.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-19",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 19",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/19.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-20",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 20",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/20.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-21",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 21",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/21.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-22",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 22",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/22.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-23",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 23",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/23.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-24",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 24",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/24.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-25",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 25",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/25.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-26",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 26",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/26.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-27",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 27",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/27.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-28",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 28",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/28.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-29",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı 29",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/29.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-cozum-q25",
+   "title": "2023 Vizesi · derste çözüm fotoğrafı Q25",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/class-solution/q25.jpg",
+   "note": "Sınıfta işaretlenen cevaplar"
+  },
+  {
+   "id": "2023-vize-projeksiyon-01",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 01",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/01.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-02",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 02",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/02.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-03",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 03",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/03.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-04",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 04",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/04.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-05",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 05",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/05.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-06",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 06",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/06.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-07",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 07",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/07.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-08",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 08",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/08.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-09",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 09",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/09.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-10",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 10",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/10.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-11",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 11",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/11.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-12",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 12",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/12.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-13",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 13",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/13.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-14",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 14",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/14.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-15",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 15",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/15.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-16",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 16",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/16.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-17",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 17",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/17.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-18",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 18",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/18.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-19",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 19",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/19.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-20",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 20",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/20.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-21",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 21",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/21.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-22",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 22",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/22.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-23",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 23",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/23.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-24",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 24",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/24.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-25",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 25",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/25.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-26",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 26",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/26.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-27",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 27",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/27.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-28",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 28",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/28.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-29",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 29",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/29.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-30",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 30",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/30.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-31",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 31",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/31.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-32",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 32",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/32.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-33",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 33",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/33.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-34",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 34",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/34.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-35",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 35",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/35.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-36",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 36",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/36.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-37",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 37",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/37.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-38",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 38",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/38.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-39",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 39",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/39.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-40",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 40",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/40.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-41",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 41",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/41.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-42",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 42",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/42.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-43",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 43",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/43.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-44",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 44",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/44.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-45",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 45",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/45.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-46",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 46",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/46.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-47",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 47",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/47.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-48",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 48",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/48.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-49",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 49",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/49.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-50",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 50",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/50.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-51",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 51",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/51.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-52",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 52",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/52.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-53",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 53",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/53.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-54",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 54",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/54.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-55",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 55",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/55.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-56",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 56",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/56.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-57",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 57",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/57.jpg"
+  },
+  {
+   "id": "2023-vize-projeksiyon-58",
+   "title": "2023 Vizesi · projeksiyon fotoğrafı 58",
+   "term": "2023-2024",
+   "exam": "vize",
+   "file": "exams/archive/2023-midterm/projector-photos/58.jpg"
+  },
+  {
+   "id": "tarihsiz-vize-q01-q02",
+   "title": "Vize (yılı belirsiz) · Q01–Q02",
+   "exam": "vize",
+   "file": "exams/archive/undated-midterm/q01-q02.jpeg",
+   "note": "Otomatik puanlı ekran; doğru cevaplar işaretli"
+  },
+  {
+   "id": "tarihsiz-vize-q03-q04",
+   "title": "Vize (yılı belirsiz) · Q03–Q04",
+   "exam": "vize",
+   "file": "exams/archive/undated-midterm/q03-q04.jpeg",
+   "note": "Otomatik puanlı ekran; doğru cevaplar işaretli"
+  },
+  {
+   "id": "tarihsiz-vize-q05-q07",
+   "title": "Vize (yılı belirsiz) · Q05–Q07",
+   "exam": "vize",
+   "file": "exams/archive/undated-midterm/q05-q07.jpeg",
+   "note": "Otomatik puanlı ekran; doğru cevaplar işaretli"
+  },
+  {
+   "id": "tarihsiz-vize-q08-q09",
+   "title": "Vize (yılı belirsiz) · Q08–Q09",
+   "exam": "vize",
+   "file": "exams/archive/undated-midterm/q08-q09.jpeg",
+   "note": "Otomatik puanlı ekran; doğru cevaplar işaretli"
+  },
+  {
+   "id": "tarihsiz-vize-q10-q12",
+   "title": "Vize (yılı belirsiz) · Q10–Q12",
+   "exam": "vize",
+   "file": "exams/archive/undated-midterm/q10-q12.jpeg",
+   "note": "Otomatik puanlı ekran; doğru cevaplar işaretli"
+  },
+  {
+   "id": "tarihsiz-vize-q13-q15",
+   "title": "Vize (yılı belirsiz) · Q13–Q15",
+   "exam": "vize",
+   "file": "exams/archive/undated-midterm/q13-q15.jpeg",
+   "note": "Otomatik puanlı ekran; doğru cevaplar işaretli"
+  },
+  {
+   "id": "tarihsiz-vize-q16-q18",
+   "title": "Vize (yılı belirsiz) · Q16–Q18",
+   "exam": "vize",
+   "file": "exams/archive/undated-midterm/q16-q18.jpeg",
+   "note": "Otomatik puanlı ekran; doğru cevaplar işaretli"
+  },
+  {
+   "id": "tarihsiz-vize-q19-q20",
+   "title": "Vize (yılı belirsiz) · Q19–Q20",
+   "exam": "vize",
+   "file": "exams/archive/undated-midterm/q19-q20.jpeg",
+   "note": "Otomatik puanlı ekran; doğru cevaplar işaretli"
+  },
+  {
+   "id": "tarihsiz-vize-dokum",
+   "title": "Vize (yılı belirsiz) · metin dökümü",
+   "exam": "vize",
+   "file": "exams/archive/undated-midterm/transcript.md"
+  },
+  {
+   "id": "2022-final-q01-q02",
+   "title": "2021–22 Finali · Q01–Q02",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/q01-q02.jpg",
+   "note": "İşaretler öğrencinin yanıtıdır, anahtar değildir"
+  },
+  {
+   "id": "2022-final-q03-q04",
+   "title": "2021–22 Finali · Q03–Q04",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/q03-q04.jpg",
+   "note": "İşaretler öğrencinin yanıtıdır, anahtar değildir"
+  },
+  {
+   "id": "2022-final-q05-q07",
+   "title": "2021–22 Finali · Q05–Q07",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/q05-q07.jpg",
+   "note": "İşaretler öğrencinin yanıtıdır, anahtar değildir"
+  },
+  {
+   "id": "2022-final-q08-q09",
+   "title": "2021–22 Finali · Q08–Q09",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/q08-q09.jpg",
+   "note": "İşaretler öğrencinin yanıtıdır, anahtar değildir"
+  },
+  {
+   "id": "2022-final-q10-q11",
+   "title": "2021–22 Finali · Q10–Q11",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/q10-q11.jpg",
+   "note": "İşaretler öğrencinin yanıtıdır, anahtar değildir"
+  },
+  {
+   "id": "2022-final-q12-q13",
+   "title": "2021–22 Finali · Q12–Q13",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/q12-q13.jpg",
+   "note": "İşaretler öğrencinin yanıtıdır, anahtar değildir"
+  },
+  {
+   "id": "2022-final-dokum",
+   "title": "2021–22 Finali · metin dökümü",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/transcript.md",
+   "note": "Q4, Q6, Q9 ve Q12 cevapları hatalı; Soru Bankası’nda düzeltildi"
+  },
+  {
+   "id": "2022-final-kopya-source-2-q01-q02",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-2-q01-q02)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-2-q01-q02.jpg",
+   "note": "Aynı soruların ayrı bir kopyası; dosya içeriği ana fotoğraftan farklı"
+  },
+  {
+   "id": "2022-final-kopya-source-2-q03-q04",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-2-q03-q04)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-2-q03-q04.jpg",
+   "note": "Aynı soruların ayrı bir kopyası; dosya içeriği ana fotoğraftan farklı"
+  },
+  {
+   "id": "2022-final-kopya-source-2-q05-q07",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-2-q05-q07)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-2-q05-q07.jpg",
+   "note": "Aynı soruların ayrı bir kopyası; dosya içeriği ana fotoğraftan farklı"
+  },
+  {
+   "id": "2022-final-kopya-source-2-q08-q09",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-2-q08-q09)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-2-q08-q09.jpg",
+   "note": "Aynı soruların ayrı bir kopyası; dosya içeriği ana fotoğraftan farklı"
+  },
+  {
+   "id": "2022-final-kopya-source-2-q10-q11",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-2-q10-q11)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-2-q10-q11.jpg",
+   "note": "Aynı soruların ayrı bir kopyası; dosya içeriği ana fotoğraftan farklı"
+  },
+  {
+   "id": "2022-final-kopya-source-2-q12-q13",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-2-q12-q13)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-2-q12-q13.jpg",
+   "note": "Aynı soruların ayrı bir kopyası; dosya içeriği ana fotoğraftan farklı"
+  },
+  {
+   "id": "2022-final-kopya-source-3-final-q01-q02",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-3-final-q01-q02)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-3-final-q01-q02.jpeg",
+   "note": "Aynı soruların ayrı bir kopyası; dosya içeriği ana fotoğraftan farklı"
+  },
+  {
+   "id": "2022-final-kopya-source-3-final-q03-q04",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-3-final-q03-q04)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-3-final-q03-q04.jpeg",
+   "note": "Aynı soruların ayrı bir kopyası; dosya içeriği ana fotoğraftan farklı"
+  },
+  {
+   "id": "2022-final-kopya-source-3-final-q05-q07",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-3-final-q05-q07)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-3-final-q05-q07.jpeg",
+   "note": "Aynı soruların ayrı bir kopyası; dosya içeriği ana fotoğraftan farklı"
+  },
+  {
+   "id": "2022-final-kopya-source-3-final-q08-q09",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-3-final-q08-q09)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-3-final-q08-q09.jpeg",
+   "note": "Aynı soruların ayrı bir kopyası; dosya içeriği ana fotoğraftan farklı"
+  },
+  {
+   "id": "2022-final-kopya-source-3-final-q10-q11",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-3-final-q10-q11)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-3-final-q10-q11.jpeg",
+   "note": "Aynı soruların ayrı bir kopyası; dosya içeriği ana fotoğraftan farklı"
+  },
+  {
+   "id": "2022-final-kopya-source-3-final-q12-q13",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-3-final-q12-q13)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-3-final-q12-q13.jpeg",
+   "note": "Aynı soruların ayrı bir kopyası; dosya içeriği ana fotoğraftan farklı"
+  },
+  {
+   "id": "2022-final-kopya-source-3-q01-q02",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-3-q01-q02)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-3-q01-q02.jpg",
+   "note": "Ana fotoğrafla birebir aynı dosya"
+  },
+  {
+   "id": "2022-final-kopya-source-3-q03-q04",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-3-q03-q04)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-3-q03-q04.jpg",
+   "note": "Ana fotoğrafla birebir aynı dosya"
+  },
+  {
+   "id": "2022-final-kopya-source-3-q05-q07",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-3-q05-q07)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-3-q05-q07.jpg",
+   "note": "Ana fotoğrafla birebir aynı dosya"
+  },
+  {
+   "id": "2022-final-kopya-source-3-q08-q09",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-3-q08-q09)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-3-q08-q09.jpg",
+   "note": "Ana fotoğrafla birebir aynı dosya"
+  },
+  {
+   "id": "2022-final-kopya-source-3-q10-q11",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-3-q10-q11)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-3-q10-q11.jpg",
+   "note": "Ana fotoğrafla birebir aynı dosya"
+  },
+  {
+   "id": "2022-final-kopya-source-3-q12-q13",
+   "title": "2021–22 Finali · aynı soruların diğer kopyası (source-3-q12-q13)",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final/copies/source-3-q12-q13.jpg",
+   "note": "Ana fotoğrafla birebir aynı dosya"
+  },
+  {
+   "id": "2021-quiz-1",
+   "title": "2021 Quiz 1 · boş form",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "note": "20 soru, 20 dakika"
+  },
+  {
+   "id": "2021-quiz-1-80",
+   "title": "2021 Quiz 1 · yanıtlı form (80 puan)",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-1/answered-score-80.pdf",
+   "note": "Öğrenci yanıtları"
+  },
+  {
+   "id": "2021-quiz-1-a",
+   "title": "2021 Quiz 1 · yanıtlı form",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-1/answered-a.pdf",
+   "note": "Öğrenci yanıtları"
+  },
+  {
+   "id": "2021-quiz-2",
+   "title": "2021 Quiz 2 · yanıtlı form",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "note": "Öğrenci yanıtları"
+  },
+  {
+   "id": "2021-quiz-2-results-1",
+   "title": "2021 Quiz 2 · Forms sonuç ekranı (results-1)",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/results-1.jpg",
+   "note": "Doğru cevaplar işaretli"
+  },
+  {
+   "id": "2021-quiz-2-results-2",
+   "title": "2021 Quiz 2 · Forms sonuç ekranı (results-2)",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/results-2.jpg",
+   "note": "Doğru cevaplar işaretli"
+  },
+  {
+   "id": "2021-quiz-2-results-3",
+   "title": "2021 Quiz 2 · Forms sonuç ekranı (results-3)",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/results-3.jpg",
+   "note": "Doğru cevaplar işaretli"
+  },
+  {
+   "id": "2021-quiz-2-results-3-copy",
+   "title": "2021 Quiz 2 · Forms sonuç ekranı (results-3-copy)",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/results-3-copy.jpg",
+   "note": "Doğru cevaplar işaretli"
+  },
+  {
+   "id": "2021-quiz-2-ekran-01",
+   "title": "2021 Quiz 2 · ekran görüntüsü 01",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/01.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-02",
+   "title": "2021 Quiz 2 · ekran görüntüsü 02",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/02.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-03",
+   "title": "2021 Quiz 2 · ekran görüntüsü 03",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/03.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-04",
+   "title": "2021 Quiz 2 · ekran görüntüsü 04",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/04.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-05",
+   "title": "2021 Quiz 2 · ekran görüntüsü 05",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/05.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-06",
+   "title": "2021 Quiz 2 · ekran görüntüsü 06",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/06.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-07",
+   "title": "2021 Quiz 2 · ekran görüntüsü 07",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/07.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-08",
+   "title": "2021 Quiz 2 · ekran görüntüsü 08",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/08.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-09",
+   "title": "2021 Quiz 2 · ekran görüntüsü 09",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/09.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-10",
+   "title": "2021 Quiz 2 · ekran görüntüsü 10",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/10.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-11",
+   "title": "2021 Quiz 2 · ekran görüntüsü 11",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/11.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-12",
+   "title": "2021 Quiz 2 · ekran görüntüsü 12",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/12.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-13",
+   "title": "2021 Quiz 2 · ekran görüntüsü 13",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/13.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-14",
+   "title": "2021 Quiz 2 · ekran görüntüsü 14",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/14.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-15",
+   "title": "2021 Quiz 2 · ekran görüntüsü 15",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/15.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-16",
+   "title": "2021 Quiz 2 · ekran görüntüsü 16",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/16.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-17",
+   "title": "2021 Quiz 2 · ekran görüntüsü 17",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/17.jpg"
+  },
+  {
+   "id": "2021-quiz-2-ekran-18",
+   "title": "2021 Quiz 2 · ekran görüntüsü 18",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots/18.jpg"
+  },
+  {
+   "id": "2021-quiz-2-dokum",
+   "title": "2021 Quiz 2 + 2021–22 Finali · ekran görüntüsü dökümü",
+   "term": "2021-2022",
+   "exam": "quiz",
+   "file": "exams/archive/2021-2022/quiz-2/screenshots-transcript.md"
+  },
+  {
+   "id": "2024-hazirlik",
+   "title": "2024 hazırlık soruları (hatırlanan, 27 soru)",
+   "term": "2023-2024",
+   "exam": "practice",
+   "file": "exams/archive/2024-preparation/recalled-questions.txt",
+   "note": "Bazı şıklar ve cevaplar eksik ya da hatalı"
+  },
+  {
+   "id": "simulasyon-1",
+   "title": "Sınav simülasyonu 1 (35 soru, cevap anahtarlı)",
+   "exam": "practice",
+   "file": "exams/archive/practice/simulation-1.pdf",
+   "note": "Çalışma materyali; çıkmış sınav değildir"
+  },
+  {
+   "id": "simulasyon-2",
+   "title": "Sınav simülasyonu 2 (35 soru, cevap anahtarlı)",
+   "exam": "practice",
+   "file": "exams/archive/practice/simulation-2.pdf",
+   "note": "Çalışma materyali; ders dışı desenler de içerir"
+  }
+ ],
+ "questions": [
+  {
+   "id": "vize-2023-q01",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "singleton-pattern"
+   ],
+   "exam": "vize",
+   "number": "1",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "In a Singleton pattern, what is a common way to provide global access to the instance?",
+   "options": [
+    "Through a public variable",
+    "Through a constructor",
+    "Through a global function",
+    "Through an instance method",
+    "Through a static method"
+   ],
+   "answer": 4,
+   "why": "Constructor private olduğu için dışarıdan new çağrılamaz; tek erişim noktası static getInstance() metodudur (05, slayt 5–7).",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 1 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q02",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "singleton-pattern"
+   ],
+   "exam": "vize",
+   "number": "2",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "How does the Singleton pattern affect testing and maintainability?",
+   "options": [
+    "It improves testability by ensuring consistent state",
+    "It can make testing difficult due to shared state and global access",
+    "It makes maintenance easier by centralizing control",
+    "It has no effect on testing or maintainability",
+    "It improves maintainability by reducing the number of objects"
+   ],
+   "answer": 1,
+   "why": "Tek örnek global durum taşır: bir testin bıraktığı durum sonrakini etkiler, sahte (mock) nesne vermek de zorlaşır.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 2 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q03",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "observer-pattern"
+   ],
+   "exam": "vize",
+   "number": "3",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "Which pattern defines a one-to-many dependency between objects so that when one object changes state, all its dependents are notified?",
+   "options": [
+    "Decorator",
+    "Strategy",
+    "Observer",
+    "Factory Method",
+    "Singleton"
+   ],
+   "answer": 2,
+   "why": "Observer tanımının kendisidir: tek Subject, çok Observer (02, slayt 15–17).",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 3 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q04",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "command-pattern"
+   ],
+   "exam": "vize",
+   "number": "4",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "How does the Command pattern contribute to the flexibility of an application?",
+   "options": [
+    "By making it easier to implement composite commands",
+    "By providing a simpler interface for executing complex operations",
+    "By allowing commands to be undone or logged",
+    "By reducing the number of classes for operations",
+    "By directly linking the sender and receiver of a request"
+   ],
+   "answer": 2,
+   "why": "İstek nesneye dönüştüğü için saklanabilir: undo(), kuyruk ve loglama (store/load) mümkün olur (06, slayt 25–35). E tam tersidir; D de yanlış, sınıf sayısı artar.",
+   "note": "Bu Command sorusu derste çözülen fotoğraflarda işaretli değil; cevap 06 slaytına göre belirlendi.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 4"
+  },
+  {
+   "id": "vize-2023-q05",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "vize",
+   "number": "5",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "Which principle is best demonstrated by the Strategy pattern?",
+   "options": [
+    "Dependency Inversion Principle",
+    "Single Responsibility Principle",
+    "Loose Coupling Principle",
+    "Open/Closed Principle",
+    "None of them."
+   ],
+   "answer": 1,
+   "why": "Derste B işaretlendi: her algoritma tek sorumluluklu kendi sınıfına ayrılır.",
+   "note": "Tartışmalı soru: aynı sınavın 9. sorusu “aside from Open/Closed Principle” diyerek Strategy ile Open/Closed ilişkisini varsayar, yani D de savunulabilir. İşaretli cevap B’dir.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 5 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q06",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "command-pattern"
+   ],
+   "exam": "vize",
+   "number": "6",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/projector-photos/07.jpg",
+   "stem": "In the Command pattern, which of the following is a benefit of using macro commands?",
+   "options": [
+    "They eliminate the need for invokers in the system",
+    "They automatically handle undo functionality",
+    "They reduce the need for multiple receiver classes",
+    "They ensure that commands are executed in a specific sequence",
+    "Macro commands can perform multiple actions at once"
+   ],
+   "answer": 4,
+   "why": "MacroCommand bir Command dizisi tutar ve execute() içinde hepsini çalıştırır (06, slayt 30–32). Undo kendiliğinden gelmez, ayrıca yazılır.",
+   "note": "Bu Command sorusu derste çözülen fotoğraflarda işaretli değil; cevap 06 slaytına göre belirlendi.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 6"
+  },
+  {
+   "id": "vize-2023-q07",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "vize",
+   "number": "7",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "In the Strategy pattern, when adding a new strategy, which parts of the system typically need modification?",
+   "options": [
+    "Client and Concrete Strategy",
+    "Concrete Strategy classes only",
+    "Strategy Interface and Context",
+    "Context and Concrete Strategy",
+    "Client and Context"
+   ],
+   "answer": 3,
+   "why": "Derste D işaretlendi: yeni bir ConcreteStrategy yazılır ve Context onunla yapılandırılır.",
+   "note": "Tartışmalı soru: 01 slaytı (s. 13) yeni davranışın mevcut sınıflara dokunmadan eklenebildiğini söyler. Fotoğrafta önce A, sonra D işaretlenmiş.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 7 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q08",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "decorator-pattern"
+   ],
+   "exam": "vize",
+   "number": "8",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "In the Decorator pattern, what is a key benefit of using composition over inheritance?",
+   "options": [
+    "It allows for behaviors to be added and removed dynamically at runtime",
+    "Composition allows for behavior to be added at compile-time only",
+    "It ensures that only one instance of an object is created",
+    "It simplifies the process of creating complex objects",
+    "Composition reduces the overall number of classes in the system"
+   ],
+   "answer": 0,
+   "why": "Kalıtım davranışı derleme zamanında sabitler, kompozisyon çalışma zamanında karıştırmaya izin verir (03, slayt 8 ve 18).",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 8 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q09",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "vize",
+   "number": "9",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "The Strategy pattern helps in adhering to which SOLID principle aside from Open/Closed Principle?",
+   "options": [
+    "Dependency Inversion Principle",
+    "None of the above",
+    "Single Responsibility Principle",
+    "Interface Segregation Principle",
+    "Liskov Substitution Principle"
+   ],
+   "answer": 2,
+   "why": "Her algoritma kendi sınıfındadır; Context’in algoritma değiştiği için değişmesi gerekmez.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 9 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q10",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "factory-patterns"
+   ],
+   "exam": "vize",
+   "number": "10",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "The Factory Method pattern is best used when:",
+   "options": [
+    "There's a need to add responsibilities to objects dynamically",
+    "Objects should be created through inheritance",
+    "A single instance of a class is needed",
+    "The creation logic should be independent of the classes implementing it",
+    "The exact type of objects to create is known in advance"
+   ],
+   "answer": 3,
+   "why": "Creator hangi somut ürünün üretileceğini bilmez, karar alt sınıfa bırakılır (04, slayt 14 ve 25). A Decorator’ı, C Singleton’ı anlatır.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 10 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q11",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "decorator-pattern"
+   ],
+   "exam": "vize",
+   "number": "11",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "Which of the following is a potential drawback of using the Decorator pattern?",
+   "options": [
+    "It always changes the interface of the object being decorated",
+    "It makes it easier to add new decorators",
+    "It can lead to the creation of many small objects, potentially complicating the design",
+    "It violates the Open/Closed Principle",
+    "It does not allow for the dynamic addition of responsibilities"
+   ],
+   "answer": 2,
+   "why": "Slayt 27: Decorators can result in many small objects in our design, and overuse can be complex.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 11 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q12",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "command-pattern"
+   ],
+   "exam": "vize",
+   "number": "12",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "What is a major benefit of using the Command pattern in terms of extensibility?",
+   "options": [
+    "It reduces the number of classes needed for requests",
+    "It separates the concerns of object instantiation and execution",
+    "New commands can be added without changing existing code",
+    "It allows for complex command algorithms",
+    "It simplifies the creation of family classes"
+   ],
+   "answer": 2,
+   "why": "Invoker yalnızca Command arayüzünü bilir; yeni komut yeni bir sınıftır, kumanda kodu değişmez.",
+   "note": "Bu Command sorusu derste çözülen fotoğraflarda işaretli değil; cevap 06 slaytına göre belirlendi.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 12"
+  },
+  {
+   "id": "vize-2023-q13",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "singleton-pattern"
+   ],
+   "exam": "vize",
+   "number": "13",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "In which scenario is the Singleton pattern most appropriate?",
+   "options": [
+    "When different behaviors need to be encapsulated",
+    "When object creation logic is complex and distributed",
+    "When multiple instances of a class are needed",
+    "When an object must be shared across multiple parts of an application",
+    "When objects need to be created in a step-by-step process"
+   ],
+   "answer": 3,
+   "why": "Thread pool, cache, log nesnesi gibi uygulama genelinde paylaşılan tek nesneler (05, slayt 2).",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 13 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q14",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "command-pattern"
+   ],
+   "exam": "vize",
+   "number": "14",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "The Command pattern encapsulates:",
+   "options": [
+    "A request as an object",
+    "The construction of a complex object",
+    "An object's state",
+    "A family of algorithms",
+    "Multiple instances of a class"
+   ],
+   "answer": 0,
+   "why": "Command, isteği alıcı ve eylemle birlikte bir nesneye paketler (06, slayt 14). D Strategy’nin tanımıdır.",
+   "note": "Bu Command sorusu derste çözülen fotoğraflarda işaretli değil; cevap 06 slaytına göre belirlendi.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 14"
+  },
+  {
+   "id": "vize-2023-q15",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "singleton-pattern"
+   ],
+   "exam": "vize",
+   "number": "15",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "Which of the following is a potential issue with the Singleton pattern?",
+   "options": [
+    "Inability to change the instance once created",
+    "Difficulty in extending the Singleton class",
+    "Reduced efficiency in object creation",
+    "Challenges in multi-threaded environments",
+    "Increased memory usage"
+   ],
+   "answer": 3,
+   "why": "Eşzamanlı getInstance() çağrıları iki örnek üretebilir (05, slayt 12–16).",
+   "note": "B de slaytta bir sorun olarak geçer (s. 19, private constructor kalıtımı engeller); işaretli cevap D’dir.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 15 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q16",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "singleton-pattern"
+   ],
+   "exam": "vize",
+   "number": "16",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "In the context of multithreading, what challenge does the Singleton pattern face?",
+   "options": [
+    "It automatically handles thread synchronization",
+    "It simplifies the synchronization of threads",
+    "It increases the complexity of thread management",
+    "It has no impact on multithreading",
+    "It can lead to race conditions during instance creation"
+   ],
+   "answer": 4,
+   "why": "İki thread null kontrolünü aynı anda geçerse iki örnek oluşur (05, slayt 13).",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 16 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q17",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "vize",
+   "number": "17",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "What kind of design issue is most directly addressed by the Strategy pattern?",
+   "options": [
+    "Class instantiation",
+    "Code duplication",
+    "Algorithm encapsulation",
+    "Inheritance hierarchies",
+    "Object creation"
+   ],
+   "answer": 2,
+   "why": "Strategy bir algoritma ailesini tanımlar, her birini kapsüller ve değiştirilebilir kılar.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 17 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q18",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "factory-patterns"
+   ],
+   "exam": "vize",
+   "number": "18",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "What does the Factory Method pattern primarily achieve in terms of design principles?",
+   "options": [
+    "It enhances the Open/Closed Principle by allowing new types of products to be created with minimal changes",
+    "It enforces the Dependency Inversion Principle by decoupling product creation",
+    "It primarily supports the Single Responsibility Principle by separating product creation from product use",
+    "All of the above",
+    "None of the above"
+   ],
+   "answer": 3,
+   "why": "Yeni mağaza yeni alt sınıftır (OCP), Store ve Pizza soyutlamaya bağlıdır (DIP), üretim kullanımdan ayrılır (SRP).",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 18 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q19",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "observer-pattern"
+   ],
+   "exam": "vize",
+   "number": "19",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "How does the Observer pattern support the Open/Closed Principle?",
+   "options": [
+    "By enforcing a strict hierarchy between Subject and Observers",
+    "By using inheritance over composition",
+    "By allowing Observers to register at runtime",
+    "By requiring modification of the Subject for each new Observer",
+    "By allowing new types of Observers to be added without modifying the Subject"
+   ],
+   "answer": 4,
+   "why": "Slayt 18: We never need to modify the subject to add new types of observers.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 19 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q20",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "factory-patterns"
+   ],
+   "exam": "vize",
+   "number": "20",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "What is a primary benefit of the Abstract Factory pattern?",
+   "options": [
+    "It simplifies the creation of singleton objects.",
+    "It eliminates the need for subclasses.",
+    "It replaces inheritance with composition.",
+    "It focuses on constructing complex objects step by step.",
+    "It provides an interface for creating families of related or dependent objects without specifying their concrete classes."
+   ],
+   "answer": 4,
+   "why": "Abstract Factory tanımıdır; anahtar sözcük families (04, slayt 44–47).",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 20 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q21",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "singleton-pattern"
+   ],
+   "exam": "vize",
+   "number": "21",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "Which pattern provides a global point of access to an instance of a class?",
+   "options": [
+    "Strategy",
+    "Observer",
+    "Singleton",
+    "Factory Method",
+    "Decorator"
+   ],
+   "answer": 2,
+   "why": "Singleton iki şey verir: tek örnek ve ona global erişim noktası.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 21 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q22",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "observer-pattern"
+   ],
+   "exam": "vize",
+   "number": "22",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "How does the Observer pattern affect the flexibility and reusability of the code?",
+   "options": [
+    "It reduces flexibility but increases reusability",
+    "It decreases both flexibility and reusability",
+    "It has no significant effect on either",
+    "It increases flexibility but reduces reusability",
+    "It increases both flexibility and reusability"
+   ],
+   "answer": 4,
+   "why": "Gevşek bağlılık sayesinde subject ve observer birbirinden bağımsız değişir ve yeniden kullanılır (02, slayt 18).",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 22 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q23",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "command-pattern"
+   ],
+   "exam": "vize",
+   "number": "23",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "Which of the following best describes the role of the 'Receiver' in the Command pattern?",
+   "options": [
+    "It holds the necessary information to call methods at a later time",
+    "It sends commands to the invoker",
+    "It decides when to execute a command",
+    "It knows how to perform the operations associated with carrying out a request",
+    "It translates requests into actions"
+   ],
+   "answer": 3,
+   "why": "Receiver işi gerçekten yapan nesnedir (Light, Stereo; lokantada aşçı). C şıkkı Invoker’ı anlatır.",
+   "note": "Bu Command sorusu derste çözülen fotoğraflarda işaretli değil; cevap 06 slaytına göre belirlendi.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 23"
+  },
+  {
+   "id": "vize-2023-q24",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "observer-pattern"
+   ],
+   "exam": "vize",
+   "number": "24",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "In the Observer pattern, what kind of relationship exists between the Subject and Observers?",
+   "options": [
+    "One-to-Many",
+    "One-to-One",
+    "Two-Way",
+    "Many-to-Many",
+    "None of the above"
+   ],
+   "answer": 0,
+   "why": "Durumun sahibi tek Subject, ona bağlı çok Observer vardır (02, slayt 17).",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 24 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q25",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "decorator-pattern"
+   ],
+   "exam": "vize",
+   "number": "25",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "Which principle does the Decorator pattern follow?",
+   "options": [
+    "Open/Closed Principle",
+    "Dependency Inversion Principle",
+    "Liskov Substitution Principle",
+    "Single Responsibility Principle",
+    "None of the above"
+   ],
+   "answer": 0,
+   "why": "Yeni sos yeni bir decorator sınıfıdır; Beverage ve kahveler değişmez (03, slayt 9).",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 25 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q26",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "factory-patterns"
+   ],
+   "exam": "vize",
+   "number": "26",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "What distinguishes a Simple Factory from a true Factory Method pattern?",
+   "options": [
+    "Factory Method is used to create families of related objects.",
+    "Simple Factory provides a way to manage singleton instances.",
+    "Simple Factory uses interfaces, while Factory Method does not.",
+    "Simple Factory is more complex and allows for greater flexibility.",
+    "Simple Factory encapsulates object creation in a single method, while Factory Method uses inheritance and relies on subclasses to handle object creation."
+   ],
+   "answer": 4,
+   "why": "Simple Factory kompozisyonla bağlanan tek seferlik çözümdür; Factory Method alt sınıfın karar verdiği bir çatı kurar (04, slayt 26–27). A, Abstract Factory’dir.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 26 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q27",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "decorator-pattern"
+   ],
+   "exam": "vize",
+   "number": "27",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "In the Decorator pattern, decorators and the components they decorate must:",
+   "options": [
+    "Share the same interface",
+    "Implement different interfaces",
+    "Inherit from different classes",
+    "None of the above",
+    "Be unrelated in the class hierarchy"
+   ],
+   "answer": 0,
+   "why": "Aynı supertype sayesinde sarılmış nesne, orijinalin yerine geçebilir (03, slayt 15).",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 27 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q28",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "vize",
+   "number": "28",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "Which of the following is not a benefit of the Strategy pattern?",
+   "options": [
+    "It simplifies unit testing",
+    "It enables runtime behavior change",
+    "It promotes code reuse",
+    "It reduces the number of classes",
+    "It helps to avoid tight coupling"
+   ],
+   "answer": 3,
+   "why": "Her algoritma ayrı sınıf olduğundan sınıf sayısı artar.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 28 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q29",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "vize",
+   "number": "29",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "What problem does the Strategy pattern primarily solve?",
+   "options": [
+    "The challenge of changing behavior at runtime",
+    "Inflexible code that's hard to extend",
+    "Code duplication across classes",
+    "Difficulty in managing multiple related classes",
+    "The need for multiple conditional statements"
+   ],
+   "answer": 0,
+   "why": "setFlyBehavior() ile davranış çalışma zamanında değişir (01, slayt 21–24).",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 29 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q30",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "decorator-pattern"
+   ],
+   "exam": "vize",
+   "number": "30",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "How does the Decorator pattern differ from inheritance?",
+   "options": [
+    "Decorator uses inheritance instead of composition",
+    "Decorator adds behavior at runtime, while inheritance adds behavior at compile time",
+    "Inheritance is more flexible than Decorator",
+    "There is no difference",
+    "Decorator cannot extend the behavior of objects"
+   ],
+   "answer": 1,
+   "why": "03, slayt 18: kalıtımda davranış derleme zamanında statik belirlenir, kompozisyonda çalışma zamanında karıştırılır.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 30 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q31",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "factory-patterns"
+   ],
+   "exam": "vize",
+   "number": "31",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "The Factory Method pattern promotes which design principle?",
+   "options": [
+    "Encapsulate what varies",
+    "Program to an interface, not an implementation",
+    "Favor composition over inheritance",
+    "A and B",
+    "All of the above"
+   ],
+   "answer": 3,
+   "why": "Değişen kısım (nesne üretimi) kapsüllenir ve istemci soyut Pizza’ya bağlanır. C dışarıda kalır, çünkü Factory Method kalıtıma dayanır (04, slayt 50).",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 31 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q32",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "observer-pattern"
+   ],
+   "exam": "vize",
+   "number": "32",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "In the Observer pattern, which component notifies the observers about the state changes?",
+   "options": [
+    "Observer",
+    "Concrete Subject",
+    "Subject",
+    "Display Element",
+    "Concrete Observer"
+   ],
+   "answer": 1,
+   "why": "notifyObservers() bildirimi Subject arayüzünde tanımlıdır, onu gerçekten çalıştıran WeatherData gibi Concrete Subject’tir.",
+   "note": "İki kaynak çelişiyor: sınıf fotoğrafında B işaretli, derlenmiş “Design Mid” PDF’inde C yazıyor. Burada sınıf işareti esas alındı.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 32 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q33",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "factory-patterns"
+   ],
+   "exam": "vize",
+   "number": "33",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "The Factory Method pattern is best suited for situations where:",
+   "options": [
+    "Products can be created in isolation",
+    "There are interdependencies between products",
+    "The product must be a singleton",
+    "The creation process is simple and does not need to be abstracted",
+    "The client needs to know about the product creation process"
+   ],
+   "answer": 0,
+   "why": "Factory Method tek ürün üretir. Birbirine bağlı ürün ailesi gerekiyorsa Abstract Factory kullanılır.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 33 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q34",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "observer-pattern"
+   ],
+   "exam": "vize",
+   "number": "34",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "Which design principle does the Observer pattern potentially violate?",
+   "options": [
+    "Dependency Inversion Principle",
+    "Open/Closed Principle",
+    "Single Responsibility Principle",
+    "All of the above.",
+    "None of the above."
+   ],
+   "answer": 2,
+   "why": "Subject hem kendi verisini hem observer listesini ve bildirimi yönetir; iki değişim nedeni vardır.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 34 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-2023-q35",
+   "type": "mcq",
+   "group": "2023-vize",
+   "topics": [
+    "decorator-pattern"
+   ],
+   "exam": "vize",
+   "number": "35",
+   "points": 3,
+   "lang": "en",
+   "paper": "exams/archive/2023-midterm/compiled-with-answers.pdf",
+   "stem": "The Decorator pattern is primarily used to:",
+   "options": [
+    "Reduce code duplication",
+    "Create a set of related classes",
+    "Change an object's behavior at runtime",
+    "Manage relationships between objects",
+    "Implement complex algorithms"
+   ],
+   "answer": 2,
+   "why": "Nesneye çalışma zamanında sorumluluk ekler.",
+   "ref": "CSE 351 · 2023 Vizesi, Soru 35 · Cevap derste projeksiyonda işaretlenen çözümden alındı."
+  },
+  {
+   "id": "vize-tarihsiz-q01",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "vize",
+   "number": "1",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q01-q02.jpeg",
+   "stem": "Which of the design principles below are utilized by the Strategy pattern?\nI. Encapsulate what varies.\nII. Strive for loosely coupled designs between objects that interact.\nIII. Favor composition over inheritance.\nIV. Classes should be open for extension but closed for modification.\nV. Program to interfaces, not implementation.",
+   "stemHtml": "<p>Which of the design principles below are utilized by the Strategy pattern?<br>I. Encapsulate what varies.<br>II. Strive for loosely coupled designs between objects that interact.<br>III. Favor composition over inheritance.<br>IV. Classes should be open for extension but closed for modification.<br>V. Program to interfaces, not implementation.</p>",
+   "options": [
+    "I, II, and IV",
+    "II, III, and V",
+    "I, III, and V",
+    "I, IV, and V",
+    "II, III, and IV"
+   ],
+   "answer": 2,
+   "why": "Uçma davranışı ayrılır (I), HAS-A ile bağlanır (III) ve FlyBehavior arayüzüne programlanır (V).",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 1 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q02",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "vize",
+   "number": "2",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q01-q02.jpeg",
+   "stem": "Patterns are not ______, they are ______. Which of the below pairs best completes the statement above?",
+   "options": [
+    "developed – designed",
+    "conceived – devised",
+    "discovered – developed",
+    "designed – invented",
+    "invented – discovered"
+   ],
+   "answer": 4,
+   "why": "01, slayt 30: Patterns aren't invented, they are discovered.",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 2 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q03",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "vize",
+   "number": "3",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q03-q04.jpeg",
+   "stem": "Which design pattern should you use when many related classes differ only in their behavior, or you need different variants of an algorithm? For example, you might define algorithms reflecting different space/time trade-offs.",
+   "options": [
+    "Observer",
+    "Strategy",
+    "Command",
+    "Decorator",
+    "Singleton"
+   ],
+   "answer": 1,
+   "why": "“Variants of an algorithm” Strategy’nin anahtar ifadesidir.",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 3 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q04",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "vize",
+   "number": "4",
+   "points": 5,
+   "lang": "en",
+   "image": "exams/crops/vize-tarihsiz-q04.webp",
+   "imageWidth": 427,
+   "imageHeight": 228,
+   "imageAlt": "Client, sort() metotlu SortAlgorithm ve BubbleSort, HeapSort, ShellSort alt sınıfları",
+   "paper": "exams/archive/undated-midterm/q03-q04.jpeg",
+   "stem": "Which pattern does the object model in the figure represent?",
+   "options": [
+    "Factory method",
+    "Decorator",
+    "Singleton",
+    "Strategy",
+    "Command"
+   ],
+   "answer": 3,
+   "why": "Client, SortAlgorithm arayüzüne bağlı; BubbleSort/HeapSort/ShellSort aynı işi yapan değiştirilebilir algoritmalar.",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 4 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q05",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "observer-pattern"
+   ],
+   "exam": "vize",
+   "number": "5",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q05-q07.jpeg",
+   "stem": "Which of the following describes the utility of the setChanged() method in the Observer pattern?",
+   "options": [
+    "Marks the Observable object as having been altered",
+    "Sends a notification to observers",
+    "Cancels sending a notification to observers",
+    "Allows adding an observer",
+    "Deletes all observers"
+   ],
+   "answer": 0,
+   "why": "setChanged() yalnızca bayrağı kaldırır; bildirimi notifyObservers() gönderir (02, slayt 32–33).",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 5 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q06",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "observer-pattern"
+   ],
+   "exam": "vize",
+   "number": "6",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q05-q07.jpeg",
+   "stem": "Which of the design principles below are violated by built-in java.util.Observable?\nI. Strive for loosely coupled designs between objects that interact.\nII. Favor composition over inheritance.\nIII. Program to interfaces, not implementation.",
+   "stemHtml": "<p>Which of the design principles below are violated by built-in java.util.Observable?<br>I. Strive for loosely coupled designs between objects that interact.<br>II. Favor composition over inheritance.<br>III. Program to interfaces, not implementation.</p>",
+   "options": [
+    "I, II, and III",
+    "I and III",
+    "II and III",
+    "Only II",
+    "Only III"
+   ],
+   "answer": 2,
+   "why": "Observable bir sınıftır (III) ve setChanged() protected olduğu için kalıtım zorunludur (II) (02, slayt 37).",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 6 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q07",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "observer-pattern"
+   ],
+   "exam": "vize",
+   "number": "7",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q05-q07.jpeg",
+   "stem": "Which of the below statements are NOT correct about the Observer pattern?\nI. Subjects, or Observables, update Observers using a common interface.\nII. Observers cannot pull data from the Subject.\nIII. Subject or Observable notifies Observers with a strict order.",
+   "stemHtml": "<p>Which of the below statements are NOT correct about the Observer pattern?<br>I. Subjects, or Observables, update Observers using a common interface.<br>II. Observers cannot pull data from the Subject.<br>III. Subject or Observable notifies Observers with a strict order.</p>",
+   "options": [
+    "Only II",
+    "Only III",
+    "I and II",
+    "I, II, and III",
+    "II and III"
+   ],
+   "answer": 4,
+   "why": "Pull mümkündür (II yanlış) ve bildirim sırasına güvenilmez (III yanlış) (02, slayt 36–38).",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 7 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q08",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "observer-pattern"
+   ],
+   "exam": "vize",
+   "number": "8",
+   "points": 5,
+   "lang": "en",
+   "image": "exams/crops/vize-tarihsiz-q08.webp",
+   "imageWidth": 435,
+   "imageHeight": 180,
+   "imageAlt": "Client, Subject (registerView, modify, getState), View (update) ve GraphicalView, TabularView",
+   "paper": "exams/archive/undated-midterm/q08-q09.jpeg",
+   "stem": "Which pattern does the object model in the figure represent? (Client, Subject, View)",
+   "options": [
+    "Strategy",
+    "Observer",
+    "Decorator",
+    "Command",
+    "Abstract Factory"
+   ],
+   "answer": 1,
+   "why": "registerView() kayıt, modify() içindeki döngü bildirim, getState() ise pull adımıdır.",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 8 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q09",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "decorator-pattern"
+   ],
+   "exam": "vize",
+   "number": "9",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q08-q09.jpeg",
+   "stem": "Which of the design principles below are utilized by the Decorator pattern?\nI. Encapsulate what varies.\nII. Strive for loosely coupled designs between objects that interact.\nIII. Favor composition over inheritance.\nIV. Classes should be open for extension but closed for modification.\nV. Program to interfaces, not implementation.",
+   "stemHtml": "<p>Which of the design principles below are utilized by the Decorator pattern?<br>I. Encapsulate what varies.<br>II. Strive for loosely coupled designs between objects that interact.<br>III. Favor composition over inheritance.<br>IV. Classes should be open for extension but closed for modification.<br>V. Program to interfaces, not implementation.</p>",
+   "options": [
+    "I, II, and IV",
+    "II, III, and IV",
+    "IV and V",
+    "III and IV",
+    "I, III, and IV"
+   ],
+   "answer": 3,
+   "why": "Kompozisyonla davranış eklenir (III), mevcut kod değişmez (IV).",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 9 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q10",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "decorator-pattern"
+   ],
+   "exam": "vize",
+   "number": "10",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q10-q12.jpeg",
+   "stem": "Which of the following statements is NOT correct about the Decorator pattern?",
+   "options": [
+    "Component should be an abstract class, not an interface.",
+    "Decorators add new behavior to the component at runtime.",
+    "A component can be wrapped with any number of decorators.",
+    "Decorators mirror the type of component they decorate.",
+    "Decorator pattern utilizes composition and delegation to add new behavior."
+   ],
+   "answer": 0,
+   "why": "Tip eşleştirmesi için arayüz de yeterlidir (03, slayt 18 ve 27).",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 10 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q11",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "decorator-pattern"
+   ],
+   "exam": "vize",
+   "number": "11",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q10-q12.jpeg",
+   "stem": "Which design pattern should you use when you want to add extra functionality to individual objects dynamically and transparently, that is, without affecting other objects?",
+   "options": [
+    "Strategy",
+    "Command",
+    "Decorator",
+    "Observer",
+    "Factory method"
+   ],
+   "answer": 2,
+   "why": "Tek tek nesneleri, diğerlerini etkilemeden sarar.",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 11 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q12",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "factory-patterns"
+   ],
+   "exam": "vize",
+   "number": "12",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q10-q12.jpeg",
+   "stem": "Which design pattern should you use when a class wants its subclasses to specify the objects it creates?",
+   "options": [
+    "Abstract factory",
+    "Singleton",
+    "Decorator",
+    "Command",
+    "Factory method"
+   ],
+   "answer": 4,
+   "why": "createPizza() kararını PizzaStore’un alt sınıfları verir.",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 12 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q13",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "factory-patterns"
+   ],
+   "exam": "vize",
+   "number": "13",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q13-q15.jpeg",
+   "stem": "Which of the following statements about the Factory Method pattern is NOT correct?",
+   "options": [
+    "Product and creator classes form a parallel class hierarchy.",
+    "Factory method has to be defined abstract.",
+    "Subclasses decide which concrete class to instantiate.",
+    "Defines an interface for creating an object.",
+    "Concrete creator classes can make parameterized instantiation."
+   ],
+   "answer": 1,
+   "why": "04, slayt 26: varsayılan ürün döndüren somut bir factory method da tanımlanabilir.",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 13 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q14",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "factory-patterns"
+   ],
+   "exam": "vize",
+   "number": "14",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q13-q15.jpeg",
+   "stem": "Which of the below statements are NOT correct?\nI. All factories encapsulate object creation.\nII. Simple factory is a design pattern.\nIII. Factory Method relies on object composition.\nIV. Abstract Factory promotes loose coupling.\nV. Methods of Abstract Factory are often implemented as factory methods.",
+   "stemHtml": "<p>Which of the below statements are NOT correct?<br>I. All factories encapsulate object creation.<br>II. Simple factory is a design pattern.<br>III. Factory Method relies on object composition.<br>IV. Abstract Factory promotes loose coupling.<br>V. Methods of Abstract Factory are often implemented as factory methods.</p>",
+   "options": [
+    "I and IV",
+    "II, III, and IV",
+    "I, II, and V",
+    "II and III",
+    "II and V"
+   ],
+   "answer": 3,
+   "why": "Simple Factory bir programlama deyimidir (idiom); Factory Method kalıtıma, Abstract Factory kompozisyona dayanır (04, slayt 9 ve 50).",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 14 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q15",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "factory-patterns"
+   ],
+   "exam": "vize",
+   "number": "15",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q13-q15.jpeg",
+   "stem": "Which design pattern should you use when a system should be configured with one of the multiple families of products?",
+   "options": [
+    "Abstract factory",
+    "Factory method",
+    "Decorator",
+    "Simple factory",
+    "Strategy"
+   ],
+   "answer": 0,
+   "why": "“Families of products” Abstract Factory’dir.",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 15 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q16",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "factory-patterns"
+   ],
+   "exam": "vize",
+   "number": "16",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q16-q18.jpeg",
+   "stem": "Which of the following statements does not help to avoid violation of the Dependency Inversion Principle?",
+   "options": [
+    "No class should extend from a concrete class.",
+    "No attribute should hold a reference to a concrete class.",
+    "No method should overload a method of its base class.",
+    "No method should override a concrete method of its base class.",
+    "None of the options."
+   ],
+   "answer": 2,
+   "why": "DIP rehberindeki üç madde B, C ve D’dir. Tuzak: kural override içindir, overload için değil (04, slayt 35).",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 16 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q17",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "singleton-pattern"
+   ],
+   "exam": "vize",
+   "number": "17",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q16-q18.jpeg",
+   "stem": "Which design pattern should you use when there must be exactly one instance of a class, and it must be accessible to clients from a well-known access point?",
+   "options": [
+    "Strategy",
+    "Factory method",
+    "Decorator",
+    "Observer",
+    "Singleton"
+   ],
+   "answer": 4,
+   "why": "Tek örnek + bilinen erişim noktası.",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 17 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q18",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "singleton-pattern"
+   ],
+   "exam": "vize",
+   "number": "18",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q16-q18.jpeg",
+   "stem": "Which of the below statements are correct?\nI. Constructor of Singleton is defined as protected.\nII. Singleton classes violate the Single Responsibility Principle.\nIII. getInstance() method should be defined static.",
+   "stemHtml": "<p>Which of the below statements are correct?<br>I. Constructor of Singleton is defined as protected.<br>II. Singleton classes violate the Single Responsibility Principle.<br>III. getInstance() method should be defined static.</p>",
+   "options": [
+    "Only II",
+    "II and III",
+    "Only III",
+    "I and III",
+    "I, II, and III"
+   ],
+   "answer": 1,
+   "why": "Constructor private olmalıdır (I yanlış). Hem kendi örneğini hem asıl işini yönettiği için SRP’yi çiğner (05, slayt 19).",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 18 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q19",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "command-pattern"
+   ],
+   "exam": "vize",
+   "number": "19",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/undated-midterm/q19-q20.jpeg",
+   "stem": "Which design pattern should you use when you want to parameterize objects by an action to perform?",
+   "options": [
+    "Factory method",
+    "Observer",
+    "Singleton",
+    "Command",
+    "Abstract factory"
+   ],
+   "answer": 3,
+   "why": "Kumandanın slotlarını eylem nesneleriyle parametrelemek Command’dır.",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 19 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "vize-tarihsiz-q20",
+   "type": "mcq",
+   "group": "tarihsiz-vize",
+   "topics": [
+    "command-pattern"
+   ],
+   "exam": "vize",
+   "number": "20",
+   "points": 5,
+   "lang": "en",
+   "image": "exams/crops/vize-tarihsiz-q20.webp",
+   "imageWidth": 435,
+   "imageHeight": 288,
+   "imageAlt": "Client, CallbackInterface (execute), CallbackOne, CallbackTwo ve Receiver (doThis, doThat)",
+   "paper": "exams/archive/undated-midterm/q19-q20.jpeg",
+   "stem": "Which pattern does the object model in the figure represent? (Client, CallbackInterface, Receiver)",
+   "options": [
+    "Command",
+    "Factory method",
+    "Decorator",
+    "Observer",
+    "Strategy"
+   ],
+   "answer": 0,
+   "why": "execute() arayüzü, hedef nesneyi saklayan somut sınıf ve Receiver: Command’ın üç işareti.",
+   "ref": "CSE 351 · Vize (yılı belirsiz), Soru 20 · Resmî otomatik puanlama anahtarı"
+  },
+  {
+   "id": "final-2022-q01",
+   "type": "mcq",
+   "group": "2021-2022-final",
+   "topics": [
+    "adapter-and-facade"
+   ],
+   "exam": "final",
+   "number": "1",
+   "points": 4,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/final/q01-q02.jpg",
+   "stem": "Which design pattern should you use when you want to provide a simple interface to a complex subsystem?",
+   "options": [
+    "Composite",
+    "Facade",
+    "Adapter",
+    "Command",
+    "Decorator"
+   ],
+   "answer": 1,
+   "why": "Niyet “basitleştirmek” ise Facade’dır (07, slayt 19–21).",
+   "ref": "CSE 351 · 2021–22 Finali, Soru 1 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "final-2022-q02",
+   "type": "mcq",
+   "group": "2021-2022-final",
+   "topics": [
+    "command-pattern"
+   ],
+   "exam": "final",
+   "number": "2",
+   "points": 4,
+   "lang": "en",
+   "image": "exams/crops/final-2022-q02.webp",
+   "imageWidth": 720,
+   "imageHeight": 400,
+   "imageAlt": "Client, CallbackInterface (execute), CallbackOne, CallbackTwo ve Receiver (doThis, doThat)",
+   "paper": "exams/archive/2021-2022/final/q01-q02.jpg",
+   "stem": "Which pattern does the below object model represent?",
+   "options": [
+    "Command",
+    "Observer",
+    "Strategy",
+    "Adapter",
+    "Template method"
+   ],
+   "answer": 0,
+   "why": "execute() arayüzü + Receiver’ı saklayan somut sınıf = Command.",
+   "note": "Fotoğrafta bu sorunun şıkları görünmüyor; şıklar alıştırma için tamamlandı, soru metni ve şekil özgündür.",
+   "ref": "CSE 351 · 2021–22 Finali, Soru 2 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "final-2022-q03",
+   "type": "mcq",
+   "group": "2021-2022-final",
+   "topics": [
+    "command-pattern"
+   ],
+   "exam": "final",
+   "number": "3",
+   "points": 4,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/final/q03-q04.jpg",
+   "stem": "Which of the below data structures is suitable for keeping a history of commands to perform undo operation?",
+   "options": [
+    "Binary tree",
+    "Linked list",
+    "HashMap",
+    "Stack",
+    "Queue"
+   ],
+   "answer": 3,
+   "why": "Son yapılan ilk geri alınır (LIFO): 06, slayt 33 “you keep a stack of previous commands”.",
+   "note": "Fotoğraftaki öğrenci Linked list işaretlemiş; slayta göre doğru cevap Stack.",
+   "ref": "CSE 351 · 2021–22 Finali, Soru 3 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "final-2022-q04",
+   "type": "mcq",
+   "group": "2021-2022-final",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "final",
+   "number": "4",
+   "points": 4,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/final/q03-q04.jpg",
+   "stem": "Which of the following is NOT an object pattern?",
+   "options": [
+    "Abstract factory",
+    "Iterator",
+    "Command",
+    "State",
+    "Adapter"
+   ],
+   "answer": 4,
+   "why": "Head First Bölüm 13’teki tabloda Class grubu: Template Method, Adapter, Factory Method, Interpreter. Diğer dört şık Object grubundadır.",
+   "note": "Arşivdeki transcript.md “Abstract factory” der; bu yanlıştır. (Object Adapter da vardır, ama sınıflandırma tablosunda Adapter “Class” tarafındadır.)",
+   "ref": "CSE 351 · 2021–22 Finali, Soru 4 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "final-2022-q05",
+   "type": "mcq",
+   "group": "2021-2022-final",
+   "topics": [
+    "template-method"
+   ],
+   "exam": "final",
+   "number": "5",
+   "points": 4,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/final/q05-q07.jpg",
+   "stem": "Which of the below design principles suggest that low-level components are allowed to hook themselves into a system, but the high-level components determine when and how they are needed?",
+   "options": [
+    "Encapsulate what varies",
+    "Single Responsibility",
+    "Open-Closed",
+    "Dependency inversion",
+    "Hollywood"
+   ],
+   "answer": 4,
+   "why": "Hollywood Principle: Don't call us, we'll call you (08, slayt 24).",
+   "ref": "CSE 351 · 2021–22 Finali, Soru 5 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "final-2022-q06",
+   "type": "mcq",
+   "group": "2021-2022-final",
+   "topics": [
+    "singleton-pattern"
+   ],
+   "exam": "final",
+   "number": "6",
+   "points": 4,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/final/q05-q07.jpg",
+   "stem": "Which of the following statements about using a Singleton class in a multi-threaded environment is not correct?",
+   "options": [
+    "If performance is an issue, double-checked locking should be used.",
+    "None of the options.",
+    "Synchronizing getInstance() method is often sufficient.",
+    "Straightforward synchronization of getInstance() is expensive.",
+    "Using eager instantiation is helpful with not resource-intensive objects."
+   ],
+   "answer": 1,
+   "why": "Dört ifade de 05 slayt 14–17 ile uyumludur, yani yanlış ifade yoktur.",
+   "note": "Arşivdeki transcript.md son şıkkı işaretler; slayt 15–17 eager instantiation’ı geçerli bir çözüm sayar.",
+   "ref": "CSE 351 · 2021–22 Finali, Soru 6 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "final-2022-q07",
+   "type": "open",
+   "group": "2021-2022-final",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "final",
+   "label": "2021–22 Final · Soru 7",
+   "number": "7",
+   "points": 4,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/final/q05-q07.jpg",
+   "summary": "Gang of Four kimdir?",
+   "stem": "What is Gang of Four (GoF)?",
+   "solutionHtml": "<p>“Design Patterns: Elements of Reusable Object-Oriented Software” kitabının dört yazarı: Erich Gamma, Richard Helm, Ralph Johnson ve John Vlissides. 23 deseni ilk kataloglayan kitaptır.</p>",
+   "ref": "CSE 351 · 2021–22 Finali, Soru 7"
+  },
+  {
+   "id": "final-2022-q08",
+   "type": "mcq",
+   "group": "2021-2022-final",
+   "topics": [
+    "iterator-and-composite"
+   ],
+   "exam": "final",
+   "number": "8",
+   "points": 4,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/final/q08-q09.jpg",
+   "stem": "Which design pattern should you use when you want to access an aggregate object's contents without exposing its internal representation?",
+   "options": [
+    "Facade",
+    "Iterator",
+    "Adapter",
+    "Composite",
+    "Decorator"
+   ],
+   "answer": 1,
+   "why": "Iterator tanımının kendisi (09, slayt 27).",
+   "ref": "CSE 351 · 2021–22 Finali, Soru 8 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "final-2022-q09",
+   "type": "mcq",
+   "group": "2021-2022-final",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "final",
+   "number": "9",
+   "points": 4,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/final/q08-q09.jpg",
+   "stem": "I. Tells you why a bad solution is good-looking\nII. Tells you why a solution is bad\nIII. Recommends you applicable good solutions\n\nWhich of the above statements about anti-patterns are correct?",
+   "stemHtml": "<p>I. Tells you why a bad solution is good-looking<br>II. Tells you why a solution is bad<br>III. Recommends you applicable good solutions<br><br>Which of the above statements about anti-patterns are correct?</p>",
+   "options": [
+    "I and III",
+    "II and III",
+    "I, II, and III",
+    "Only II",
+    "I and II"
+   ],
+   "answer": 2,
+   "why": "11, slayt 18 üçünü de sayar: neden çekici, uzun vadede neden kötü, yerine hangi desenler uygulanabilir.",
+   "note": "Fotoğraftaki öğrenci “I and II” işaretlemiş ve transcript.md bunu doğru saymış; slayta göre III de doğrudur.",
+   "ref": "CSE 351 · 2021–22 Finali, Soru 9 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "final-2022-q10",
+   "type": "mcq",
+   "group": "2021-2022-final",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "final",
+   "number": "10",
+   "points": 4,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/final/q10-q11.jpg",
+   "stem": "Fill in the blank.\nThe term \"interface\" in the \"Program to an interface, not an implementation\" design principle mostly refers to _________.",
+   "stemHtml": "<p>Fill in the blank.<br>The term \"interface\" in the \"Program to an interface, not an implementation\" design principle mostly refers to _________.</p>",
+   "options": [
+    "encapsulation",
+    "abstraction",
+    "delegation",
+    "inheritance",
+    "polymorphism"
+   ],
+   "answer": 1,
+   "why": "Kastedilen Java interface’i değil supertype, yani soyutlamadır (01, slayt 12).",
+   "ref": "CSE 351 · 2021–22 Finali, Soru 10 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "final-2022-q11",
+   "type": "mcq",
+   "group": "2021-2022-final",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "final",
+   "number": "11",
+   "points": 4,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/final/q10-q11.jpg",
+   "stem": "Which of the following pair of patterns have the same class diagram but different intents?",
+   "options": [
+    "Iterator – Composite",
+    "Composite – Decorator",
+    "Strategy – State",
+    "Facade – Adapter",
+    "Decorator – Iterator"
+   ],
+   "answer": 2,
+   "why": "10, slayt 28 ve 36: sınıf diyagramları aynı, niyetleri farklı.",
+   "ref": "CSE 351 · 2021–22 Finali, Soru 11 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "final-2022-q12",
+   "type": "mcq",
+   "group": "2021-2022-final",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "final",
+   "number": "12",
+   "points": 4,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/final/q12-q13.jpg",
+   "stem": "I. Template method\nII. Command\nIII. Singleton\nIV. Decorator\nV. Strategy\n\nWhich of the above are behavioral patterns?",
+   "stemHtml": "<p>I. Template method<br>II. Command<br>III. Singleton<br>IV. Decorator<br>V. Strategy<br><br>Which of the above are behavioral patterns?</p>",
+   "options": [
+    "I, II, and V",
+    "I and IV",
+    "II and III",
+    "II, III, and V",
+    "I, IV, and V"
+   ],
+   "answer": 0,
+   "why": "Singleton creational, Decorator structural’dır; kalan üçü behavioral.",
+   "note": "Arşivdeki transcript.md “II, III, and V” der; Singleton behavioral olmadığı için yanlıştır.",
+   "ref": "CSE 351 · 2021–22 Finali, Soru 12 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "final-2022-q13",
+   "type": "mcq",
+   "group": "2021-2022-final",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "final",
+   "number": "13",
+   "points": 4,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/final/q12-q13.jpg",
+   "stem": "What does the \"participants\" field in a pattern catalog indicate?",
+   "options": [
+    "How the pattern is used",
+    "How to classify the pattern",
+    "Relationship between classes and objects in the design",
+    "Classes and objects in the design",
+    "What the pattern does"
+   ],
+   "answer": 3,
+   "why": "Participants, tasarımdaki sınıf ve nesneleri ve sorumluluklarını listeler; aralarındaki ilişkiler Collaborations alanındadır.",
+   "ref": "CSE 351 · 2021–22 Finali, Soru 13 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q01",
+   "type": "mcq",
+   "group": "2021-quiz-1",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "quiz",
+   "number": "1",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "stem": "How does an abstract class is represented in a UML diagram?",
+   "options": [
+    "in Italics",
+    "in Bold characters",
+    "as Underlined",
+    "with <interface> keyword",
+    "with <abstract> keyword"
+   ],
+   "answer": 0,
+   "why": "Soyut sınıf adı italik yazılır; somut Employee sınıfının adı bu yüzden italik değildir (UML slaytı).",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 1 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q02",
+   "type": "mcq",
+   "group": "2021-quiz-1",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "quiz",
+   "number": "2",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "stem": "One constant in software development is _______?",
+   "options": [
+    "change",
+    "a design pattern",
+    "flexibility",
+    "code reuse",
+    "object-oriented programming language"
+   ],
+   "answer": 0,
+   "why": "01, slayt 8: yazılımda değişmeyen tek şey değişimdir.",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 2 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q03",
+   "type": "open",
+   "group": "2021-quiz-1",
+   "topics": [
+    "state-and-pattern-catalog",
+    "strategy-pattern",
+    "observer-pattern",
+    "decorator-pattern",
+    "singleton-pattern",
+    "factory-patterns"
+   ],
+   "exam": "quiz",
+   "label": "2021 Quiz 1 · Soru 3 (çoklu seçim)",
+   "number": "3",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "summary": "Which of the following are INCORRECT?",
+   "stem": "Which of the following are INCORRECT?\n☐ Object composition is not used in Strategy pattern.\n☐ Subject in Java's built-in Observer pattern is an interface.\n☐ Simple factory is a design pattern handling object creation.\n☐ The constructor of a Singleton class should be defined protected.\n☐ We primarily use inheritance in Decorator pattern for code reuse purposes.",
+   "stemHtml": "<p>Which of the following are INCORRECT?<br>☐ Object composition is not used in Strategy pattern.<br>☐ Subject in Java's built-in Observer pattern is an interface.<br>☐ Simple factory is a design pattern handling object creation.<br>☐ The constructor of a Singleton class should be defined protected.<br>☐ We primarily use inheritance in Decorator pattern for code reuse purposes.</p>",
+   "solutionHtml": "<ul><li><strong>✓</strong> Object composition is not used in Strategy pattern. — Hatalı ifade: Strategy HAS-A üzerine kuruludur.</li><li><strong>✓</strong> Subject in Java's built-in Observer pattern is an interface. — Hatalı ifade: java.util.Observable bir sınıftır.</li><li><strong>✓</strong> Simple factory is a design pattern handling object creation. — Hatalı ifade: slayta göre bir programlama deyimidir.</li><li><strong>✓</strong> The constructor of a Singleton class should be defined protected. — Hatalı ifade: private olmalıdır.</li><li><strong>✓</strong> We primarily use inheritance in Decorator pattern for code reuse purposes. — Hatalı ifade: kalıtım tip eşleştirmesi içindir.</li></ul>",
+   "note": "✓ işareti “bu ifade hatalı, seçilmeli” demektir; beşi de hatalıdır.",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 3 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q04",
+   "type": "open",
+   "group": "2021-quiz-1",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "quiz",
+   "label": "2021 Quiz 1 · Soru 4 (çoklu seçim)",
+   "number": "4",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "summary": "The class being inherited is called _______? (Choose all that apply)",
+   "stem": "The class being inherited is called _______? (Choose all that apply)\n☐ superclass\n☐ subclass\n☐ parent class\n☐ base class\n☐ child class",
+   "stemHtml": "<p>The class being inherited is called _______? (Choose all that apply)<br>☐ superclass<br>☐ subclass<br>☐ parent class<br>☐ base class<br>☐ child class</p>",
+   "solutionHtml": "<ul><li><strong>✓</strong> superclass — miras alınan sınıf</li><li><strong>✗</strong> subclass — miras alan sınıf</li><li><strong>✓</strong> parent class — superclass ile eş anlamlı</li><li><strong>✓</strong> base class — superclass ile eş anlamlı</li><li><strong>✗</strong> child class — subclass ile eş anlamlı</li></ul>",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 4 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q05",
+   "type": "mcq",
+   "group": "2021-quiz-1",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "quiz",
+   "number": "5",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "stem": "Which of the following is not provided by Strategy?",
+   "options": [
+    "defining a family of objects",
+    "making algorithms interchangable",
+    "encapsulation of algorithms",
+    "varying algorithms independent from the client code"
+   ],
+   "answer": 0,
+   "why": "Strategy bir algoritma ailesi tanımlar. Nesne ailesi Abstract Factory’nin işidir.",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 5 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q06",
+   "type": "mcq",
+   "group": "2021-quiz-1",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "quiz",
+   "number": "6",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "stem": "An abstract class cannot be regarded as a supertype.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "Supertype soyut sınıf ya da arayüz olabilir (01, slayt 12).",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 6 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q07",
+   "type": "mcq",
+   "group": "2021-quiz-1",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "quiz",
+   "number": "7",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "stem": "Which of the following is not a property of design patterns?",
+   "options": [
+    "addressing change issues",
+    "allowing parts of systems vary independently",
+    "providing proven experience",
+    "coming up with code structures",
+    "producing general solutions"
+   ],
+   "answer": 3,
+   "why": "01, slayt 30: Patterns don't give you code, they give you general solutions.",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 7 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q08",
+   "type": "mcq",
+   "group": "2021-quiz-1",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "quiz",
+   "number": "8",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "stem": "There is a design patterns library in Java.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "01, slayt 29: desenlerin kütüphanesi olmaz, katalogları olur.",
+   "note": "Arşivdeki iki öğrenci yanıtı da True; slayt açıkça tersini söyler.",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 8 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q09",
+   "type": "mcq",
+   "group": "2021-quiz-1",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "quiz",
+   "number": "9",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "stem": "A subclass gets all the behavior of the class it is inherited from automatically.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "why": "Objectville slaytı, Bullet Points: A subclass gets all the behavior of its superclass automatically.",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 9 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q10",
+   "type": "mcq",
+   "group": "2021-quiz-1",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "quiz",
+   "number": "10",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "stem": "Runtime behavior changes can be handled using _______",
+   "options": [
+    "composition",
+    "inheritance",
+    "polymorphism",
+    "delegation",
+    "code reuse"
+   ],
+   "answer": 0,
+   "why": "Davranış nesnesi kompozisyonla tutulur ve setter ile değiştirilir (01, slayt 24).",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 10 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q11",
+   "type": "open",
+   "group": "2021-quiz-1",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "quiz",
+   "label": "2021 Quiz 1 · Soru 11 (boşluk doldurma)",
+   "number": "11",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "summary": "Program to an ___, not an implementation.",
+   "stem": "Program to an ___________, not an implementation.",
+   "solutionHtml": "<p><strong>interface</strong> (geniş anlamıyla supertype).</p>",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 11 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q12",
+   "type": "open",
+   "group": "2021-quiz-1",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "quiz",
+   "label": "2021 Quiz 1 · Soru 12 (çoklu seçim)",
+   "number": "12",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "summary": "Which of the following statements are false?",
+   "stem": "Which of the following statements are false?\n☐ Patterns keep you at the implementation level.\n☐ Design patterns say more with less.\n☐ Design pattern frameworks are commonly found in object-oriented languages.\n☐ Shared vocabulary avoids misunderstanding.\n☐ Shared vocabulary demotivates junior developers.",
+   "stemHtml": "<p>Which of the following statements are false?<br>☐ Patterns keep you at the implementation level.<br>☐ Design patterns say more with less.<br>☐ Design pattern frameworks are commonly found in object-oriented languages.<br>☐ Shared vocabulary avoids misunderstanding.<br>☐ Shared vocabulary demotivates junior developers.</p>",
+   "solutionHtml": "<ul><li><strong>✓</strong> Patterns keep you at the implementation level. — Yanlış ifade: tasarım seviyesinde tutar.</li><li><strong>✗</strong> Design patterns say more with less. — Doğru ifade.</li><li><strong>✓</strong> Design pattern frameworks are commonly found in object-oriented languages. — Yanlış ifade: çatılar desen kullanır ama desen değildir.</li><li><strong>✗</strong> Shared vocabulary avoids misunderstanding. — Doğru ifade.</li><li><strong>✓</strong> Shared vocabulary demotivates junior developers. — Yanlış ifade: teşvik eder.</li></ul>",
+   "note": "✓ işareti “bu ifade yanlış, seçilmeli” demektir.",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 12 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q13",
+   "type": "mcq",
+   "group": "2021-quiz-1",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "quiz",
+   "number": "13",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "stem": "Inheritance is used for both code reuse and delegation purposes?",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "Delegasyon, işi tutulan başka bir nesneye devretmektir; kompozisyonla yapılır.",
+   "note": "Arşivdeki iki öğrenci yanıtı da True.",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 13 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q14",
+   "type": "mcq",
+   "group": "2021-quiz-1",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "quiz",
+   "number": "14",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "stem": "HAS-A relation corresponds to _______.",
+   "options": [
+    "inheritance",
+    "encapsulation",
+    "composition",
+    "delegation",
+    "implementation"
+   ],
+   "answer": 2,
+   "why": "HAS-A kompozisyon, IS-A kalıtımdır (01, slayt 23–24).",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 14 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q15",
+   "type": "mcq",
+   "group": "2021-quiz-1",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "quiz",
+   "number": "15",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "stem": "Design patterns are ________.",
+   "options": [
+    "invented",
+    "discovered",
+    "generated",
+    "protected",
+    "hidden"
+   ],
+   "answer": 1,
+   "why": "01, slayt 30.",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 15 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q16",
+   "type": "mcq",
+   "group": "2021-quiz-1",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "quiz",
+   "number": "16",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "stem": "Runtime changes are easy using inheritance.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "Kalıtım davranışı derleme zamanında sabitler.",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 16 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q17",
+   "type": "mcq",
+   "group": "2021-quiz-1",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "quiz",
+   "number": "17",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "stem": "UML stands for _______?",
+   "options": [
+    "Unified modeling language",
+    "Universal modeling language",
+    "Unified modification language",
+    "Universal modification language",
+    "United models language"
+   ],
+   "answer": 0,
+   "why": "Unified Modeling Language.",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 17 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q18",
+   "type": "mcq",
+   "group": "2021-quiz-1",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "quiz",
+   "number": "18",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "stem": "Design principle says: Encapsulate what ______?",
+   "options": [
+    "varies",
+    "is hard",
+    "constant parts",
+    "comes first",
+    "never changes"
+   ],
+   "answer": 0,
+   "why": "Değişeni sabit kalandan ayır.",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 18 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q19",
+   "type": "mcq",
+   "group": "2021-quiz-1",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "quiz",
+   "number": "19",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "stem": "Changing the behavior of an inherited method is called _______?",
+   "options": [
+    "override",
+    "overload",
+    "delegation",
+    "inheritance",
+    "abstraction"
+   ],
+   "answer": 0,
+   "why": "Overload aynı adla farklı parametre listesidir; override miras alınan metodu yeniden yazar.",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 19 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz1-2021-q20",
+   "type": "mcq",
+   "group": "2021-quiz-1",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "quiz",
+   "number": "20",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-1/blank.pdf",
+   "stem": "Encapsulation supports Open-Closed Principle.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "why": "Objectville slaytı s. 9: Encapsulation is a key technique in being able to follow the Open-Closed principle.",
+   "ref": "CSE 351 · 2021 Quiz 1, Soru 20 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz2-2021-q01",
+   "type": "mcq",
+   "group": "2021-quiz-2",
+   "topics": [
+    "observer-pattern"
+   ],
+   "exam": "quiz",
+   "number": "1",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "stem": "The order of notifications in Observer pattern ___________. Choose the best completing statement.",
+   "options": [
+    "is implemented by FIFO queues.",
+    "is known.",
+    "is described by setChanged() method.",
+    "is not dependable.",
+    "is always correct."
+   ],
+   "answer": 3,
+   "why": "02, slayt 36: Never depend on order of evaluation of the Observer notifications. 19 kişiden 12’si setChanged() şıkkına takılmış.",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 1 · Doğru cevap Forms sonuç ekranında işaretli (quiz-2/results-*.jpg)."
+  },
+  {
+   "id": "quiz2-2021-q02",
+   "type": "open",
+   "group": "2021-quiz-2",
+   "topics": [
+    "decorator-pattern"
+   ],
+   "exam": "quiz",
+   "label": "2021 Quiz 2 · Soru 2 (çoklu seçim)",
+   "number": "2",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "summary": "Which of the below techniques can be used for extending the behavior of a class? (Check all that apply)",
+   "stem": "Which of the below techniques can be used for extending the behavior of a class? (Check all that apply)\n☐ Decorator pattern\n☐ Composition and delegation\n☐ Subclassing",
+   "stemHtml": "<p>Which of the below techniques can be used for extending the behavior of a class? (Check all that apply)<br>☐ Decorator pattern<br>☐ Composition and delegation<br>☐ Subclassing</p>",
+   "solutionHtml": "<ul><li><strong>✓</strong> Decorator pattern — sararak ekler</li><li><strong>✓</strong> Composition and delegation — çalışma zamanında ekler</li><li><strong>✓</strong> Subclassing — derleme zamanında ekler</li></ul>",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 2 · Doğru cevap Forms sonuç ekranında işaretli (quiz-2/results-*.jpg)."
+  },
+  {
+   "id": "quiz2-2021-q03",
+   "type": "open",
+   "group": "2021-quiz-2",
+   "topics": [
+    "factory-patterns"
+   ],
+   "exam": "quiz",
+   "label": "2021 Quiz 2 · Soru 3 (çoklu seçim)",
+   "number": "3",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "summary": "Check correct statements.",
+   "stem": "Check correct statements.\n☐ All factory patterns help avoiding tight coupling.\n☐ Abstract factory pattern relies on inheritance and delegation.\n☐ Simple factory is a fundamental design pattern.",
+   "stemHtml": "<p>Check correct statements.<br>☐ All factory patterns help avoiding tight coupling.<br>☐ Abstract factory pattern relies on inheritance and delegation.<br>☐ Simple factory is a fundamental design pattern.</p>",
+   "solutionHtml": "<ul><li><strong>✓</strong> All factory patterns help avoiding tight coupling. — 04, slayt 50.</li><li><strong>✗</strong> Abstract factory pattern relies on inheritance and delegation. — slayta göre nesne kompozisyonuna dayanır; kalıtıma dayanan Factory Method’dur.</li><li><strong>✗</strong> Simple factory is a fundamental design pattern. — desen değil, deyimdir.</li></ul>",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 3 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz2-2021-q04",
+   "type": "mcq",
+   "group": "2021-quiz-2",
+   "topics": [
+    "factory-patterns"
+   ],
+   "exam": "quiz",
+   "number": "4",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "stem": "Instantiating an object inevitably violates ________ design principle.",
+   "options": [
+    "Open-closed",
+    "Favor composition over inheritance.",
+    "Strive for loosely-coupled designs between objects that interact.",
+    "Program to interfaces, not implementations.",
+    "Encapsulate what varies."
+   ],
+   "answer": 3,
+   "why": "04, slayt 2: new gördüğün yerde somut sınıf vardır, yani gerçekleştirime programlıyorsun.",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 4 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz2-2021-q05",
+   "type": "mcq",
+   "group": "2021-quiz-2",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "quiz",
+   "number": "5",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "stem": "What is the term for changing code for a better organization.",
+   "options": [
+    "modification",
+    "encapsulation",
+    "refactoring",
+    "composition",
+    "extension"
+   ],
+   "answer": 2,
+   "why": "11, slayt 13: davranışı değiştirmeden organizasyonu iyileştirmek.",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 5 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz2-2021-q06",
+   "type": "open",
+   "group": "2021-quiz-2",
+   "topics": [
+    "decorator-pattern",
+    "observer-pattern",
+    "strategy-pattern",
+    "factory-patterns"
+   ],
+   "exam": "quiz",
+   "label": "2021 Quiz 2 · Soru 6 (çoklu seçim)",
+   "number": "6",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "summary": "Check FALSE statements.",
+   "stem": "Check FALSE statements.\n☐ Let algorithms vary independent from clients = Decorator pattern\n☐ Publishers + Subscribers = Strategy pattern\n☐ Factory patterns encapsulate object instantiation.\n☐ Decorators and wrapped components might have different supertypes.",
+   "stemHtml": "<p>Check FALSE statements.<br>☐ Let algorithms vary independent from clients = Decorator pattern<br>☐ Publishers + Subscribers = Strategy pattern<br>☐ Factory patterns encapsulate object instantiation.<br>☐ Decorators and wrapped components might have different supertypes.</p>",
+   "solutionHtml": "<ul><li><strong>✓</strong> Let algorithms vary independent from clients = Decorator pattern — Yanlış ifade: bu Strategy’dir.</li><li><strong>✓</strong> Publishers + Subscribers = Strategy pattern — Yanlış ifade: bu Observer’dır.</li><li><strong>✗</strong> Factory patterns encapsulate object instantiation. — Doğru ifade.</li><li><strong>✓</strong> Decorators and wrapped components might have different supertypes. — Yanlış ifade: supertype aynı olmalı.</li></ul>",
+   "note": "✓ işareti “bu ifade yanlış, seçilmeli” demektir. Arşivdeki döküm yalnızca birini işaretler; sonuç ekranında üçü onaylıdır.",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 6 · Doğru cevap Forms sonuç ekranında işaretli (quiz-2/results-*.jpg)."
+  },
+  {
+   "id": "quiz2-2021-q07",
+   "type": "open",
+   "group": "2021-quiz-2",
+   "topics": [
+    "factory-patterns"
+   ],
+   "exam": "quiz",
+   "label": "2021 Quiz 2 · Soru 7 (çoklu seçim)",
+   "number": "7",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "summary": "Which of the following should be followed in order to avoid violating the Dependency Inversion principle? (Check all that apply)",
+   "stem": "Which of the following should be followed in order to avoid violating the Dependency Inversion principle? (Check all that apply)\n☐ Methods should not override concrete methods.\n☐ Classes should not derive from abstract classes.\n☐ Variables should not hold references to concrete classes.",
+   "stemHtml": "<p>Which of the following should be followed in order to avoid violating the Dependency Inversion principle? (Check all that apply)<br>☐ Methods should not override concrete methods.<br>☐ Classes should not derive from abstract classes.<br>☐ Variables should not hold references to concrete classes.</p>",
+   "solutionHtml": "<ul><li><strong>✓</strong> Methods should not override concrete methods. — 04, slayt 35.</li><li><strong>✗</strong> Classes should not derive from abstract classes. — tersine, soyuttan türemek istenir; yasak olan somuttan türemektir.</li><li><strong>✓</strong> Variables should not hold references to concrete classes. — 04, slayt 35.</li></ul>",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 7 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz2-2021-q08",
+   "type": "mcq",
+   "group": "2021-quiz-2",
+   "topics": [
+    "decorator-pattern"
+   ],
+   "exam": "quiz",
+   "number": "8",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "stem": "Which of the patterns below is utilized by the java.io package?",
+   "options": [
+    "Decorator",
+    "Observer",
+    "Strategy",
+    "Abstract factory",
+    "Factory method"
+   ],
+   "answer": 0,
+   "why": "BufferedInputStream(FileInputStream) sarma zinciri (03, slayt 23–26).",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 8 · Doğru cevap Forms sonuç ekranında işaretli (quiz-2/results-*.jpg)."
+  },
+  {
+   "id": "quiz2-2021-q09",
+   "type": "open",
+   "group": "2021-quiz-2",
+   "topics": [
+    "adapter-and-facade"
+   ],
+   "exam": "quiz",
+   "label": "2021 Quiz 2 · Soru 9 (çoklu seçim)",
+   "number": "9",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "summary": "Which of the following violates the Principle of Least Knowledge (talk only to your immediate friends)? (Check all that apply)",
+   "stem": "Which of the following violates the Principle of Least Knowledge (talk only to your immediate friends)? (Check all that apply)\n☐ invoking a method of a component object's method\n☐ invoking a method of the object itself\n☐ invoking a method of a class in the same package",
+   "stemHtml": "<p>Which of the following violates the Principle of Least Knowledge (talk only to your immediate friends)? (Check all that apply)<br>☐ invoking a method of a component object's method<br>☐ invoking a method of the object itself<br>☐ invoking a method of a class in the same package</p>",
+   "solutionHtml": "<ul><li><strong>✓</strong> invoking a method of a component object's method — bileşenin döndürdüğü nesneye çağrı yapılır: a.getB().c().</li><li><strong>✗</strong> invoking a method of the object itself — izinli dört durumdan biri.</li><li><strong>✓</strong> invoking a method of a class in the same package — aynı pakette olmak izinli dört durumdan biri değildir.</li></ul>",
+   "note": "Son şık yoruma açıktır: o sınıfın nesnesi parametre, bileşen ya da metotta üretilmişse çağrı zaten izinlidir.",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 9 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz2-2021-q10",
+   "type": "mcq",
+   "group": "2021-quiz-2",
+   "topics": [
+    "command-pattern"
+   ],
+   "exam": "quiz",
+   "number": "10",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "stem": "Method invocation process is encapsulated using __________ pattern.",
+   "options": [
+    "Command",
+    "Strategy",
+    "Singleton",
+    "Template method",
+    "Adapter"
+   ],
+   "answer": 0,
+   "why": "06 bölümünün alt başlığı: Encapsulating Invocation.",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 10 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz2-2021-q11",
+   "type": "open",
+   "group": "2021-quiz-2",
+   "topics": [
+    "iterator-and-composite"
+   ],
+   "exam": "quiz",
+   "label": "2021 Quiz 2 · Soru 11 (çoklu seçim)",
+   "number": "11",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "summary": "Choose correct statements.",
+   "stem": "Choose correct statements.\n☐ A hashtable aggregate cannot be directly assigned an iterator.\n☐ Single responsibility principle is all about encapsulation.\n☐ The higher the cohesion, the better.",
+   "stemHtml": "<p>Choose correct statements.<br>☐ A hashtable aggregate cannot be directly assigned an iterator.<br>☐ Single responsibility principle is all about encapsulation.<br>☐ The higher the cohesion, the better.</p>",
+   "solutionHtml": "<ul><li><strong>✓</strong> A hashtable aggregate cannot be directly assigned an iterator. — önce values() alınır: menuItems.values().iterator() (09, slayt 34–35).</li><li><strong>✗</strong> Single responsibility principle is all about encapsulation. — tek değişim nedeni, yani cohesion hakkındadır.</li><li><strong>✓</strong> The higher the cohesion, the better. — yüksek uyum tek sorumluluğun ölçüsüdür.</li></ul>",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 11 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz2-2021-q12",
+   "type": "mcq",
+   "group": "2021-quiz-2",
+   "topics": [
+    "adapter-and-facade"
+   ],
+   "exam": "quiz",
+   "number": "12",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "stem": "In Java, class adapters are easier to implement than object adapters.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "Class adapter çoklu kalıtım ister, Java’da mümkün değildir (07, slayt 11).",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 12 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz2-2021-q13",
+   "type": "mcq",
+   "group": "2021-quiz-2",
+   "topics": [
+    "factory-patterns"
+   ],
+   "exam": "quiz",
+   "number": "13",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "stem": "A factory method is defined as concrete in the superclass.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "Klasik biçimde soyuttur: protected abstract Pizza createPizza(String type).",
+   "note": "Slayt 26 varsayılan (somut) factory method’a da izin verir; resmî anahtar yine de False.",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 13 · Doğru cevap Forms sonuç ekranında işaretli (quiz-2/results-*.jpg)."
+  },
+  {
+   "id": "quiz2-2021-q14",
+   "type": "open",
+   "group": "2021-quiz-2",
+   "topics": [
+    "decorator-pattern"
+   ],
+   "exam": "quiz",
+   "label": "2021 Quiz 2 · Soru 14 (çoklu seçim)",
+   "number": "14",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "summary": "Check correct statements.",
+   "stem": "Check correct statements.\n☐ Decorators have the same supertype as the components they decorate.\n☐ Objects can be decorated only at compile time\n☐ An object can be decorated by only one object.",
+   "stemHtml": "<p>Check correct statements.<br>☐ Decorators have the same supertype as the components they decorate.<br>☐ Objects can be decorated only at compile time<br>☐ An object can be decorated by only one object.</p>",
+   "solutionHtml": "<ul><li><strong>✓</strong> Decorators have the same supertype as the components they decorate. — 03, slayt 15.</li><li><strong>✗</strong> Objects can be decorated only at compile time — çalışma zamanında da sarılır.</li><li><strong>✗</strong> An object can be decorated by only one object. — istenen sayıda sarılabilir.</li></ul>",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 14 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz2-2021-q15",
+   "type": "open",
+   "group": "2021-quiz-2",
+   "topics": [
+    "template-method"
+   ],
+   "exam": "quiz",
+   "label": "2021 Quiz 2 · Soru 15 (çoklu seçim)",
+   "number": "15",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "summary": "Which of the following statements are true about hooks?",
+   "stem": "Which of the following statements are true about hooks?\n☐ Used when part of an algorithm is optional.\n☐ Avoids duplicate code.\n☐ Provides a way to react to a step in an algorithm.",
+   "stemHtml": "<p>Which of the following statements are true about hooks?<br>☐ Used when part of an algorithm is optional.<br>☐ Avoids duplicate code.<br>☐ Provides a way to react to a step in an algorithm.</p>",
+   "solutionHtml": "<ul><li><strong>✓</strong> Used when part of an algorithm is optional. — 08, slayt 23.</li><li><strong>✗</strong> Avoids duplicate code. — tekrarı önleyen, üst sınıftaki ortak somut adımlardır.</li><li><strong>✓</strong> Provides a way to react to a step in an algorithm. — 08, slayt 23: justReOrderedList() örneği.</li></ul>",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 15 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz2-2021-q16",
+   "type": "open",
+   "group": "2021-quiz-2",
+   "topics": [
+    "iterator-and-composite"
+   ],
+   "exam": "quiz",
+   "label": "2021 Quiz 2 · Soru 16 (çoklu seçim)",
+   "number": "16",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "summary": "Which of the following statements about the Iterator pattern are correct?",
+   "stem": "Which of the following statements about the Iterator pattern are correct?\n☐ Responsibility of traversing elements is given to the aggregate object.\n☐ Provides a way to access elements in a sequential manner.\n☐ An iterator can traverse elements backwards.",
+   "stemHtml": "<p>Which of the following statements about the Iterator pattern are correct?<br>☐ Responsibility of traversing elements is given to the aggregate object.<br>☐ Provides a way to access elements in a sequential manner.<br>☐ An iterator can traverse elements backwards.</p>",
+   "solutionHtml": "<ul><li><strong>✗</strong> Responsibility of traversing elements is given to the aggregate object. — sorumluluk iterator nesnesine verilir.</li><li><strong>✓</strong> Provides a way to access elements in a sequential manner. — tanımı.</li><li><strong>✓</strong> An iterator can traverse elements backwards. — ListIterator.previous() (09, slayt 29).</li></ul>",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 16 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz2-2021-q17",
+   "type": "mcq",
+   "group": "2021-quiz-2",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "quiz",
+   "number": "17",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "stem": "Which of the following is NOT a component in design pattern definition?",
+   "options": [
+    "target",
+    "name",
+    "solution",
+    "context",
+    "problem"
+   ],
+   "answer": 0,
+   "why": "Desen: bir bağlamdaki (context) probleme çözüm (solution); ayrıca bir adı (name) olmalı (11, slayt 3–6).",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 17 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz2-2021-q18",
+   "type": "mcq",
+   "group": "2021-quiz-2",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "quiz",
+   "number": "18",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "stem": "Which of the following is NOT a design patterns classification.",
+   "options": [
+    "Structural",
+    "Creational",
+    "Object",
+    "Compositional",
+    "Behavioral"
+   ],
+   "answer": 3,
+   "why": "Amaç: Creational/Structural/Behavioral. Kapsam: Class/Object.",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 18 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "quiz2-2021-q19",
+   "type": "mcq",
+   "group": "2021-quiz-2",
+   "topics": [
+    "decorator-pattern"
+   ],
+   "exam": "quiz",
+   "number": "19",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "stem": "We cannot use an interface for type matching purposes in the Decorator pattern.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "Kullanabiliriz; ortak supertype arayüz de olabilir.",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 19 · Doğru cevap Forms sonuç ekranında işaretli (quiz-2/results-*.jpg)."
+  },
+  {
+   "id": "quiz2-2021-q20",
+   "type": "mcq",
+   "group": "2021-quiz-2",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "quiz",
+   "number": "20",
+   "points": 5,
+   "lang": "en",
+   "paper": "exams/archive/2021-2022/quiz-2/answered.pdf",
+   "stem": "Possible states of an object in the State pattern are created by implementing a common interface.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "why": "Her durum State arayüzünü gerçekleştiren bir sınıftır (10, slayt 17).",
+   "ref": "CSE 351 · 2021 Quiz 2, Soru 20 · Resmî anahtar yok; cevap ders slaytlarına ve ders kitabına göre belirlendi."
+  },
+  {
+   "id": "hazirlik-2024-q08",
+   "type": "mcq",
+   "group": "2024-hazirlik",
+   "topics": [
+    "template-method"
+   ],
+   "exam": "practice",
+   "number": "8",
+   "lang": "en",
+   "paper": "exams/archive/2024-preparation/recalled-questions.txt",
+   "stem": "How does the Template Method pattern relate to the Hollywood Principle?",
+   "options": [
+    "It dictates that high-level components should not be dependent on low-level components",
+    "It allows low-level components to hook into the computation of high-level components",
+    "It does not relate to the Hollywood Principle",
+    "It states “don't call us, we'll call you”, allowing subclasses to extend but not alter an algorithm"
+   ],
+   "answer": 3,
+   "why": "08, slayt 24–25. B ilkenin yarısını söyler; ne zaman çağrılacağına üst seviyenin karar verdiğini söylemez.",
+   "ref": "2024 hazırlık soruları, Soru 8 · Öğrencilerin hatırladığı metin; cevap slaytlarla doğrulandı."
+  },
+  {
+   "id": "hazirlik-2024-q10",
+   "type": "mcq",
+   "group": "2024-hazirlik",
+   "topics": [
+    "iterator-and-composite"
+   ],
+   "exam": "practice",
+   "number": "10",
+   "lang": "en",
+   "paper": "exams/archive/2024-preparation/recalled-questions.txt",
+   "stem": "Which of the following explains the composite object in the Composite pattern?",
+   "options": [
+    "A simple object with no children",
+    "An object that represents leaf node",
+    "Interface that all objects in composition must implement",
+    "An object that is used to iterate over composition",
+    "An object that can have other objects inside of it"
+   ],
+   "answer": 4,
+   "why": "Composite çocuk tutar; çocuk olmayan Leaf, ortak arayüz ise Component’tir.",
+   "ref": "2024 hazırlık soruları, Soru 10 · Öğrencilerin hatırladığı metin; cevap slaytlarla doğrulandı."
+  },
+  {
+   "id": "hazirlik-2024-q12",
+   "type": "mcq",
+   "group": "2024-hazirlik",
+   "topics": [
+    "iterator-and-composite"
+   ],
+   "exam": "practice",
+   "number": "12",
+   "lang": "en",
+   "paper": "exams/archive/2024-preparation/recalled-questions.txt",
+   "stem": "How does the Iterator pattern contribute to decoupling code?",
+   "options": [
+    "By removing the need for client to know the internal structure of a collection",
+    "By providing a common interface for all types of collections",
+    "By allowing the client to change the internal structure of the collections",
+    "By encapsulating the logic to iterate over the collections",
+    "Both A and D"
+   ],
+   "answer": 4,
+   "why": "İstemci iç yapıyı bilmez ve gezme mantığı iterator içinde kapsüllenir.",
+   "ref": "2024 hazırlık soruları, Soru 12 · Öğrencilerin hatırladığı metin; cevap slaytlarla doğrulandı."
+  },
+  {
+   "id": "hazirlik-2024-q13",
+   "type": "mcq",
+   "group": "2024-hazirlik",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "practice",
+   "number": "13",
+   "lang": "en",
+   "paper": "exams/archive/2024-preparation/recalled-questions.txt",
+   "stem": "Which of the following scenarios is best suited for the State pattern?",
+   "options": [
+    "Where an object needs to change its behavior based on its internal state",
+    "When multiple objects share the same state",
+    "When there are complex conditional operations involving multiple states",
+    "When an object must change its class at runtime",
+    "Both A and C"
+   ],
+   "answer": 4,
+   "why": "State hem duruma göre davranışı hem de uzun if/else zincirini çözer (10, slayt 14–16 ve 28).",
+   "ref": "2024 hazırlık soruları, Soru 13 · Öğrencilerin hatırladığı metin; cevap slaytlarla doğrulandı."
+  },
+  {
+   "id": "hazirlik-2024-q17",
+   "type": "mcq",
+   "group": "2024-hazirlik",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "practice",
+   "number": "17",
+   "lang": "en",
+   "paper": "exams/archive/2024-preparation/recalled-questions.txt",
+   "stem": "What happens when a state change occurs in the State pattern?",
+   "options": [
+    "The state object notifies the context class",
+    "The context class is replaced with a new instance",
+    "The state within the context class is replaced"
+   ],
+   "answer": 2,
+   "why": "gumballMachine.setState(...) context içindeki durum nesnesini değiştirir.",
+   "ref": "2024 hazırlık soruları, Soru 17 · Öğrencilerin hatırladığı metin; cevap slaytlarla doğrulandı."
+  },
+  {
+   "id": "hazirlik-2024-q18",
+   "type": "mcq",
+   "group": "2024-hazirlik",
+   "topics": [
+    "iterator-and-composite"
+   ],
+   "exam": "practice",
+   "number": "18",
+   "lang": "en",
+   "paper": "exams/archive/2024-preparation/recalled-questions.txt",
+   "stem": "In the Iterator pattern, what is the role of the concrete iterator class?",
+   "options": [
+    "To encapsulate the access and the traversal of the element",
+    "To define a standard traversal algorithm",
+    "To define the interface for creating an iterator",
+    "To provide an implementation for the iteration"
+   ],
+   "answer": 3,
+   "why": "ConcreteIterator arayüzdeki hasNext()/next() metotlarını gerçekleştirir ve konumu tutar.",
+   "ref": "2024 hazırlık soruları, Soru 18 · Öğrencilerin hatırladığı metin; cevap slaytlarla doğrulandı."
+  },
+  {
+   "id": "hazirlik-2024-q19",
+   "type": "mcq",
+   "group": "2024-hazirlik",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "practice",
+   "number": "19",
+   "lang": "en",
+   "paper": "exams/archive/2024-preparation/recalled-questions.txt",
+   "stem": "Which of the following patterns is a behavioral design pattern?",
+   "options": [
+    "Composite",
+    "Singleton",
+    "Adapter",
+    "Observer",
+    "Factory Method"
+   ],
+   "answer": 3,
+   "why": "Composite ve Adapter structural, Singleton ve Factory Method creational’dır.",
+   "ref": "2024 hazırlık soruları, Soru 19 · Öğrencilerin hatırladığı metin; cevap slaytlarla doğrulandı."
+  },
+  {
+   "id": "hazirlik-2024-q20",
+   "type": "mcq",
+   "group": "2024-hazirlik",
+   "topics": [
+    "template-method"
+   ],
+   "exam": "practice",
+   "number": "20",
+   "lang": "en",
+   "paper": "exams/archive/2024-preparation/recalled-questions.txt",
+   "stem": "Which of the following best describes the hook in the context of the Template Method pattern?",
+   "options": [
+    "A method that must be overridden",
+    "A method that is optional to override",
+    "A method that checks the pre-conditions of the Template Method",
+    "An abstract method that subclasses are required to implement",
+    "The main method that implements the algorithm"
+   ],
+   "answer": 1,
+   "why": "Boş ya da varsayılan gövdelidir; alt sınıf isterse ezer (08, slayt 20).",
+   "ref": "2024 hazırlık soruları, Soru 20 · Öğrencilerin hatırladığı metin; cevap slaytlarla doğrulandı."
+  },
+  {
+   "id": "hazirlik-2024-q22",
+   "type": "mcq",
+   "group": "2024-hazirlik",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "practice",
+   "number": "22",
+   "lang": "en",
+   "paper": "exams/archive/2024-preparation/recalled-questions.txt",
+   "stem": "Which category of design patterns is primarily concerned with object composition and the relationships between objects?",
+   "options": [
+    "Behavioral",
+    "Creational",
+    "Functional",
+    "Structural",
+    "Class"
+   ],
+   "answer": 3,
+   "why": "11, slayt 10: Structural patterns let you compose classes or objects into larger structures.",
+   "note": "Kaynak metinde öğrenci cevabı “Behavioral”; slayt tanımına göre doğru cevap Structural.",
+   "ref": "2024 hazırlık soruları, Soru 22 · Öğrencilerin hatırladığı metin; cevap slaytlarla doğrulandı."
+  },
+  {
+   "id": "final-2026-q1",
+   "type": "open",
+   "group": "2025-2026-final",
+   "topics": [
+    "iterator-and-composite"
+   ],
+   "exam": "final",
+   "label": "2025–26 Final · Soru 1",
+   "number": "1",
+   "lang": "tr",
+   "paper": "exams/archive/2025-2026/final-recalled.md",
+   "summary": "Müzik listesi sistemi: Composite ve Iterator",
+   "stem": "Bir müzik çalar sistemi tasarlanacak. Çalma listeleri (playlist) şarkı da başka playlist de içerebilir. Her playlist şarkılarını farklı bir yapıda tutar (array, ArrayList vb.). Composite ve Iterator desenlerini nerede, neden kullandığını ve birbirleriyle nasıl ilişkili olduklarını açıkla.",
+   "hints": [
+    "“İçinde kendisi gibi nesne olabilir” hangi deseni çağırıyor?",
+    "“Farklı koleksiyonlarda tutuyor” hangi deseni çağırıyor?"
+   ],
+   "solutionHtml": "<p><strong>Composite:</strong> <code>MusicComponent</code> ortak üst tip, <code>Song</code> yaprak, <code>Playlist</code> bileşik. Playlist içinde playlist olabildiği için parça-bütün ağacı vardır; istemci ikisine de <code>play()</code> der.</p><p><strong>Iterator:</strong> Her playlist kendi yapısına uygun iterator’ı <code>createIterator()</code> ile döndürür. İstemci array mi ArrayList mi olduğunu bilmez.</p><p><strong>İlişki:</strong> Composite yapıyı, Iterator gezmeyi çözer. <code>Playlist.play()</code> çocuklarını içerideki iterator ile dolaşır (internal). Dışarıdan gezmek için yığın kullanan <code>CompositeIterator</code>, yapraklar için <code>NullIterator</code> gerekir.</p>",
+   "note": "Soru metni sınavdan sonra öğrenci tarafından aktarıldı; birebir metin değildir.",
+   "ref": "CSE 351 · 2025–26 Finali (öğrenci aktarımı) · Çözüm ders slaytlarına göre yazıldı."
+  },
+  {
+   "id": "final-2026-q2",
+   "type": "open",
+   "group": "2025-2026-final",
+   "topics": [
+    "command-pattern"
+   ],
+   "exam": "final",
+   "label": "2025–26 Final · Soru 2",
+   "number": "2",
+   "lang": "tr",
+   "paper": "exams/archive/2025-2026/final-recalled.md",
+   "summary": "Command UML: Invoker ile Receiver neden konuşmaz?",
+   "stem": "Command deseninin UML diyagramını çiz. Invoker ile Receiver’ın birbiriyle doğrudan iletişim kurmadığını göster ve aracının kim olduğunu açıkla.",
+   "solutionHtml": "<p><code>Client → ConcreteCommand</code> oluşturur ve <code>Receiver</code>’ı verir. <code>Invoker</code> yalnızca <code>Command</code> arayüzüne bağlıdır. <code>ConcreteCommand</code>, Command’ı gerçekleştirir ve Receiver’a referans tutar.</p><p>Aracı <strong>ConcreteCommand</strong>’dır: Invoker <code>execute()</code> çağırır, ConcreteCommand bunu <code>receiver.action()</code> çağrısına çevirir. Diyagramda Invoker ile Receiver arasında <strong>çizgi olmamalı</strong>.</p>",
+   "note": "Soru metni sınavdan sonra öğrenci tarafından aktarıldı; birebir metin değildir.",
+   "ref": "CSE 351 · 2025–26 Finali (öğrenci aktarımı) · Çözüm ders slaytlarına göre yazıldı."
+  },
+  {
+   "id": "final-2026-q3",
+   "type": "open",
+   "group": "2025-2026-final",
+   "topics": [
+    "adapter-and-facade"
+   ],
+   "exam": "final",
+   "label": "2025–26 Final · Soru 3",
+   "number": "3",
+   "lang": "tr",
+   "paper": "exams/archive/2025-2026/final-recalled.md",
+   "summary": "Principle of Least Knowledge: satır satır ihlal analizi",
+   "stem": "Principle of Least Knowledge (Law of Demeter): verilen 6 satırlık kodda her satır için ihlal var mı yok mu belirt ve birer cümleyle açıkla. (Sınavdaki kod satırları arşivde yok.)",
+   "solutionHtml": "<p>Her satırda, çağrının sahibine bak. İzinli dört durum: nesnenin kendisi, parametre olarak gelen, metotta oluşturulan, bileşen (instance variable).</p><ul><li><code>engine.start()</code> → bileşen, <strong>ihlal yok</strong></li><li><code>key.turns()</code> → parametre, <strong>ihlal yok</strong></li><li><code>doors.lock()</code> → metotta oluşturuldu, <strong>ihlal yok</strong></li><li><code>updateDashboardDisplay()</code> → kendi metodu, <strong>ihlal yok</strong></li><li><code>station.getThermometer().getTemperature()</code> → başka çağrının döndürdüğü nesne, <strong>ihlal</strong></li></ul><p>Örnek satırlar 07 slayt 28–32’dendir.</p>",
+   "note": "Soru metni sınavdan sonra öğrenci tarafından aktarıldı; birebir metin değildir.",
+   "ref": "CSE 351 · 2025–26 Finali (öğrenci aktarımı) · Çözüm ders slaytlarına göre yazıldı."
+  },
+  {
+   "id": "final-2026-q4",
+   "type": "open",
+   "group": "2025-2026-final",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "final",
+   "label": "2025–26 Final · Soru 4",
+   "number": "4",
+   "lang": "tr",
+   "paper": "exams/archive/2025-2026/final-recalled.md",
+   "summary": "Strategy mi State mi? Davranışı kim değiştirir?",
+   "stem": "İki senaryo veriliyor: hangisinde State, hangisinde Strategy kullanılır? Davranış nasıl ve kim tarafından değiştiriliyor? (Senaryoların metni arşivde yok.)",
+   "solutionHtml": "<p><strong>Strategy:</strong> Algoritmayı genelde <em>istemci</em> seçip context’e verir; seçenekler birbirini bilmez. Örnek: kullanıcının sıralama ya da ödeme yöntemini seçmesi.</p><p><strong>State:</strong> Davranış, iç durum değiştikçe <em>kendiliğinden</em> değişir; geçişi durum sınıfları ya da context yapar, istemci durumları genelde bilmez. Örnek: sakız makinesi.</p><p>Sınıf diyagramları aynıdır, niyetleri farklıdır (10, slayt 28 ve 36).</p>",
+   "note": "Soru metni sınavdan sonra öğrenci tarafından aktarıldı; birebir metin değildir.",
+   "ref": "CSE 351 · 2025–26 Finali (öğrenci aktarımı) · Çözüm ders slaytlarına göre yazıldı."
+  },
+  {
+   "id": "final-2026-q5",
+   "type": "open",
+   "group": "2025-2026-final",
+   "topics": [
+    "strategy-pattern",
+    "observer-pattern",
+    "factory-patterns",
+    "template-method",
+    "iterator-and-composite",
+    "decorator-pattern"
+   ],
+   "exam": "final",
+   "label": "2025–26 Final · Soru 5",
+   "number": "5",
+   "lang": "tr",
+   "paper": "exams/archive/2025-2026/final-recalled.md",
+   "summary": "5 tasarım ilkesi ve her birine farklı bir desen",
+   "stem": "Beş tasarım ilkesi veriliyor. Her ilke için farklı bir desen seç ve desenin ilkeyi nasıl uyguladığını açıkla. (Verilen beş ilkenin listesi arşivde yok.)",
+   "solutionHtml": "<p>Çalışılabilecek bir eşleştirme:</p><ul><li><strong>Encapsulate what varies</strong> → Strategy: değişen uçma davranışı ayrı sınıflarda.</li><li><strong>Loose coupling</strong> → Observer: Subject yalnızca Observer arayüzünü bilir.</li><li><strong>Open-Closed</strong> → Decorator: yeni sos, yeni sınıf; Beverage değişmez.</li><li><strong>Dependency Inversion</strong> → Factory Method: PizzaStore da somut pizzalar da soyut Pizza’ya bağlı.</li><li><strong>Hollywood</strong> → Template Method: ne zaman çağrılacağına üst sınıf karar verir.</li><li><strong>Single Responsibility</strong> → Iterator: gezme sorumluluğu koleksiyondan alınır.</li><li><strong>Least Knowledge</strong> → Facade: istemci tek arkadaşla konuşur.</li></ul>",
+   "note": "Soru metni sınavdan sonra öğrenci tarafından aktarıldı; birebir metin değildir.",
+   "ref": "CSE 351 · 2025–26 Finali (öğrenci aktarımı) · Çözüm ders slaytlarına göre yazıldı."
+  },
+  {
+   "id": "gecmis-final-q1",
+   "type": "open",
+   "group": "gecmis-final",
+   "topics": [
+    "iterator-and-composite"
+   ],
+   "exam": "final",
+   "label": "Geçmiş finaller · Soru 1",
+   "number": "1",
+   "lang": "tr",
+   "paper": "exams/archive/2025-2026/past-question-types.md",
+   "summary": "Iterator’ın desteklediği iki ilke + UML",
+   "stem": "Iterator Pattern iki tasarım ilkesini güçlü biçimde destekler: Single Responsibility ve Loose Coupling. UML diyagramını çiz ve iki ilkeyi nasıl desteklediğini açıkla.",
+   "solutionHtml": "<p>UML: <code>Client → Aggregate (createIterator)</code>, <code>Client → Iterator (hasNext, next)</code>; <code>ConcreteAggregate</code> bir <code>ConcreteIterator</code> üretir.</p><p><strong>SRP:</strong> Koleksiyon yalnız elemanları yönetir, gezme iterator’dadır; her sınıfın tek değişim nedeni kalır.<br><strong>Loose coupling:</strong> İstemci array/ArrayList/Hashtable’ı değil, Iterator arayüzünü bilir.</p>",
+   "note": "Öğrenci derlemesidir; hangi yıl sorulduğu belirtilmemiş.",
+   "ref": "Geçmiş yıllarda sorulan final soruları derlemesi · Çözüm ders slaytlarına göre yazıldı."
+  },
+  {
+   "id": "gecmis-final-q2",
+   "type": "open",
+   "group": "gecmis-final",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "final",
+   "label": "Geçmiş finaller · Soru 2",
+   "number": "2",
+   "lang": "tr",
+   "paper": "exams/archive/2025-2026/past-question-types.md",
+   "summary": "Design Pattern nedir?",
+   "stem": "“Design Pattern” nedir? (Yalnızca “solution” demek yeterli sayılmıyor.)",
+   "solutionHtml": "<p><strong>A solution to a (recurring) problem in a context.</strong> Bağlam: desenin uygulandığı, tekrar eden durum. Problem: hedef + kısıtlar (forces). Çözüm: herkesin uygulayabileceği genel tasarım. (11, slayt 3)</p>",
+   "note": "Öğrenci derlemesidir; hangi yıl sorulduğu belirtilmemiş.",
+   "ref": "Geçmiş yıllarda sorulan final soruları derlemesi · Çözüm ders slaytlarına göre yazıldı."
+  },
+  {
+   "id": "gecmis-final-q3",
+   "type": "open",
+   "group": "gecmis-final",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "final",
+   "label": "Geçmiş finaller · Soru 3",
+   "number": "3",
+   "lang": "tr",
+   "paper": "exams/archive/2025-2026/past-question-types.md",
+   "summary": "Pattern katalogları nasıl bölümlenir?",
+   "stem": "Pattern katalogları nasıl bölümlenir (partition)?",
+   "solutionHtml": "<p><strong>Amaca göre:</strong> Creational, Structural, Behavioral. <strong>Neyle ilgilendiğine göre:</strong> Class (kalıtım, derleme zamanı) ve Object (kompozisyon, çalışma zamanı). (11, slayt 10–11)</p>",
+   "note": "Öğrenci derlemesidir; hangi yıl sorulduğu belirtilmemiş.",
+   "ref": "Geçmiş yıllarda sorulan final soruları derlemesi · Çözüm ders slaytlarına göre yazıldı."
+  },
+  {
+   "id": "gecmis-final-q4",
+   "type": "open",
+   "group": "gecmis-final",
+   "topics": [
+    "adapter-and-facade",
+    "decorator-pattern"
+   ],
+   "exam": "final",
+   "label": "Geçmiş finaller · Soru 4",
+   "number": "4",
+   "lang": "tr",
+   "paper": "exams/archive/2025-2026/past-question-types.md",
+   "summary": "Adapter, Decorator ve Facade karşılaştırması",
+   "stem": "Adapter, Decorator ve Facade hangi açılardan benzer, hangi açılardan farklıdır?",
+   "solutionHtml": "<p><strong>Benzerlik:</strong> Üçü de structural’dır ve başka nesneleri kompozisyonla sarar.</p><ul><li><strong>Adapter:</strong> arayüzü istemcinin beklediğine <em>dönüştürür</em>.</li><li><strong>Decorator:</strong> arayüzü korur, <em>davranış ekler</em>.</li><li><strong>Facade:</strong> bir alt sistemin arayüzünü <em>basitleştirir</em>.</li></ul><p>Fark sarılan sınıf sayısında değil, niyettedir (07, slayt 21 ve 34).</p>",
+   "note": "Öğrenci derlemesidir; hangi yıl sorulduğu belirtilmemiş.",
+   "ref": "Geçmiş yıllarda sorulan final soruları derlemesi · Çözüm ders slaytlarına göre yazıldı."
+  },
+  {
+   "id": "gecmis-final-q5",
+   "type": "open",
+   "group": "gecmis-final",
+   "topics": [
+    "template-method"
+   ],
+   "exam": "final",
+   "label": "Geçmiş finaller · Soru 5",
+   "number": "5",
+   "lang": "tr",
+   "paper": "exams/archive/2025-2026/past-question-types.md",
+   "summary": "Interface mi abstract class mı?",
+   "stem": "Ne zaman interface, ne zaman abstract class kullanılır?",
+   "solutionHtml": "<p>Alt sınıflar arasında <strong>paylaşılan kod</strong> varsa abstract class: <code>CaffeineBeverage</code>, <code>boilWater()</code> ve <code>pourInCup()</code> gövdelerini barındırır. Ortak kod yoksa ve yalnız sözleşme gerekiyorsa interface: <code>FlyBehavior</code>, <code>Observer</code>, <code>Command</code>.</p>",
+   "note": "Öğrenci derlemesidir; hangi yıl sorulduğu belirtilmemiş.",
+   "ref": "Geçmiş yıllarda sorulan final soruları derlemesi · Çözüm ders slaytlarına göre yazıldı."
+  },
+  {
+   "id": "gecmis-final-q6",
+   "type": "open",
+   "group": "gecmis-final",
+   "topics": [
+    "singleton-pattern"
+   ],
+   "exam": "final",
+   "label": "Geçmiş finaller · Soru 6",
+   "number": "6",
+   "lang": "tr",
+   "paper": "exams/archive/2025-2026/past-question-types.md",
+   "summary": "getInstance() yaz ve senkronize et",
+   "stem": "Verilen sınıfı Singleton’a dönüştür, getInstance() metodunu yaz. Metodu senkronize etmen gerekirse nasıl yaparsın?",
+   "solutionHtml": "<pre><code>private volatile static Singleton uniqueInstance;\nprivate Singleton() {}\npublic static Singleton getInstance() {\n  if (uniqueInstance == null) {\n    synchronized (Singleton.class) {\n      if (uniqueInstance == null) {\n        uniqueInstance = new Singleton();\n      }\n    }\n  }\n  return uniqueInstance;\n}</code></pre><p>Performans kritik değilse <code>public static synchronized</code> yeterlidir; kritikse yukarıdaki double-checked locking kullanılır (05, slayt 14–17).</p>",
+   "note": "Öğrenci derlemesidir; hangi yıl sorulduğu belirtilmemiş.",
+   "ref": "Geçmiş yıllarda sorulan final soruları derlemesi · Çözüm ders slaytlarına göre yazıldı."
+  },
+  {
+   "id": "gecmis-final-q7",
+   "type": "open",
+   "group": "gecmis-final",
+   "topics": [
+    "command-pattern"
+   ],
+   "exam": "final",
+   "label": "Geçmiş finaller · Soru 7",
+   "number": "7",
+   "lang": "tr",
+   "paper": "exams/archive/2025-2026/past-question-types.md",
+   "summary": "execute(), undo() ve redo",
+   "stem": "Bir komut için execute() ve undo() metotlarını yaz. redo nasıl yapılır?",
+   "solutionHtml": "<pre><code>public void execute() { light.on(); }\npublic void undo()    { light.off(); }</code></pre><p>Çok adımlı undo için çalıştırılan komutlar bir <strong>undo yığınına</strong> atılır (06, slayt 33). Redo için ikinci bir yığın tutulur: undo edilen komut redo yığınına taşınır, redo onu çıkarıp yeniden <code>execute()</code> eder. Yeni komut gelince redo yığını temizlenir. (Redo slaytta yoktur, aynı fikrin uzantısıdır.)</p>",
+   "note": "Öğrenci derlemesidir; hangi yıl sorulduğu belirtilmemiş.",
+   "ref": "Geçmiş yıllarda sorulan final soruları derlemesi · Çözüm ders slaytlarına göre yazıldı."
+  },
+  {
+   "id": "gecmis-final-q8",
+   "type": "open",
+   "group": "gecmis-final",
+   "topics": [
+    "template-method",
+    "strategy-pattern"
+   ],
+   "exam": "final",
+   "label": "Geçmiş finaller · Soru 8",
+   "number": "8",
+   "lang": "tr",
+   "paper": "exams/archive/2025-2026/past-question-types.md",
+   "summary": "Film öneri sistemi: hangi desenler?",
+   "stem": "Müşterilerin film beğenisini tahmin eden bir sistem: (1) müşteriler arası benzerliği hesaplar, metrik değişebilir; (2) en benzer kullanıcıları bulur; (3) tahmin sunar. Adımların sırası bellidir. Hangi desenleri neden kullanırsın?",
+   "solutionHtml": "<p><strong>Strategy:</strong> Benzerlik metriği değiştirilebilir bir algoritmadır; <code>SimilarityStrategy</code> arayüzünün arkasına konur.</p><p><strong>Template Method:</strong> “benzerlik → en benzerler → tahmin” iskeleti sabittir; <code>final predict()</code> içinde tutulur, değişen adımlar alt sınıflara bırakılır.</p>",
+   "note": "Öğrenci derlemesidir; hangi yıl sorulduğu belirtilmemiş.",
+   "ref": "Geçmiş yıllarda sorulan final soruları derlemesi · Çözüm ders slaytlarına göre yazıldı."
+  },
+  {
+   "id": "pr-01",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "SimUDuck’ta fly() metodunu doğrudan Duck üst sınıfına eklemek neden hataya yol açtı?",
+   "options": [
+    "Java’da üst sınıfa metot eklenemez",
+    "Uçmaması gereken RubberDuck da uçma davranışını miras aldı",
+    "fly() metodu static olmak zorundaydı",
+    "Duck sınıfı interface olduğu için gövde yazılamadı"
+   ],
+   "answer": 1,
+   "why": "Üst sınıftaki yerel bir değişiklik tüm alt sınıflara yayıldı: uçan plastik ördekler.",
+   "ref": "Alıştırma · CSE 351 slaytları (01, s. 4)"
+  },
+  {
+   "id": "pr-02",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "strategy-pattern"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Çalışan bir ModelDuck nesnesini roketle uçurmak için en uygun adım hangisidir?",
+   "options": [
+    "Duck sınıfındaki fly() metodunu değiştirmek",
+    "ModelDuck’tan yeni bir alt sınıf türetip nesneyi yeniden oluşturmak",
+    "FlyRocketPowered yazıp setFlyBehavior() ile vermek",
+    "ModelDuck içine if (rocket) koşulu eklemek"
+   ],
+   "answer": 2,
+   "why": "Yeni davranış yeni sınıftır; setter onu çalışma zamanında takar.",
+   "ref": "Alıştırma · CSE 351 slaytları (01, s. 21)"
+  },
+  {
+   "id": "pr-03",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "observer-pattern"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "WeatherData’ya rüzgâr hızı da eklenecek. Observer’ların update() imzasını değiştirmeden bunu sağlamanın yolu nedir?",
+   "options": [
+    "Push modeliyle dördüncü parametreyi eklemek",
+    "Pull modeli: observer’ın ihtiyacı olanı getter ile çekmesi",
+    "Her observer için ayrı bir Subject yazmak",
+    "setChanged() çağrısını kaldırmak"
+   ],
+   "answer": 1,
+   "why": "Pull’da yeni alan yalnız yeni bir getter demektir; var olan observer’lar etkilenmez.",
+   "ref": "Alıştırma · CSE 351 slaytları (02, s. 30)"
+  },
+  {
+   "id": "pr-04",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "decorator-pattern"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "HouseBlend 0,89; Mocha 0,20; Whip 0,10 birim ise new Whip(new Mocha(new Mocha(houseBlend))).cost() kaçtır?",
+   "options": [
+    "0,89",
+    "1,19",
+    "1,39",
+    "1,29"
+   ],
+   "answer": 3,
+   "why": "0,89 + 0,20 + 0,20 + 0,10 = 1,29. En dıştaki Whip çağrıyı içeri devreder, dönüşte herkes kendi payını ekler.",
+   "ref": "Alıştırma · CSE 351 slaytları (03, s. 14; fiyatlar örnek amaçlıdır)"
+  },
+  {
+   "id": "pr-05",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "factory-patterns"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "NYPizzaIngredientFactory ince hamur, Marinara sos ve Reggiano peyniri üretir. Bu hangi desenin örneğidir?",
+   "options": [
+    "Simple Factory",
+    "Factory Method",
+    "Abstract Factory",
+    "Template Method"
+   ],
+   "answer": 2,
+   "why": "Birbiriyle uyumlu bir ürün ailesi tek arayüzün arkasından üretiliyor.",
+   "ref": "Alıştırma · CSE 351 slaytları (04, s. 38–44)"
+  },
+  {
+   "id": "pr-06",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "singleton-pattern"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Double-checked locking’de uniqueInstance null kontrolü neden synchronized bloğun içinde tekrarlanır?",
+   "options": [
+    "Derleyici zorunlu tuttuğu için",
+    "İlk kontrolü birlikte geçen ikinci thread, kilidi alınca yeni bir örnek yaratmasın diye",
+    "volatile anahtar sözcüğü iki kontrol istediği için",
+    "Kilidin serbest bırakılmasını hızlandırmak için"
+   ],
+   "answer": 1,
+   "why": "İki thread dış kontrolü birlikte geçebilir. İçerideki kontrol, sonra girenin örneği hazır bulmasını sağlar.",
+   "ref": "Alıştırma · CSE 351 slaytları (05, s. 16)"
+  },
+  {
+   "id": "pr-07",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "command-pattern"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Kumandanın boş slotlarına NoCommand nesnesi koymanın amacı nedir?",
+   "options": [
+    "Her çağrıda null kontrolü yapma sorumluluğunu kaldırmak",
+    "Komutların sırasını korumak",
+    "Receiver sayısını azaltmak",
+    "Undo geçmişini silmek"
+   ],
+   "answer": 0,
+   "why": "NoCommand bir null object’tir: execute() hiçbir şey yapmaz ama her zaman çağrılabilir.",
+   "ref": "Alıştırma · CSE 351 slaytları (06, s. 22–23)"
+  },
+  {
+   "id": "pr-08",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "adapter-and-facade"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "EnumerationIterator adapter’ında remove() neden UnsupportedOperationException fırlatır?",
+   "options": [
+    "Iterator arayüzünde remove() olmadığı için",
+    "Adaptee olan Enumeration salt okunur olduğu ve karşılığı bulunmadığı için",
+    "Java çoklu kalıtımı desteklemediği için",
+    "Facade deseni gerektirdiği için"
+   ],
+   "answer": 1,
+   "why": "Adapter, adaptee’de karşılığı olmayan işlemi gerçekleyemez; yapabileceği en iyi şey istisna fırlatmaktır.",
+   "ref": "Alıştırma · CSE 351 slaytları (07, s. 14)"
+  },
+  {
+   "id": "pr-09",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "adapter-and-facade"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Aşağıdaki çağrılardan hangisi Principle of Least Knowledge’ı ihlal eder?",
+   "options": [
+    "engine.start() (engine bir instance variable)",
+    "key.turns() (key metodun parametresi)",
+    "station.getThermometer().getTemperature()",
+    "new Doors() ile oluşturulan doors.lock()"
+   ],
+   "answer": 2,
+   "why": "Thermometer, başka bir çağrının döndürdüğü nesnedir; yakın arkadaş değildir.",
+   "ref": "Alıştırma · CSE 351 slaytları (07, s. 27–30)"
+  },
+  {
+   "id": "pr-10",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "template-method"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "prepareRecipe() metodu neden final tanımlanır?",
+   "options": [
+    "Daha hızlı çalışması için",
+    "Alt sınıflar algoritmanın adım sırasını değiştiremesin diye",
+    "Hook metotları zorunlu olsun diye",
+    "Nesne yalnız bir kez oluşturulsun diye"
+   ],
+   "answer": 1,
+   "why": "Alt sınıf adımları doldurur ama iskeleti ezemez.",
+   "ref": "Alıştırma · CSE 351 slaytları (08, s. 9 ve 37)"
+  },
+  {
+   "id": "pr-11",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "template-method"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "Arrays.sort() kalıtım kullanmadığı hâlde neden Template Method örneği sayılır?",
+   "options": [
+    "compareTo() adımını elemanlara bırakıp algoritmanın iskeletini kendisi yürüttüğü için",
+    "Her çağrıda yeni bir sıralama stratejisi seçtiği için",
+    "Diziyi bir decorator ile sardığı için",
+    "Sıralama sonucunu gözlemcilere bildirdiği için"
+   ],
+   "answer": 0,
+   "why": "Metot static olduğu için adım, alt sınıf yerine Comparable arayüzüyle sağlanır.",
+   "ref": "Alıştırma · CSE 351 slaytları (08, s. 28–34)"
+  },
+  {
+   "id": "pr-12",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "iterator-and-composite"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "MenuComponent’te hem add() hem getPrice() bulunması hangi ödünleşimi gösterir?",
+   "options": [
+    "Performans karşılığında bellek",
+    "Saydamlık (transparency) karşılığında tek sorumluluk ve güvenlik",
+    "Kalıtım karşılığında kompozisyon",
+    "Derleme hızı karşılığında okunabilirlik"
+   ],
+   "answer": 1,
+   "why": "İstemci Menu ile MenuItem’a aynı davranır (saydamlık); bedeli, MenuItem.add() gibi anlamsız çağrıların çalışma zamanında istisna vermesidir.",
+   "ref": "Alıştırma · CSE 351 slaytları (09, s. 55 ve 62)"
+  },
+  {
+   "id": "pr-13",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "HasQuarterState içinde turnCrank() çağrılınca durumu SoldState’e geçiren kimdir?",
+   "options": [
+    "İstemci (müşteri) kodu",
+    "HasQuarterState, gumballMachine.setState() çağırarak",
+    "Java çalışma zamanı",
+    "SoldState’in constructor’ı"
+   ],
+   "answer": 1,
+   "why": "Geçişi durum sınıfının kendisi yapar; istemci durum nesnelerini bilmez.",
+   "ref": "Alıştırma · CSE 351 slaytları (10, s. 22)"
+  },
+  {
+   "id": "pr-14",
+   "type": "mcq",
+   "group": "alistirma",
+   "topics": [
+    "state-and-pattern-catalog"
+   ],
+   "exam": "practice",
+   "lang": "tr",
+   "stem": "“Bu deseni ileride belki lazım olur diye ekleyelim” önerisine slaytların yanıtı nedir?",
+   "options": [
+    "Ne kadar çok desen, o kadar iyi tasarım",
+    "Varsayımsal değişim için desen ekleme; en basit çözümü kullan",
+    "Desenler yalnız refactoring sırasında eklenebilir",
+    "Desenler hiçbir zaman çıkarılamaz"
+   ],
+   "answer": 1,
+   "why": "Desen, gerçekleşmesi beklenen pratik değişim içindir (KISS).",
+   "ref": "Alıştırma · CSE 351 slaytları (11, s. 12–13)"
+  }
+ ]
+}

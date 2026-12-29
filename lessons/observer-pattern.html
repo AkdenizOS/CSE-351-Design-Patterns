@@ -1,0 +1,114 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--vize">Vize</span>
+    <span class="src">02 · <a href="https://github.com/AkdenizOS/CSE-351-Design-Patterns/blob/main/resources/slides/02-observer-pattern.pdf" target="_blank" rel="noopener noreferrer">Observer slaytı (PDF) ↗</a></span>
+  </div>
+  <h1>Observer Deseni</h1>
+  <p class="lead">Hava istasyonu verisi değişince tüm ekranlar kendiliğinden güncellensin, ama istasyon hiçbir ekranı tanımasın: bire çok bağımlılık ve gevşek bağlılık.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="problem" data-min="3">
+  <h2>Weather-O-Rama: ilk ve hatalı deneme</h2>
+  <p><code>WeatherData</code> yeni ölçüm gelince üç ekranı güncellemeli. İlk akla gelen kod:</p>
+  <pre><code>public void measurementsChanged() {
+  currentConditionsDisplay.update(temp, humidity, pressure);
+  statisticsDisplay.update(temp, humidity, pressure);
+  forecastDisplay.update(temp, humidity, pressure);
+}</code></pre>
+  <p>Dört kusur: somut sınıflara programlandı, her yeni ekran bu metodu değiştirtir, çalışma zamanında ekran eklenip çıkarılamaz, değişen kısım kapsüllenmedi.</p>
+  <div class="box box--intuition"><span class="box__label">Gazete aboneliği</span>
+    <p>Yayıncı kimlerin abone olduğunu bir listede tutar, gazete çıkınca listedekilere yollar. Abone istediği an çıkar. <strong>Publisher + Subscribers = Observer.</strong> Yayıncının adı <strong>Subject</strong>, abonenin adı <strong>Observer</strong>.</p>
+  </div>
+</section>
+
+<section class="lsec" id="yapi" data-min="5">
+  <h2>Tanım ve yapı</h2>
+  <div class="box box--rule"><span class="box__label">Tanım · Observer</span>
+    <p>Nesneler arasında <strong>one-to-many</strong> bağımlılık tanımlar: bir nesnenin durumu değişince ona bağlı olanların hepsi <strong>otomatik</strong> bilgilendirilir ve güncellenir.</p>
+  </div>
+  <pre><code>public interface Subject {
+  void registerObserver(Observer o);
+  void removeObserver(Observer o);
+  void notifyObservers();
+}
+public interface Observer { void update(float temp, float humidity, float pressure); }
+
+public class WeatherData implements Subject {
+  private List&lt;Observer&gt; observers = new ArrayList&lt;&gt;();
+  public void notifyObservers() {
+    for (Observer o : observers) o.update(temperature, humidity, pressure);
+  }
+  // registerObserver / removeObserver: listeye ekle, listeden çıkar
+}</code></pre>
+  <div class="box box--rule"><span class="box__label">İlke · Strive for loosely coupled designs</span>
+    <p>Subject, observer hakkında tek şey bilir: <code>Observer</code> arayüzünü uyguladığını. Bu yüzden yeni observer türü için <strong>subject’e dokunulmaz</strong>, ikisi ayrı ayrı yeniden kullanılabilir.</p>
+  </div>
+  <div class="quiz" id="cse351-observer-q1">
+    <p class="quiz__q">Yeni bir <code>HeatIndexDisplay</code> eklemek için <code>WeatherData</code>’da ne değişir?</p>
+    <button class="quiz__opt"><code>notifyObservers()</code> içine yeni bir satır<span class="why">Bu, hatalı ilk denemedeydi. Desende döngü listedeki herkesi gezer.</span></button>
+    <button class="quiz__opt" data-correct>Hiçbir şey<span class="why">Yeni ekran Observer’ı uygular ve constructor’ında kendini kaydeder.</span></button>
+    <button class="quiz__opt">Yeni bir Subject arayüzü<span class="why">Var olan arayüz yeterli.</span></button>
+  </div>
+</section>
+
+<section class="lsec" id="observer-lab" data-min="4">
+  <h2>Canlı izleme: kayıt, bildirim, ayrılma</h2>
+  <p>Liste gerçekten güncelleniyor. Üçüncü ölçümde kimin haber alacağını önceden söyle.</p>
+  <div id="cse351-observer-lab"></div>
+</section>
+
+<section class="lsec" id="push-pull" data-min="5">
+  <h2>Push, pull ve Java’nın hazır sürümü</h2>
+  <div class="table-wrap"><table><thead><tr><th></th><th>Push</th><th>Pull</th></tr></thead><tbody><tr><td>Kim gönderir?</td><td>Subject tüm veriyi parametreyle iter</td><td>Observer ihtiyacını getter ile çeker</td></tr><tr><td>Artısı</td><td>Tek çağrı yeter</td><td>Yeni alan eklenince update imzası değişmez</td></tr><tr><td>Eksisi</td><td>Gereksiz veri de gider</td><td>Birden çok çağrı gerekebilir</td></tr></tbody></table></div>
+  <p>Slaytlardaki <code>java.util.Observable</code> ikisini de destekler. Akış: önce <code>setChanged()</code> (durum değişti bayrağı), sonra <code>notifyObservers()</code> (pull) ya da <code>notifyObservers(arg)</code> (push).</p>
+  <div class="box box--trap"><span class="box__label">Observable’ın karanlık yüzü</span>
+    <ul><li><strong>Sınıftır</strong>, arayüz değil: başka bir üst sınıfı olan nesne onu kullanamaz (“program to an interface” ihlali).</li><li><code>setChanged()</code> <strong>protected</strong>: kullanmak için alt sınıf olmak zorundasın (“favor composition” ihlali).</li><li>Bildirim <strong>sırasına asla güvenme</strong>; doğru çalışman sıraya bağlıysa bağlılık gevşek değildir.</li></ul>
+  </div>
+  <p>Not: <code>java.util.Observable</code> ve <code>java.util.Observer</code> Java 9’dan beri deprecated işaretlidir; derste ve sınavda kavram olarak sorulur.</p>
+  <div class="quiz" id="cse351-observer-q2">
+    <p class="quiz__q"><code>setChanged()</code> çağrılmadan <code>notifyObservers()</code> çağrılırsa ne olur?</p>
+    <button class="quiz__opt">Observer’lar yine de güncellenir<span class="why">Bayrak kalkmadığı için bildirim gönderilmez.</span></button>
+    <button class="quiz__opt" data-correct>Bildirim gönderilmez<span class="why">notifyObservers() önce changed bayrağına bakar. Bu sayede küçük oynamalarda bildirimi atlayabilirsin.</span></button>
+    <button class="quiz__opt">İstisna fırlatılır<span class="why">Sessizce hiçbir şey yapmaz.</span></button>
+  </div>
+  <div data-exam-ref="quiz2-2021-q06"></div>
+</section>
+
+</article>
+
+<script>
+(function () {
+  const el = document.getElementById("cse351-observer-lab");
+  if (!el || !window.Lab) return;
+  const observers = [], frames = [];
+  let temp = null;
+  const make = (name) => ({ name, shown: "–", update(t) { this.shown = t + "°"; } });
+  const all = [make("Current"), make("Statistics"), make("Forecast")];
+  const snap = (caption, told) => frames.push({ caption, temp, told: told || [],
+    list: observers.map((o) => o.name), screens: all.map((o) => [o.name, o.shown]) });
+  const register = (o) => observers.push(o);
+  const remove = (o) => observers.splice(observers.indexOf(o), 1);
+  const setTemp = (t) => { temp = t; observers.forEach((o) => o.update(t)); return observers.map((o) => o.name); };
+  snap("Başlangıçta liste boş; subject kimseyi tanımıyor.");
+  register(all[0]); register(all[1]);
+  snap("<code>registerObserver()</code>: Current ve Statistics abone oldu.");
+  let told = setTemp(26);
+  snap("Ölçüm geldi, <code>notifyObservers()</code> listeyi gezdi. Forecast abone değil, haber almadı.", told);
+  register(all[2]);
+  snap("Forecast çalışma zamanında katıldı. Eski ölçümü kaçırdı, ekranı hâlâ boş.");
+  remove(all[1]);
+  snap("Statistics ayrıldı: <code>removeObserver()</code>.");
+  told = setTemp(28);
+  snap("Yeni ölçüm yalnız listedekilere gitti; Statistics eski değerde kaldı.", told);
+  Lab.stepper(el, { title: "WeatherData ve aboneleri", frames, interval: 1900,
+    render(f, i, stage) {
+      const marks = {};
+      f.list.forEach((n, k) => { if (f.told.includes(n)) marks[k] = "done"; });
+      stage.innerHTML = "<p><strong>Subject sıcaklığı:</strong> " + (f.temp === null ? "–" : f.temp + "°") + "</p>" +
+        "<p><strong>observers listesi</strong></p>" + (f.list.length ? Lab.arrayView(f.list, { marks }) : "<p>(boş)</p>") +
+        "<p>" + f.screens.map((s) => "<strong>" + s[0] + " ekranı:</strong> " + s[1]).join(" · ") + "</p>";
+    } });
+})();
+</script>

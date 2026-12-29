@@ -1,0 +1,105 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--final">Final</span>
+    <span class="src">08 · <a href="https://github.com/AkdenizOS/CSE-351-Design-Patterns/blob/main/resources/slides/08-template-method-pattern.pdf" target="_blank" rel="noopener noreferrer">Template Method slaytı (PDF) ↗</a></span>
+  </div>
+  <h1>Template Method ve Hollywood İlkesi</h1>
+  <p class="lead">Kahve ile çayın tarifi aynı iskelete sahip. İskeleti üst sınıfa kilitliyor, değişen adımları alt sınıfa bırakıyoruz.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="ortak-iskelet" data-min="5">
+  <h2>Kahve, çay ve ortak algoritma</h2>
+  <p><code>boilWater()</code> ve <code>pourInCup()</code> iki sınıfta aynı. Daha derindeki benzerlik ise <strong>algoritmanın kendisi</strong>: suyu kaynat, demle, dök, ekle. <code>brewCoffeeGrinds()</code> ile <code>steepTeaBag()</code> aynı adımın iki hâlidir.</p>
+  <pre><code>public abstract class CaffeineBeverage {
+  final void prepareRecipe() {            // template method
+    boilWater();
+    brew();
+    pourInCup();
+    if (customerWantsCondiments()) addCondiments();
+  }
+  abstract void brew();                   // alt sınıf ZORUNLU doldurur
+  abstract void addCondiments();
+  void boilWater() { System.out.println("Boiling water"); }
+  void pourInCup() { System.out.println("Pouring into cup"); }
+  boolean customerWantsCondiments() { return true; }   // hook: isteğe bağlı
+}</code></pre>
+  <div class="box box--rule"><span class="box__label">Tanım · Template Method</span>
+    <p>Bir metotta <strong>algoritmanın iskeletini</strong> tanımlar, bazı adımları alt sınıflara bırakır. Alt sınıflar algoritmanın <strong>yapısını değiştirmeden</strong> belirli adımları yeniden tanımlar.</p>
+  </div>
+  <div class="box box--trap"><span class="box__label">Neden final?</span>
+    <p>Alt sınıf <code>prepareRecipe()</code>’yi ezip sırayı bozamasın diye. Ezilebilir olsaydı iskelet korunmazdı.</p>
+  </div>
+</section>
+
+<section class="lsec" id="template-lab" data-min="4">
+  <h2>Canlı izleme: çay ve kancalı kahve</h2>
+  <p>Aynı üst sınıf metodu iki alt sınıf üzerinde çalışıyor. Hangi adımın hangi sınıfta koştuğuna dikkat et.</p>
+  <div id="cse351-template-lab"></div>
+</section>
+
+<section class="lsec" id="hook" data-min="4">
+  <h2>Abstract metot mu, hook mu?</h2>
+  <div class="table-wrap"><table><thead><tr><th></th><th>Abstract metot</th><th>Hook</th></tr></thead><tbody><tr><td>Gövde</td><td>Yok</td><td>Boş ya da varsayılan</td></tr><tr><td>Alt sınıf</td><td>Yazmak <strong>zorunda</strong></td><td>İsterse ezer</td></tr><tr><td>Kullanım</td><td>Adım mutlaka gerekli</td><td>Adım isteğe bağlı; algoritmadaki bir ana tepki vermek; iskeletin kararına katılmak</td></tr></tbody></table></div>
+  <div class="quiz" id="cse351-template-q1">
+    <p class="quiz__q">Hook hakkında hangisi yanlıştır?</p>
+    <button class="quiz__opt">Algoritmanın isteğe bağlı kısmı için kullanılır<span class="why">Doğru bir ifade (slayt 23).</span></button>
+    <button class="quiz__opt" data-correct>Kod tekrarını önlemek için vardır<span class="why">Tekrarı önleyen, üst sınıftaki ortak somut adımlardır. Quiz 2’nin tuzağı buydu.</span></button>
+    <button class="quiz__opt">Alt sınıfa bir adıma tepki verme şansı tanır<span class="why">Doğru bir ifade; JFrame.paint() böyle bir kancadır.</span></button>
+  </div>
+  <div data-exam-ref="quiz2-2021-q15"></div>
+</section>
+
+<section class="lsec" id="hollywood" data-min="5">
+  <h2>Hollywood İlkesi ve vahşi doğadaki örnekler</h2>
+  <div class="box box--rule"><span class="box__label">İlke · Hollywood</span>
+    <p><strong>Don’t call us, we’ll call you.</strong> Düşük seviye bileşenler sisteme kancalanabilir, ama ne zaman ve nasıl gerekli olduklarına <strong>yüksek seviye</strong> karar verir. Karşılıklı bağımlılıkların birbirine dolanmasını (<em>dependency rot</em>) önler.</p>
+  </div>
+  <p><strong>DIP ile farkı:</strong> DIP soyutlamalara bağlanmayı söyler ve daha geneldir. Hollywood, alt seviye bileşenlerin <em>bağımlılık yaratmadan</em> hesaplamaya katılmasını sağlayan bir tekniktir.</p>
+  <p><code>Arrays.sort()</code> de bir template method’dur: sıralama iskeleti sabit, <code>compareTo()</code> adımını elemanlar sağlar. Metot static olduğu için kalıtım yerine <code>Comparable</code> arayüzü kullanılır. <code>JFrame.paint()</code> ise hazır bir hook’tur.</p>
+  <div class="table-wrap"><table><thead><tr><th>Desen</th><th>Algoritmayı nasıl değiştirir?</th></tr></thead><tbody><tr><td>Template Method</td><td><strong>Kalıtımla</strong>; iskelet üstte, bazı adımlar altta</td></tr><tr><td>Strategy</td><td><strong>Kompozisyonla</strong>; algoritmanın tamamı değişir</td></tr><tr><td>Factory Method</td><td>Template Method’un nesne yaratan özel hâli</td></tr></tbody></table></div>
+  <div class="quiz" id="cse351-template-q2">
+    <p class="quiz__q">Bir rapor motoru: veri çek, biçimlendir, yazdır. Sıra sabit, yalnız biçimlendirme türe göre değişiyor ve ortak kod çok. En uygun başlangıç?</p>
+    <button class="quiz__opt" data-correct>Template Method<span class="why">Sabit iskelet + tek değişen adım + paylaşılan kod tam olarak bunu ister.</span></button>
+    <button class="quiz__opt">Singleton<span class="why">Örnek sayısıyla ilgili bir sorun yok.</span></button>
+    <button class="quiz__opt">Observer<span class="why">Durum değişimi bildirimi yok.</span></button>
+  </div>
+  <div data-exam-ref="gecmis-final-q5"></div>
+</section>
+
+</article>
+
+<script>
+(function () {
+  const el = document.getElementById("cse351-template-lab");
+  if (!el || !window.Lab) return;
+  const code = ["final void prepareRecipe() {", "  boilWater();", "  brew();", "  pourInCup();", "  if (customerWantsCondiments())", "    addCondiments();", "}"];
+  const frames = [];
+  let out = [];
+  class CaffeineBeverage {
+    log(line, where, text) {
+      if (text) out.push(text);
+      frames.push({ line, who: this.constructor.name, out: out.slice(), caption: "Çalışan sınıf: <strong>" + where + "</strong>" + (text ? "" : " · hook sonucu: <strong>" + this.customerWantsCondiments() + "</strong>") });
+    }
+    prepareRecipe() {
+      out = [];
+      this.log(1, "CaffeineBeverage (ortak)", "Su kaynadı");
+      this.log(2, this.constructor.name + " (alt sınıf)", this.brew());
+      this.log(3, "CaffeineBeverage (ortak)", "Bardağa döküldü");
+      this.log(4, this.hookOwner(), "");
+      if (this.customerWantsCondiments()) this.log(5, this.constructor.name + " (alt sınıf)", this.addCondiments());
+    }
+    customerWantsCondiments() { return true; }
+    hookOwner() { return this.customerWantsCondiments === CaffeineBeverage.prototype.customerWantsCondiments ? "CaffeineBeverage (varsayılan hook)" : this.constructor.name + " (hook ezilmiş)"; }
+  }
+  class Tea extends CaffeineBeverage { brew() { return "Çay demlendi"; } addCondiments() { return "Limon eklendi"; } }
+  class CoffeeWithHook extends CaffeineBeverage { brew() { return "Kahve süzüldü"; } addCondiments() { return "Şeker ve süt eklendi"; } customerWantsCondiments() { return false; } }
+  new Tea().prepareRecipe();
+  new CoffeeWithHook().prepareRecipe();
+  Lab.stepper(el, { title: "İskelet üstte, adımlar altta", frames, interval: 1600,
+    render(f, i, stage) {
+      stage.innerHTML = "<p><strong>Nesne:</strong> <code>" + f.who + "</code></p>" + Lab.codeView(code, f.line) + "<p><strong>Konsol:</strong> " + f.out.join(" → ") + "</p>";
+    } });
+})();
+</script>

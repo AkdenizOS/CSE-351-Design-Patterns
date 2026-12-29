@@ -1,0 +1,109 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--final">Final</span>
+    <span class="src">07 · <a href="https://github.com/AkdenizOS/CSE-351-Design-Patterns/blob/main/resources/slides/07-adapter-and-facade-patterns.pdf" target="_blank" rel="noopener noreferrer">Adapter ve Facade slaytı (PDF) ↗</a></span>
+  </div>
+  <h1>Adapter, Facade ve Least Knowledge</h1>
+  <p class="lead">İkisi de sarar; biri arayüzü dönüştürür, öteki basitleştirir. Yanında finalde satır satır sorulan Principle of Least Knowledge.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="adapter" data-min="5">
+  <h2>Adapter: priz dönüştürücü</h2>
+  <p>Elinde <code>Turkey</code> var, istemci <code>Duck</code> bekliyor. İki sınıfa da dokunmadan araya bir çevirmen koyarsın:</p>
+  <pre><code>public class TurkeyAdapter implements Duck {      // Target arayüzü
+  Turkey turkey;                                  // Adaptee
+  public TurkeyAdapter(Turkey turkey) { this.turkey = turkey; }
+  public void quack() { turkey.gobble(); }
+  public void fly() {                             // hindi kısa uçar
+    for (int i = 0; i &lt; 5; i++) turkey.fly();
+  }
+}</code></pre>
+  <div class="box box--rule"><span class="box__label">Tanım · Adapter</span>
+    <p>Bir sınıfın arayüzünü <strong>istemcinin beklediği başka bir arayüze dönüştürür</strong>. Uyumsuz arayüzler yüzünden birlikte çalışamayan sınıfları birlikte çalıştırır.</p>
+  </div>
+  <div class="table-wrap"><table><thead><tr><th></th><th>Object adapter</th><th>Class adapter</th></tr></thead><tbody><tr><td>Mekanizma</td><td>Kompozisyon</td><td>Çoklu kalıtım</td></tr><tr><td>Java’da</td><td>Mümkün</td><td><strong>Mümkün değil</strong> (iki sınıftan türeyemezsin)</td></tr><tr><td>Adaptee’nin alt sınıfları</td><td>Hepsiyle çalışır</td><td>Tek sınıfa bağlı</td></tr><tr><td>Adaptee davranışını ezmek</td><td>Ek iş ister</td><td>Doğrudan override</td></tr></tbody></table></div>
+  <div class="quiz" id="cse351-adapter-q1">
+    <p class="quiz__q">EnumerationIterator’da <code>remove()</code> ne yapmalı?</p>
+    <button class="quiz__opt">Enumeration’dan elemanı silmeli<span class="why">Enumeration salt okunurdur, böyle bir metodu yok.</span></button>
+    <button class="quiz__opt" data-correct><code>UnsupportedOperationException</code> fırlatmalı<span class="why">Karşılığı olmayan işlem için en dürüst çözüm; Iterator belgesi buna izin verir.</span></button>
+    <button class="quiz__opt">Sessizce hiçbir şey yapmamalı<span class="why">İstemci silindiğini sanır, hata gizlenir.</span></button>
+  </div>
+</section>
+
+<section class="lsec" id="facade" data-min="4">
+  <h2>Facade: tek düğmeyle sinema</h2>
+  <p>Film izlemek için mısır makinesi, ışık, perde, projektör, amfi ve DVD’ye tek tek komut vermek yerine:</p>
+  <pre><code>public void watchMovie(String movie) {
+  popper.on(); popper.pop();
+  lights.dim(10); screen.down();
+  projector.on(); projector.wideScreenMode();
+  amp.on(); amp.setDvd(dvd); amp.setSurroundSound();
+  dvd.on(); dvd.play(movie);
+}</code></pre>
+  <div class="box box--rule"><span class="box__label">Tanım · Facade</span>
+    <p>Bir <strong>alt sistemdeki arayüzler kümesine birleşik, üst düzey bir arayüz</strong> sunar; alt sistemi kullanmayı kolaylaştırır. Alt sistem gizlenmez, isteyen doğrudan erişebilir. Birden fazla facade olabilir.</p>
+  </div>
+  <div class="table-wrap"><table><thead><tr><th>Desen</th><th>Arayüze ne yapar?</th><th>Niyet</th></tr></thead><tbody><tr><td>Adapter</td><td>Dönüştürür</td><td>Uyumluluk</td></tr><tr><td>Decorator</td><td>Aynı bırakır</td><td>Sorumluluk eklemek</td></tr><tr><td>Facade</td><td>Yeni, sade bir arayüz</td><td>Basitleştirmek</td></tr></tbody></table></div>
+  <div class="box box--trap"><span class="box__label">“Adapter bir, Facade çok sınıf sarar”</span>
+    <p>Yanlış ayrım. Adapter birden çok sınıfı sarabilir, Facade tek bir karmaşık sınıfın önünde durabilir. Fark <strong>niyettedir</strong> (slayt 21).</p>
+  </div>
+  <div data-exam-ref="gecmis-final-q4"></div>
+</section>
+
+<section class="lsec" id="least-knowledge" data-min="5">
+  <h2>Principle of Least Knowledge (Law of Demeter)</h2>
+  <div class="box box--rule"><span class="box__label">İlke</span>
+    <p><strong>Talk only to your immediate friends.</strong> Bir metodun içinden yalnız şunların metotlarını çağır:</p><ol><li>Nesnenin kendisi</li><li>Parametre olarak gelen nesneler</li><li>Metodun yarattığı nesneler</li><li>Nesnenin bileşenleri (instance variable, HAS-A)</li></ol>
+  </div>
+  <p>Satırı görünce tek soru sor: <em>çağrının sahibi elime nasıl geçti?</em> Başka bir çağrının dönüşünden geldiyse ihlaldir.</p>
+  <div id="cse351-demeter-lab"></div>
+  <div class="box box--trap"><span class="box__label">Nokta saymak yetmez</span>
+    <p>Zinciri iki satıra bölmek ihlali kaldırmaz: <code>Thermometer t = station.getThermometer(); t.getTemperature();</code> hâlâ yabancıyla konuşur. Çözüm, isteği arkadaşa yaptırmak: <code>station.getTemperature()</code>.</p>
+  </div>
+  <p>Bedeli: araya çok sayıda sarmalayıcı metot girer; karmaşıklık ve geliştirme süresi artabilir. Facade bu ilkeye uymayı kolaylaştırır: istemcinin tek arkadaşı olur.</p>
+  <div class="quiz" id="cse351-adapter-q2">
+    <p class="quiz__q"><code>System.out.println()</code> ilkeye göre nedir?</p>
+    <button class="quiz__opt">Tamamen uygun<span class="why"><code>out</code>, System’in bir alanı üzerinden alınan başka bir nesnedir.</span></button>
+    <button class="quiz__opt" data-correct>Teknik olarak ihlal, ama ilkeler mutlak yasa değildir<span class="why">Hiçbir ilke her zaman uygulanmaz; tasarım ödünleşimdir.</span></button>
+    <button class="quiz__opt">Derleme hatası<span class="why">İlkeler derleyici kuralı değildir.</span></button>
+  </div>
+  <div data-exam-ref="final-2026-q3"></div>
+</section>
+
+</article>
+
+<script>
+(function () {
+  const el = document.getElementById("cse351-demeter-lab");
+  if (!el || !window.Lab) return;
+  const code = [
+    "public void start(Key key) {",
+    "  Doors doors = new Doors();",
+    "  boolean authorized = key.turns();",
+    "  engine.start();",
+    "  updateDashboardDisplay();",
+    "  doors.lock();",
+    "  station.getThermometer().getTemperature();",
+    "}"
+  ];
+  const allowed = { self: "nesnenin kendisi", param: "parametre", created: "metotta yaratıldı", component: "bileşen (instance variable)" };
+  const calls = [
+    { line: 2, owner: "key", origin: "param" },
+    { line: 3, owner: "engine", origin: "component" },
+    { line: 4, owner: "this", origin: "self" },
+    { line: 5, owner: "doors", origin: "created" },
+    { line: 6, owner: "getThermometer() sonucu", origin: "returned" }
+  ];
+  const frames = calls.map((c) => {
+    const ok = c.origin in allowed;
+    return { line: c.line, owner: c.owner, ok,
+      caption: ok ? "Sahibi <strong>" + allowed[c.origin] + "</strong>: izinli." : "Sahibi <strong>başka bir çağrının döndürdüğü nesne</strong>: ihlal. <code>station</code> bileşendir, ama Thermometer yabancıdır." };
+  });
+  Lab.stepper(el, { title: "Çağrının sahibi kim?", frames, interval: 2000,
+    render(f, i, stage) {
+      stage.innerHTML = Lab.codeView(code, f.line) + "<p><strong>Çağrının sahibi:</strong> <code>" + f.owner + "</code> → " + (f.ok ? "✓ uygun" : "✗ ihlal") + "</p>";
+    } });
+})();
+</script>
